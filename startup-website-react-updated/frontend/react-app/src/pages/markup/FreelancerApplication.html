@@ -1,0 +1,344 @@
+
+<nav class="navbar-top">
+<div class="left-logo-top"></div>
+<div class="logo-top">
+<span>Your Intelligent Partner for Ideas, Careers, and Growth.</span>
+<a class="neon-btn-top" href="/ask-ai">
+<span class="star-top">✦</span>
+<span>Ask AI</span>
+</a>
+</div>
+<div class="right-logo-top"></div>
+</nav>
+<div class="gs-topbar">
+<a class="gs-logo" href="/"><img alt="Startup" class="logo-img-main" height="100" src="/images/logo.png" width="100"/></a>
+<a class="gs-exit" href="/find-work-role"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg> Exit</a>
+</div>
+<div class="gs-layout">
+<div class="gs-stepper-wrap">
+<div class="gs-stepper">
+<div class="gs-stepper-fill" id="stepperFill"></div>
+<div class="gs-step active" data-step="1"><div class="dot"><span>1</span></div><div class="lbl">Basic Info</div></div>
+<div class="gs-step" data-step="2"><div class="dot"><span>2</span></div><div class="lbl">Title</div></div>
+<div class="gs-step" data-step="3"><div class="dot"><span>3</span></div><div class="lbl">Skills</div></div>
+<div class="gs-step" data-step="4"><div class="dot"><span>4</span></div><div class="lbl">Services</div></div>
+<div class="gs-step" data-step="5"><div class="dot"><span>5</span></div><div class="lbl">Portfolio</div></div>
+<div class="gs-step" data-step="6"><div class="dot"><span>6</span></div><div class="lbl">Rate</div></div>
+<div class="gs-step" data-step="7"><div class="dot"><span>7</span></div><div class="lbl">Availability</div></div>
+<div class="gs-step" data-step="8"><div class="dot"><span>8</span></div><div class="lbl">Verification</div></div>
+<div class="gs-step" data-step="9"><div class="dot"><span>9</span></div><div class="lbl">Review</div></div>
+<div class="gs-step" data-step="10"><div class="dot"><span>10</span></div><div class="lbl">Published</div></div>
+</div>
+</div>
+<div class="gs-main">
+<!-- STEP 1: BASIC INFORMATION -->
+<section class="gs-panel active" data-panel="1">
+<div class="gs-head"><h1>Apply as a Freelancer</h1><p>Let's get your independent career started.</p></div>
+<div class="gs-card">
+<form id="basicForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full" data-field="fullName"><label>Full Name</label><input required="" type="text"/><span class="gs-error">Please enter your full name.</span></div>
+<div class="gs-field full" data-field="email"><label>Email Address</label><input required="" type="email"/><span class="gs-error">Please enter a valid email.</span></div>
+<div class="gs-field" data-field="mobile"><label>Mobile Number</label><input required="" type="tel"/><span class="gs-error">Please enter your mobile number.</span></div>
+<div class="gs-field" data-field="country"><label>Country</label>
+<select required=""><option value="">Select country</option><option>India</option><option>United States</option><option>United Kingdom</option><option>Other</option></select>
+<span class="gs-error">Please select your country.</span>
+</div>
+<div class="gs-field" data-field="password"><label>Password</label><input minlength="8" required="" type="password"/><span class="gs-error">Password must be at least 8 characters.</span></div>
+<div class="gs-field" data-field="confirmPassword"><label>Confirm Password</label><input required="" type="password"/><span class="gs-error">Passwords do not match.</span></div>
+</div>
+<div class="gs-actions"><button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button></div>
+</form>
+</div>
+</section>
+<!-- STEP 2: PROFESSIONAL TITLE -->
+<section class="gs-panel" data-panel="2">
+<div class="gs-head"><h1>Professional Title</h1><p>How should clients see you?</p></div>
+<div class="gs-card">
+<div class="upload-row">
+<label class="avatar-upload" id="avatarUpload"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="4" width="18" x="3" y="3"></rect><circle cx="9" cy="10" r="2.2"></circle><path d="M21 16l-5-5-9 9"></path></svg><input accept="image/*" style="display:none;" type="file"/></label>
+</div>
+<form id="titleForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full" data-field="title"><label>Professional Title</label><input placeholder="e.g. Freelance Brand Designer" required="" type="text"/><span class="gs-error">Please add a title.</span></div>
+<div class="gs-field full"><label>Short Bio</label><textarea placeholder="Introduce yourself to potential clients"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="1" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 3: SKILLS -->
+<section class="gs-panel" data-panel="3">
+<div class="gs-head"><h1>Skills</h1></div>
+<div class="gs-card wide">
+<div class="skill-chip-grid" id="skillChipGrid"></div>
+<div class="gs-error" id="skillsError" style="display:none;margin-top:16px;">Please select at least one skill.</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="2" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="skillsContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 4: SERVICES -->
+<section class="gs-panel" data-panel="4">
+<div class="gs-head"><h1>Services</h1><p>Create packaged services clients can order directly.</p></div>
+<div class="gs-card wide">
+<div id="serviceList"></div>
+<button class="add-member-btn" id="showAddService" type="button">
+<svg fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg> Add Service
+      </button>
+<div class="mini-form" id="serviceForm" style="display:none;">
+<div class="gs-field full"><label>Service Title</label><input id="svTitle" placeholder="e.g. Logo Design Package" type="text"/></div>
+<div class="gs-field"><label>Category</label><input id="svCategory" type="text"/></div>
+<div class="gs-field"><label>Starting Price</label><input id="svPrice" placeholder="e.g. $75" type="text"/></div>
+<div class="gs-field full"><label>Description</label><textarea id="svDescription"></textarea></div>
+<div class="mini-form-actions">
+<button class="gs-btn gs-btn-outline" id="cancelService" type="button">Cancel</button>
+<button class="gs-btn gs-btn-primary" id="saveService" type="button">Save Service</button>
+</div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="3" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="servicesContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 5: PORTFOLIO -->
+<section class="gs-panel" data-panel="5">
+<div class="gs-head"><h1>Portfolio</h1></div>
+<div class="gs-card wide">
+<div class="portfolio-grid" id="portfolioGrid"></div>
+<button class="add-member-btn" id="showAddProject" type="button">
+<svg fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg> Add Project
+      </button>
+<div class="mini-form" id="projectForm" style="display:none;">
+<div class="gs-field full"><label>Project Title</label><input id="pfTitle" type="text"/></div>
+<div class="gs-field full"><label>Description</label><textarea id="pfDescription"></textarea></div>
+<div class="gs-field"><label>Live URL</label><input id="pfLiveUrl" type="url"/></div>
+<div class="gs-field"><label>Client Name <span class="optional">(Optional)</span></label><input id="pfClient" type="text"/></div>
+<div class="mini-form-actions">
+<button class="gs-btn gs-btn-outline" id="cancelProject" type="button">Cancel</button>
+<button class="gs-btn gs-btn-primary" id="saveProject" type="button">Add Project</button>
+</div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="4" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="portfolioContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 6: HOURLY RATE -->
+<section class="gs-panel" data-panel="6">
+<div class="gs-head"><h1>Hourly Rate</h1></div>
+<div class="gs-card">
+<form id="rateForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field" data-field="hourlyRate"><label>Hourly Rate</label><input placeholder="e.g. $35/hr" required="" type="text"/><span class="gs-error">Please enter your hourly rate.</span></div>
+<div class="gs-field"><label>Fixed Price Option</label><input placeholder="e.g. $500 per project" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="5" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 7: AVAILABILITY -->
+<section class="gs-panel" data-panel="7">
+<div class="gs-head"><h1>Availability</h1></div>
+<div class="gs-card">
+<div class="option-grid" id="availabilityGrid" style="grid-template-columns:repeat(3,1fr);">
+<div class="option-chip" data-value="Available Now">Available Now</div>
+<div class="option-chip" data-value="Available Next Week">Available Next Week</div>
+<div class="option-chip" data-value="Not Available">Not Available</div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="6" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="availContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 8: IDENTITY VERIFICATION -->
+<section class="gs-panel" data-panel="8">
+<div class="gs-head"><h1>Identity Verification</h1></div>
+<div class="gs-card wide">
+<div class="dropzone-grid">
+<div class="dropzone optional" data-doc="govId"><input accept="image/*,.pdf" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Government ID</div><div class="dz-hint">Optional</div><div class="dz-file"></div></div>
+<div class="dropzone" data-doc="resume"><input accept=".pdf" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Resume (PDF)</div><div class="dz-hint">Required</div><div class="dz-file"></div></div>
+</div>
+<div style="border:1.5px solid var(--border);border-radius:14px;padding:16px;text-align:center;margin-bottom:18px;">
+<div style="font-size:12px;color:var(--muted);margin-bottom:8px;">Verification Status</div>
+<span class="status-badge pending" id="freelancerVerifyStatus">Pending</span>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="7" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="identityContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 9: REVIEW -->
+<section class="gs-panel" data-panel="9">
+<div class="gs-head"><h1>Review</h1></div>
+<div class="gs-card wide" id="reviewContainer"></div>
+<div class="gs-actions" style="max-width:560px;margin:20px auto 0;">
+<button class="gs-btn gs-btn-outline" data-back="2" type="button">Edit Profile</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="publishProfileBtn" type="button">Publish Profile</button>
+</div>
+</section>
+<!-- STEP 10: SUCCESS -->
+<section class="gs-panel" data-panel="10">
+<div class="gs-success">
+<div class="success-icon"><svg fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg></div>
+<h1>Profile Published!</h1>
+<p>Your freelancer profile is now live. Clients can discover your services and send project invitations.</p>
+<div class="gs-actions">
+<a class="gs-btn gs-btn-outline" href="/findwork-application">Browse Opportunities</a>
+<a class="gs-btn gs-btn-primary" href="/professional-dashboard">Go to Dashboard</a>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="gs-toast" id="gsToast"></div>
+<footer class="site-footer">
+<div class="footer-top">
+<div class="brand-block">
+<div class="logo"><img alt="Startup" src="/images/images-2.png"/></div>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+</div>
+<div class="col">
+<h4>Platform</h4>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/about-us">About Us</a></li>
+<li><a href="/skills">Skills Marketplace</a></li>
+<li><a href="/startup">Startups</a></li>
+<li><a href="/funding">Funding</a></li>
+<li><a href="/mentors">Mentors</a></li>
+<li><a href="/investors">Investors</a></li>
+<li><a href="/community">Community</a></li>
+<li><a href="/events">Events</a></li>
+<li><a href="/contact-us">Contact Us</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Opportunities</h4>
+<ul>
+<li><a href="/find-work-role">Find Work</a></li>
+<li><a href="/hire-talent-role">Hire Talent</a></li>
+<li><a href="/startup-ideas">Startup Ideas</a></li>
+<li><a href="/growth-plan">Business Growth Plans</a></li>
+<li><a href="/investment-opportunities">Investment Opportunities</a></li>
+<li><a href="/ask-ai">Startup AI</a></li>
+<li><a href="#">Success Stories</a></li>
+<li><a href="/resources">Career Resources</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Resources</h4>
+<ul>
+<li><a href="/resources">Help Center</a></li>
+<li><a href="#">FAQs</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Documentation</a></li>
+<li><a href="#">Press &amp; Media</a></li>
+<li><a href="#">Community Guidelines</a></li>
+<li><a href="#">Sitemap</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Legal</h4>
+<ul>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms of Service</a></li>
+<li><a href="#">Cookie Policy</a></li>
+<li><a href="#">Security</a></li>
+<li><a href="#">Trust &amp; Safety</a></li>
+<li><a href="#">Accessibility</a></li>
+<li><a href="#">Compliance</a></li>
+</ul>
+</div>
+</div>
+<div class="contact-follow">
+<div class="contact-block">
+<h4>Contact</h4>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+<div class="contact-line"><i class="fa-solid fa-envelope"></i><a href="mailto:support@startup.com">support@startup.com</a></div>
+<div class="contact-line"><i class="fa-solid fa-phone"></i><a href="tel:+919876543210">+91 98765 43210</a></div>
+<div class="contact-line"><i class="fa-solid fa-globe"></i><a href="https://www.startup.com" rel="noopener" target="_blank">www.startup.com</a></div>
+</div>
+<div class="follow-block">
+<h4>Follow Us</h4>
+<div class="socials">
+<a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+<a aria-label="LinkedIn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<a aria-label="X (Twitter)" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+<a aria-label="YouTube" href="#"><i class="fa-brands fa-youtube"></i></a>
+<a aria-label="GitHub" href="#"><i class="fa-brands fa-github"></i></a>
+</div>
+</div>
+</div>
+<hr class="divider"/>
+<div class="powered-by">
+<div class="label">Powered By</div>
+<div class="company">Startup Technologies Private Limited</div>
+<div class="tagline">Building the Future of Innovation, Talent, and Entrepreneurship.</div>
+<div class="partner-cols">
+<div>
+<h5>Technology Partners</h5>
+<ul>
+<li><a href="/ask-ai">Startup AI</a></li>
+<li><a href="#">Google Cloud</a></li>
+<li><a href="#">Microsoft Azure</a></li>
+<li><a href="#">AWS</a></li>
+<li><a href="#">GitHub</a></li>
+</ul>
+</div>
+<div>
+<h5>Community Partners</h5>
+<ul>
+<li><a href="#">Startup Incubators</a></li>
+<li><a href="#">Universities</a></li>
+<li><a href="#">Innovation Labs</a></li>
+<li><a href="#">MSME Network</a></li>
+<li><a href="/community">Entrepreneur Communities</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mission">
+<h3>Everyone Has Talent. Everyone Deserves an Opportunity.</h3>
+<p>Connecting founders, professionals, investors, mentors, businesses, and communities through one intelligent platform.</p>
+</div>
+<div class="newsletter">
+<h4>Stay Updated</h4>
+<p>Get the latest startup opportunities, funding programs, freelance projects, community events, AI insights, and product updates delivered to your inbox.</p>
+<form onsubmit="return false;">
+<input placeholder="Email Address" required="" type="email"/>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+<hr class="divider"/>
+<div class="copyright">
+<div><i class="fa-regular fa-copyright"></i> 2026 Startup Technologies Private Limited. All Rights Reserved.</div>
+<div>Made with <i class="fa-solid fa-heart heart"></i> in India for founders, professionals, innovators, investors, and communities worldwide.</div>
+</div>
+</footer>

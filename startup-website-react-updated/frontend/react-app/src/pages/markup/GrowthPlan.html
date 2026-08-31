@@ -1,0 +1,322 @@
+
+<nav class="navbar-top">
+<div class="left-logo-top"></div>
+<div class="logo-top">
+<span>Your Intelligent Partner for Ideas, Careers, and Growth.</span>
+<a class="neon-btn-top" href="/ask-ai">
+<span class="star-top">✦</span>
+<span>Ask AI</span>
+</a>
+</div>
+<div class="right-logo-top"></div>
+</nav>
+<div class="gs-topbar">
+<a class="gs-logo" href="/"><img alt="Startup" class="logo-img-main" height="100" src="/images/logo.png" width="100"/></a>
+<a class="gs-exit" href="/startup"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg> Exit</a>
+</div>
+<div class="gs-stepper-wrap">
+<div class="gs-stepper">
+<div class="gs-stepper-fill" id="stepperFill"></div>
+<div class="gs-step active" data-step="1"><div class="dot"><span>1</span></div><div class="lbl">Startup</div></div>
+<div class="gs-step" data-step="2"><div class="dot"><span>2</span></div><div class="lbl">Status</div></div>
+<div class="gs-step" data-step="3"><div class="dot"><span>3</span></div><div class="lbl">Objectives</div></div>
+<div class="gs-step" data-step="4"><div class="dot"><span>4</span></div><div class="lbl">Expansion</div></div>
+<div class="gs-step" data-step="5"><div class="dot"><span>5</span></div><div class="lbl">Hiring</div></div>
+<div class="gs-step" data-step="6"><div class="dot"><span>6</span></div><div class="lbl">Revenue</div></div>
+<div class="gs-step" data-step="7"><div class="dot"><span>7</span></div><div class="lbl">Funding</div></div>
+<div class="gs-step" data-step="8"><div class="dot"><span>8</span></div><div class="lbl">Milestones</div></div>
+<div class="gs-step" data-step="9"><div class="dot"><span>9</span></div><div class="lbl">Roadmap</div></div>
+<div class="gs-step" data-step="10"><div class="dot"><span>10</span></div><div class="lbl">Review</div></div>
+</div>
+</div>
+<div class="gs-main">
+<!-- STEP 1: SELECT EXISTING STARTUP -->
+<section class="gs-panel active" data-panel="1">
+<div class="gs-head"><h1>Select Your Startup</h1></div>
+<div class="gs-card">
+<form id="startupSelectForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full" data-field="startupName"><label>Startup Name</label><input required="" type="text"/><span class="gs-error">Please enter your startup name.</span></div>
+</div>
+<div class="gs-actions"><button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button></div>
+</form>
+</div>
+</section>
+<!-- STEP 2: CURRENT BUSINESS STATUS -->
+<section class="gs-panel" data-panel="2">
+<div class="gs-head"><h1>Current Business Status</h1></div>
+<div class="gs-card">
+<form id="statusForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field"><label>Current Revenue</label><input placeholder="e.g. $8,000/month" type="text"/></div>
+<div class="gs-field"><label>Monthly Users</label><input placeholder="e.g. 12,000" type="text"/></div>
+<div class="gs-field"><label>Existing Customers</label><input placeholder="e.g. 340 paying customers" type="text"/></div>
+<div class="gs-field"><label>Team Size</label><input placeholder="e.g. 8" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="1" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 3: GROWTH OBJECTIVES -->
+<section class="gs-panel" data-panel="3">
+<div class="gs-head"><h1>Growth Objectives</h1></div>
+<div class="gs-card">
+<form id="objectivesForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full"><label>Growth Objectives</label><textarea placeholder="What do you want to achieve in the next 12 months?"></textarea></div>
+<div class="gs-field full"><label>KPI Targets</label><input placeholder="e.g. 2x MRR, 50k users" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="2" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 4: MARKET EXPANSION -->
+<section class="gs-panel" data-panel="4">
+<div class="gs-head"><h1>Market Expansion</h1></div>
+<div class="gs-card">
+<form id="expansionForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full"><label>Expansion Strategy</label><textarea placeholder="New markets, regions, or customer segments"></textarea></div>
+<div class="gs-field full"><label>Marketing Plan</label><textarea placeholder="How will you support this expansion?"></textarea></div>
+<div class="gs-field full"><label>Sales Plan</label><textarea placeholder="How will you convert new demand into revenue?"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="3" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 5: HIRING PLAN -->
+<section class="gs-panel" data-panel="5">
+<div class="gs-head"><h1>Hiring Plan</h1></div>
+<div class="gs-card">
+<form id="hiringForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full"><label>Hiring Requirements</label><textarea placeholder="What roles do you need to hire for?"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="4" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 6: REVENUE TARGETS -->
+<section class="gs-panel" data-panel="6">
+<div class="gs-head"><h1>Revenue Targets</h1></div>
+<div class="gs-card">
+<form id="revenueTargetForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field"><label>Revenue Targets</label><input placeholder="e.g. $50,000/month by Q4" type="text"/></div>
+<div class="gs-field"><label>Expected ROI</label><input placeholder="e.g. 3x within 18 months" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="5" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 7: FUNDING GOALS -->
+<section class="gs-panel" data-panel="7">
+<div class="gs-head"><h1>Funding Goals</h1></div>
+<div class="gs-card">
+<form id="fundingGoalsForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field" data-field="investmentRequired"><label>Investment Requirement</label><input required="" type="text"/><span class="gs-error">Please enter your investment requirement.</span></div>
+<div class="gs-field full"><label>Business Risks</label><textarea placeholder="What risks could affect this growth plan?"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="6" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 8: MILESTONES -->
+<section class="gs-panel" data-panel="8">
+<div class="gs-head"><h1>Milestones</h1></div>
+<div class="gs-card">
+<form id="milestonesForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full"><label>Milestones</label><textarea placeholder="Key milestones planned for this growth phase"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="7" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 9: GROWTH ROADMAP -->
+<section class="gs-panel" data-panel="9">
+<div class="gs-head"><h1>Growth Roadmap</h1></div>
+<div class="gs-card">
+<form id="roadmapForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full"><label>Growth Timeline</label><textarea placeholder="Outline your roadmap over the next 6-18 months"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="8" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 10: REVIEW -->
+<section class="gs-panel" data-panel="10">
+<div class="gs-head"><h1>Review Your Growth Plan</h1></div>
+<div class="gs-card wide" id="reviewContainer"></div>
+<div class="gs-actions" style="max-width:560px;margin:20px auto 0;">
+<button class="gs-btn gs-btn-outline" data-back="1" type="button">Edit</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="submitGrowthBtn" type="button">Submit Growth Plan</button>
+</div>
+</section>
+</div>
+<div class="gs-toast" id="gsToast"></div>
+<footer class="site-footer">
+<div class="footer-top">
+<div class="brand-block">
+<div class="logo"><img alt="Startup" src="/images/images-2.png"/></div>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+</div>
+<div class="col">
+<h4>Platform</h4>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/about-us">About Us</a></li>
+<li><a href="/skills">Skills Marketplace</a></li>
+<li><a href="/startup">Startups</a></li>
+<li><a href="/funding">Funding</a></li>
+<li><a href="/mentors">Mentors</a></li>
+<li><a href="/investors">Investors</a></li>
+<li><a href="/community">Community</a></li>
+<li><a href="/events">Events</a></li>
+<li><a href="/contact-us">Contact Us</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Opportunities</h4>
+<ul>
+<li><a href="/find-work-role">Find Work</a></li>
+<li><a href="/hire-talent-role">Hire Talent</a></li>
+<li><a href="/startup-ideas">Startup Ideas</a></li>
+<li><a href="/growth-plan">Business Growth Plans</a></li>
+<li><a href="/investment-opportunities">Investment Opportunities</a></li>
+<li><a href="/ask-ai">Startup AI</a></li>
+<li><a href="#">Success Stories</a></li>
+<li><a href="/resources">Career Resources</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Resources</h4>
+<ul>
+<li><a href="/resources">Help Center</a></li>
+<li><a href="#">FAQs</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Documentation</a></li>
+<li><a href="#">Press &amp; Media</a></li>
+<li><a href="#">Community Guidelines</a></li>
+<li><a href="#">Sitemap</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Legal</h4>
+<ul>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms of Service</a></li>
+<li><a href="#">Cookie Policy</a></li>
+<li><a href="#">Security</a></li>
+<li><a href="#">Trust &amp; Safety</a></li>
+<li><a href="#">Accessibility</a></li>
+<li><a href="#">Compliance</a></li>
+</ul>
+</div>
+</div>
+<div class="contact-follow">
+<div class="contact-block">
+<h4>Contact</h4>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+<div class="contact-line"><i class="fa-solid fa-envelope"></i><a href="mailto:support@startup.com">support@startup.com</a></div>
+<div class="contact-line"><i class="fa-solid fa-phone"></i><a href="tel:+919876543210">+91 98765 43210</a></div>
+<div class="contact-line"><i class="fa-solid fa-globe"></i><a href="https://www.startup.com" rel="noopener" target="_blank">www.startup.com</a></div>
+</div>
+<div class="follow-block">
+<h4>Follow Us</h4>
+<div class="socials">
+<a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+<a aria-label="LinkedIn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<a aria-label="X (Twitter)" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+<a aria-label="YouTube" href="#"><i class="fa-brands fa-youtube"></i></a>
+<a aria-label="GitHub" href="#"><i class="fa-brands fa-github"></i></a>
+</div>
+</div>
+</div>
+<hr class="divider"/>
+<div class="powered-by">
+<div class="label">Powered By</div>
+<div class="company">Startup Technologies Private Limited</div>
+<div class="tagline">Building the Future of Innovation, Talent, and Entrepreneurship.</div>
+<div class="partner-cols">
+<div>
+<h5>Technology Partners</h5>
+<ul>
+<li><a href="/ask-ai">Startup AI</a></li>
+<li><a href="#">Google Cloud</a></li>
+<li><a href="#">Microsoft Azure</a></li>
+<li><a href="#">AWS</a></li>
+<li><a href="#">GitHub</a></li>
+</ul>
+</div>
+<div>
+<h5>Community Partners</h5>
+<ul>
+<li><a href="#">Startup Incubators</a></li>
+<li><a href="#">Universities</a></li>
+<li><a href="#">Innovation Labs</a></li>
+<li><a href="#">MSME Network</a></li>
+<li><a href="/community">Entrepreneur Communities</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mission">
+<h3>Everyone Has Talent. Everyone Deserves an Opportunity.</h3>
+<p>Connecting founders, professionals, investors, mentors, businesses, and communities through one intelligent platform.</p>
+</div>
+<div class="newsletter">
+<h4>Stay Updated</h4>
+<p>Get the latest startup opportunities, funding programs, freelance projects, community events, AI insights, and product updates delivered to your inbox.</p>
+<form onsubmit="return false;">
+<input placeholder="Email Address" required="" type="email"/>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+<hr class="divider"/>
+<div class="copyright">
+<div><i class="fa-regular fa-copyright"></i> 2026 Startup Technologies Private Limited. All Rights Reserved.</div>
+<div>Made with <i class="fa-solid fa-heart heart"></i> in India for founders, professionals, innovators, investors, and communities worldwide.</div>
+</div>
+</footer>
