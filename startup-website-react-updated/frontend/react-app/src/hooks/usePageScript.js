@@ -10,7 +10,7 @@ export function usePageScript(slug) {
   useEffect(() => {
     if (!slug) return;
     const script = document.createElement("script");
-    script.src = `/scripts/pages/${slug}.js`;
+    script.src = `${import.meta.env.BASE_URL}scripts/pages/${slug}.js`;
     script.async = false;
     document.body.appendChild(script);
     return () => {

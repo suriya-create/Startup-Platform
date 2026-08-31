@@ -16,11 +16,17 @@ export default function PageRenderer({ slug, html, title }) {
     if (title) document.title = title;
   }, [title]);
 
+  // The page markup was authored assuming the site is served from domain root
+  // (src="/images/..."). Under a subpath deployment (e.g. GitHub Pages project
+  // sites at /repo-name/) those would 404, so rewrite them to the real base URL.
+  const base = import.meta.env.BASE_URL;
+  const resolvedHtml = base === "/" ? html : html.replaceAll('src="/images/', `src="${base}images/`);
+
   return (
     <div
       className={`page-${slug}`}
       ref={containerRef}
-      dangerouslySetInnerHTML={{ __html: html }}
+      dangerouslySetInnerHTML={{ __html: resolvedHtml }}
     />
   );
 }
