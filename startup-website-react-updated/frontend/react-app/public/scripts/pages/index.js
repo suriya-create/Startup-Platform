@@ -3,7 +3,8 @@
   function initTopBarLayout(){
     var topBar = document.querySelector('.navbar-top');
     if(!topBar) return;
-    var barHeight = topBar.offsetHeight;
+    var topBarPos = window.getComputedStyle(topBar).position;
+    var barHeight = (topBarPos === 'fixed' || topBarPos === 'sticky') ? topBar.offsetHeight : 0;
 
     var all = document.querySelectorAll('body *');
     for (var i=0; i<all.length; i++){
@@ -52,13 +53,18 @@
 
 
 (function(){
-  document.addEventListener('DOMContentLoaded', function(){
+  function relocateHamburger(){
     var burger = document.querySelector('header.navbar .hamburger');
     var slot = document.querySelector('.mobile-bottom-hamburger-slot');
-    if (burger && slot){
+    if (burger && slot && burger.parentElement !== slot){
       slot.appendChild(burger);
     }
-  });
+  }
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', relocateHamburger);
+  } else {
+    relocateHamburger();
+  }
 })();
 
 

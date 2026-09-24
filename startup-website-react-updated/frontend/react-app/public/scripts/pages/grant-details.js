@@ -3,7 +3,8 @@
   function initTopBarLayout(){
     var topBar = document.querySelector('.navbar-top');
     if(!topBar) return;
-    var barHeight = topBar.offsetHeight;
+    var topBarPos = window.getComputedStyle(topBar).position;
+    var barHeight = (topBarPos === 'fixed' || topBarPos === 'sticky') ? topBar.offsetHeight : 0;
 
     var all = document.querySelectorAll('body *');
     for (var i=0; i<all.length; i++){

@@ -1230,13 +1230,13 @@
   white-space:nowrap;
 }
 .page-events .logo-img-main {
-  margin-top: -10px;
-  margin-left: -50px;
-  height: 250px;
+  margin: 0;
+  height: 52px;
   width: auto;
-  max-width: 100%;
+  min-width: 40px;
+  max-width: 160px;
   object-fit: contain;
-  padding: 4px 0;
+  padding: 0;
 }
 
 .page-events header.navbar nav {
@@ -1601,6 +1601,7 @@
 }
 .page-events .navbar-top {
   position:fixed;
+  isolation: isolate;
   top:0;
   left:0;
   right:0;
@@ -2095,7 +2096,7 @@
 }
 @media (max-width:768px) {
 .page-events .navbar-top {
-  position:static !important;
+  position:relative !important;
   z-index:auto !important;
 }
 .page-events header.navbar {
@@ -2145,6 +2146,9 @@
   z-index:99998 !important;
   transform:translateY(100%) !important;
   padding:20px 20px 30px !important;
+}
+.page-events .mobile-menu.open {
+  transform: translateY(0) !important;
 }
 
 .page-events .mobile-bottom-bar {
@@ -2445,4 +2449,14 @@
 
 
 
+}
+
+/* RESPONSIVE-SAFETY-WRAP */
+@media (max-width:480px) {
+.page-events .num,
+.page-events .label {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
 }

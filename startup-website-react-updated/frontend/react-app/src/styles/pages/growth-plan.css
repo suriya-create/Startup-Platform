@@ -59,13 +59,13 @@
   text-decoration:none;
 }
 .page-growth-plan .logo-img-main {
-  margin-top: -10px;
-  margin-left: -50px;
-  height: 250px;
+  margin: 0;
+  height: 52px;
   width: auto;
-  max-width: 100%;
+  min-width: 40px;
+  max-width: 160px;
   object-fit: contain;
-  padding: 4px 0;
+  padding: 0;
 }
 
 .page-growth-plan .gs-exit {
@@ -1895,6 +1895,7 @@
 }
 .page-growth-plan .navbar-top {
   position:fixed;
+  isolation: isolate;
   top:0;
   left:0;
   right:0;
@@ -1979,7 +1980,7 @@
 
 @media(max-width:768px) {
 .page-growth-plan .navbar-top {
-  position:static !important;
+  position:relative !important;
   height:auto;
   min-height:0;
   padding:4px 12px;
@@ -2622,4 +2623,14 @@
 
 
 
+}
+
+/* RESPONSIVE-SAFETY-WRAP */
+@media (max-width:480px) {
+.page-growth-plan .num,
+.page-growth-plan .label {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
 }
