@@ -47,7 +47,7 @@
   align-items:center;
   justify-content:space-between;
   padding:8px 40px !important;
-  height: 76px;
+  min-height: 76px;
   border-bottom:1px solid var(--border);
   background:#fff;
   position:sticky;
@@ -60,10 +60,10 @@
 }
 .page-founder-application .logo-img-main {
   margin: 0;
-  height: 52px;
+  height: clamp(40px, 4vw, 200px);
   width: auto;
-  min-width: 40px;
-  max-width: 160px;
+  min-width: 48px;
+  max-width: 220px;
   object-fit: contain;
   padding: 0;
 }
@@ -234,7 +234,7 @@
   padding:18px 18px 22px;
 }
 .page-founder-application .logo-img-main {
-  height:32px;
+  height: clamp(32px, 7vw, 200px);
   margin:0;
   padding:0;
 }
@@ -350,7 +350,6 @@
   align-items:center;
   gap:5px;
   opacity:0;
-  transform:translateX(-4px);
 }
 .page-founder-application .role-card:hover .continue-btn, .page-founder-application .role-card.selected .continue-btn {
   opacity:1;
@@ -540,7 +539,6 @@
 .page-founder-application .gs-btn:disabled {
   opacity:.55;
   cursor:not-allowed;
-  transform:none !important;
 }
 .page-founder-application .gs-actions {
   display:flex;
@@ -614,7 +612,6 @@
   position:fixed;
   bottom:24px;
   left:50%;
-  transform:translateX(-50%) translateY(20px);
   background:var(--navy-dark);
   color:#fff;
   padding:12px 22px;
@@ -628,7 +625,6 @@
 }
 .page-founder-application .gs-toast.show {
   opacity:1;
-  transform: translateX(-50%) translateY(0);
 }
 .page-founder-application .upload-row {
   display:flex;
@@ -1422,7 +1418,6 @@
   width:100%;
   height:1px;
   background: var(--sf-white);
-  transform: scaleX(0);
   transform-origin: right;
 }
 .page-founder-application footer.site-footer .col ul li a:hover {
@@ -1477,7 +1472,6 @@
   width:100%;
   height:1px;
   background: var(--sf-red);
-  transform: scaleX(0);
   transform-origin: right;
 }
 
@@ -1571,7 +1565,6 @@
   width:100%;
   height:1px;
   background: var(--sf-white);
-  transform: scaleX(0);
   transform-origin: right;
 }
 .page-founder-application footer.site-footer .partner-cols ul li a:hover {

@@ -3,5 +3,5 @@ import "../styles/pages/about-us.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function AboutUs() {
-  return <PageRenderer slug="about-us" html={html} title="About Startup | Empowering Talent. Inspiring Innovation. Creating Opportunities." />;
+  return <PageRenderer siteNav slug="about-us" html={html} title="About Startup | Empowering Talent. Inspiring Innovation. Creating Opportunities." />;
 }

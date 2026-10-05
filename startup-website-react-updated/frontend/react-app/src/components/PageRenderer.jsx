@@ -1,14 +1,20 @@
 import { useEffect } from "react";
 import { useInternalLinkNav } from "../hooks/useInternalLinkNav";
 import { usePageScript } from "../hooks/usePageScript";
+import "../styles/site-navbar.css";
+import "../styles/footer-responsive.css";
+import "../styles/app-header-responsive.css";
 
 /**
  * Shared shell every converted page renders through: mounts the page's
  * markup, scopes it under `page-<slug>` (matching the scoped CSS file that
  * page imports), wires up internal-link navigation, runs the page's script,
  * and sets the document title.
+ *
+ * `siteNav` opts the page into the shared navbar stylesheet
+ * (styles/site-navbar.css), whose rules are scoped to the `site-nav` class.
  */
-export default function PageRenderer({ slug, html, title }) {
+export default function PageRenderer({ slug, html, title, siteNav = false }) {
   const containerRef = useInternalLinkNav();
   usePageScript(slug);
 
@@ -24,7 +30,7 @@ export default function PageRenderer({ slug, html, title }) {
 
   return (
     <div
-      className={`page-${slug}`}
+      className={`page-${slug}${siteNav ? " site-nav" : ""}`}
       ref={containerRef}
       dangerouslySetInnerHTML={{ __html: resolvedHtml }}
     />

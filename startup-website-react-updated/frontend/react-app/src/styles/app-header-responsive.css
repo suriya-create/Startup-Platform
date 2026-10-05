@@ -1,0 +1,89 @@
+/* ==========================================================================
+   App-page header logo (dashboards, forms, listings - the pages with a
+   .gs-topbar / .gs-logo header). Tablet and smaller only (max-width: 1100px).
+   --------------------------------------------------------------------------
+   Problem: /images/logo.png is a 500x500 canvas, but the "Startup" wordmark
+   inside it is only 298x115 (59% of the width, 23% of the height - the rest
+   is transparent). The per-page CSS sizes the *canvas* (height clamp(40px,
+   4vw..) + 48px min-width, then clamp(32px, 7vw..) below 768px), so on a
+   phone the visible wordmark was ~28px wide and the box size jumped between
+   widths (58 / 41 / 54 / 42 / 32px).
+
+   Fix: below 1100px, crop the box to the artwork itself and size that, so
+   the wordmark is a consistent ~96-120px wide - the same scale as the main
+   site's navbar logo (logo-nav.png, ~118-128px). The box keeps the artwork's
+   exact 298:115 ratio, so nothing is stretched. Header height (76px) is
+   unchanged. Desktop (>1100px) is untouched.
+
+   Offsets are the artwork's position inside the canvas:
+     left   = 101 / 298 of the box width  -> -33.9%
+     top    = 203 / 115 of the box height -> -176.5%
+     scale  = 500 / 298 of the box width  ->  167.8%
+   ========================================================================== */
+@media (max-width: 1100px) {
+  [class*="page-"][class*="page-"] .gs-logo {
+    position: relative;
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    height: auto;
+    min-height: 0;
+    width: clamp(96px, 26vw, 120px);
+    aspect-ratio: 298 / 115;
+    overflow: hidden;
+  }
+  [class*="page-"][class*="page-"] .gs-logo .logo-img-main {
+    position: absolute;
+    left: -33.9%;
+    top: -176.5%;
+    width: 167.8%;
+    height: auto;
+    min-width: 0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+/* ==========================================================================
+   Top strapline on app pages - tablet and phone only.
+   Each app page carries its own copy of this rule (fixed 10px, single line,
+   ellipsis), so the strapline was cut off to "...Careers, and ..." on phones.
+   Same refinement as the main-site navbar: a readable size on tablets, and
+   wrapping onto two lines on narrow phones instead of truncating the message.
+   ========================================================================== */
+@media (max-width: 768px) {
+  [class*="page-"][class*="page-"] .navbar-top .logo-top {
+    font-size: 12px;
+  }
+  [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
+    line-height: 1.25;
+  }
+}
+@media (max-width: 480px) {
+  [class*="page-"][class*="page-"] .navbar-top .logo-top {
+    font-size: 11px;
+  }
+  [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+}
+
+/* ==========================================================================
+   Strapline on tablets (769-984px) - all pages, main site and app pages.
+   The desktop strapline is 22px in a fixed 45px bar with overflow:hidden.
+   Below ~976px the text no longer fits on one line, wraps to 2-3 lines, and
+   the top and bottom of it are sliced off by the bar. The space left for the
+   text shrinks roughly 1:1 with the viewport (about width - 355px) and the
+   text needs ~28px of width per px of font size, so the size is scaled to
+   fit: (100vw - 380px) / 28, clamped to 13-22px. From 985px up the desktop
+   22px is unchanged; at 768px and below the phone rules above take over.
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 984px) {
+  [class*="page-"][class*="page-"] .navbar-top .logo-top > span:first-child {
+    font-size: clamp(13px, calc((100vw - 380px) / 28), 22px);
+    white-space: nowrap;
+  }
+}

@@ -138,7 +138,6 @@
   position: absolute;
   top: 40px;
   left: 50%;
-  transform: translateX(-50%);
   width: 720px;
   height: 420px;
   background: radial-gradient(ellipse at center, rgba(79, 160, 255, 0.35), transparent 68%);
@@ -170,7 +169,6 @@
   flex: 0 0 auto;
   width: 280px;
   height: 320px;
-  transform: scale(0.94) translateY(10px);
   filter: brightness(0.55);
   opacity: 0.9;
 }
@@ -685,7 +683,6 @@
   width: 78%;
   aspect-ratio: 16/10;
   border-radius: 6px;
-  transform: rotate(-6deg);
   box-shadow: 0 0 60px 10px rgba(255, 170, 90, 0.25), 0 20px 50px rgba(0, 0, 0, 0.6);
   background:
         linear-gradient(180deg, #ffb27a 0%, #ff8b6b 22%, #7a5a72 45%, #2b2f45 65%, #171b2c 100%);
@@ -1188,7 +1185,6 @@
   position: absolute;
   top: 8px;
   left: 50%;
-  transform: translateX(-50%);
   width: 5px;
   height: 5px;
   border-radius: 50%;

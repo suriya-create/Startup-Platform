@@ -3,5 +3,5 @@ import "../styles/pages/mentors.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function Mentors() {
-  return <PageRenderer slug="mentors" html={html} title="Mentor Network - Startup" />;
+  return <PageRenderer siteNav slug="mentors" html={html} title="Mentor Network - Startup" />;
 }
