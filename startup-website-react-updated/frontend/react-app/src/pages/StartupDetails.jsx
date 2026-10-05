@@ -3,5 +3,5 @@ import "../styles/pages/startup-details.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function StartupDetails() {
-  return <PageRenderer slug="startup-details" html={html} title="Startup Details - Startup" />;
+  return <PageRenderer siteNav slug="startup-details" html={html} title="Startup Details - Startup" />;
 }

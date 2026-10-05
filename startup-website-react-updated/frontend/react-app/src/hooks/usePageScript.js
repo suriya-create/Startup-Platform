@@ -1,30 +1,37 @@
 import { useEffect } from "react";
 
 /**
- * Loads this page's original vanilla-JS behavior file (menu toggles, tabs,
- * form handling, etc. - copied over from the original site) after the
- * page's markup has mounted, and removes it again on unmount so the next
- * page starts with a clean slate.
+ * Loads the shared site shell (public/scripts/site-shell.js: top-bar offset,
+ * hamburger, mobile menu, search) for pages that use the shared navbar, then
+ * this page's own behavior file, after the markup has mounted. Both are removed
+ * on unmount so the next page starts clean.
  *
- * The script is attached on the next tick rather than synchronously. In
- * development React StrictMode mounts, unmounts and re-mounts every effect;
- * attaching immediately made the script execute twice, registering duplicate
- * click listeners (e.g. the hamburger toggled open and straight back closed).
- * Deferring lets the cleanup cancel the first, discarded mount.
+ * Attached on the next tick: React StrictMode mounts, unmounts and re-mounts
+ * effects in development, and attaching immediately executed the scripts twice
+ * (duplicate listeners made the hamburger open and straight back closed).
  */
-export function usePageScript(slug) {
+export function usePageScript(slug, siteNav = false) {
   useEffect(() => {
     if (!slug) return;
-    let script;
+    const added = [];
     const timer = setTimeout(() => {
-      script = document.createElement("script");
-      script.src = `${import.meta.env.BASE_URL}scripts/pages/${slug}.js`;
-      script.async = false;
-      document.body.appendChild(script);
+      const add = (file) => {
+        const el = document.createElement("script");
+        el.src = `${import.meta.env.BASE_URL}scripts/${file}`;
+        el.async = false;
+        document.body.appendChild(el);
+        added.push(el);
+      };
+      if (siteNav) add("site-shell.js");
+      add(`pages/${slug}.js`);
     }, 0);
     return () => {
       clearTimeout(timer);
-      if (script) script.remove();
+      added.forEach((el) => el.remove());
+      // the shell offsets <body> for the fixed top bar; undo it for the next page
+      document.body.style.paddingTop = "";
+      document.body.style.overflow = "";
+      delete document.body.dataset.origPad;
     };
-  }, [slug]);
+  }, [slug, siteNav]);
 }

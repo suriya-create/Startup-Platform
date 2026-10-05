@@ -3,5 +3,5 @@ import "../styles/pages/apply-funding.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function ApplyFunding() {
-  return <PageRenderer slug="apply-funding" html={html} title="Apply for Funding - Startup" />;
+  return <PageRenderer siteNav slug="apply-funding" html={html} title="Apply for Funding - Startup" />;
 }

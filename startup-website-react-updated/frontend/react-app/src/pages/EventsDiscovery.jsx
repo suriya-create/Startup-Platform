@@ -3,5 +3,5 @@ import "../styles/pages/events-discovery.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function EventsDiscovery() {
-  return <PageRenderer slug="events-discovery" html={html} title="Explore Events - Startup" />;
+  return <PageRenderer siteNav slug="events-discovery" html={html} title="Explore Events - Startup" />;
 }

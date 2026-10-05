@@ -3,5 +3,5 @@ import "../styles/pages/new-business-plan.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function NewBusinessPlan() {
-  return <PageRenderer slug="new-business-plan" html={html} title="New Business Plan - Startup" />;
+  return <PageRenderer siteNav slug="new-business-plan" html={html} title="New Business Plan - Startup" />;
 }

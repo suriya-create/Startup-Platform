@@ -1176,3 +1176,47 @@
     font-size: clamp(11px, calc((100vw - 295px) / 43.3), 12.5px);
   }
 }
+
+/* ==========================================================================
+   NAVBAR BREAKPOINTS - authoritative layer (fluid tiers; overrides the older
+   layers above, which are kept only for the phone layout <= 768px).
+     >= 1500px   full desktop bar (unchanged)
+     1280-1499   compact links; Ask AI pill dropped (top bar + FAB cover it)
+     769-1279    logo + search/Ask AI/Sign In/Get Started + hamburger -> menu
+     <= 768px    phone layout: bottom bar (hamburger + Get Started)
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 1499px) {
+  .site-nav.site-nav.site-nav header.navbar .nav-utility .pill-btn,
+  .site-nav.site-nav.site-nav header.navbar > a.pill-btn.solid {
+    display: inline-flex !important;
+  }
+}
+@media (min-width: 769px) and (max-width: 1279px) {
+  .site-nav.site-nav.site-nav header.navbar {
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 0 clamp(16px, 3vw, 32px) !important;
+  }
+  .site-nav.site-nav.site-nav header.navbar nav { display: none !important; }
+  .site-nav.site-nav.site-nav header.navbar .nav-utility {
+    display: flex !important;
+    margin-left: auto;
+    gap: 8px;
+  }
+  .site-nav.site-nav.site-nav header.navbar > .hamburger {
+    display: flex !important;
+    order: 5;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1499px) {
+  .site-nav.site-nav.site-nav header.navbar {
+    padding: 0 clamp(20px, 2vw, 32px) !important;
+    gap: 12px;
+  }
+  .site-nav.site-nav.site-nav header.navbar nav { display: flex !important; }
+  .site-nav.site-nav.site-nav header.navbar .nav-links { gap: clamp(12px, 1.1vw, 18px); }
+  .site-nav.site-nav.site-nav header.navbar .nav-links li a { font-size: clamp(13px, .95vw, 14px); }
+  .site-nav.site-nav.site-nav header.navbar .nav-utility { gap: 8px; }
+  .site-nav.site-nav.site-nav header.navbar .nav-utility a.pill-btn[href="/ask-ai"] { display: none !important; }
+  .site-nav.site-nav.site-nav header.navbar .hamburger { display: none !important; }
+}

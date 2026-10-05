@@ -3,5 +3,5 @@ import "../styles/pages/investor-onboarding.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function InvestorOnboarding() {
-  return <PageRenderer slug="investor-onboarding" html={html} title="Investor Onboarding - Startup" />;
+  return <PageRenderer siteNav slug="investor-onboarding" html={html} title="Investor Onboarding - Startup" />;
 }

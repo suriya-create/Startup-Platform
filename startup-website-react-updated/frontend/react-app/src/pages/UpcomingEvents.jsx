@@ -3,5 +3,5 @@ import "../styles/pages/upcoming-events.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function UpcomingEvents() {
-  return <PageRenderer slug="upcoming-events" html={html} title="Upcoming Events - Startup" />;
+  return <PageRenderer siteNav slug="upcoming-events" html={html} title="Upcoming Events - Startup" />;
 }

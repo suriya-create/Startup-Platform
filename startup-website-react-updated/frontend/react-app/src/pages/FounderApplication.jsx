@@ -3,5 +3,5 @@ import "../styles/pages/founder-application.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function FounderApplication() {
-  return <PageRenderer slug="founder-application" html={html} title="Startup Founder Application - Startup" />;
+  return <PageRenderer siteNav slug="founder-application" html={html} title="Startup Founder Application - Startup" />;
 }

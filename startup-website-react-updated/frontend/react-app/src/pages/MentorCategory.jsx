@@ -3,5 +3,5 @@ import "../styles/pages/mentor-category.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function MentorCategory() {
-  return <PageRenderer slug="mentor-category" html={html} title="Mentor Category - Startup" />;
+  return <PageRenderer siteNav slug="mentor-category" html={html} title="Mentor Category - Startup" />;
 }

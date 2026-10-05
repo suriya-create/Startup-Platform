@@ -3,5 +3,5 @@ import "../styles/pages/sponsor-onboarding.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function SponsorOnboarding() {
-  return <PageRenderer slug="sponsor-onboarding" html={html} title="Sponsor Onboarding - Startup" />;
+  return <PageRenderer siteNav slug="sponsor-onboarding" html={html} title="Sponsor Onboarding - Startup" />;
 }

@@ -3,5 +3,5 @@ import "../styles/pages/sponsors.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function Sponsors() {
-  return <PageRenderer slug="sponsors" html={html} title="Find Sponsors - Startup" />;
+  return <PageRenderer siteNav slug="sponsors" html={html} title="Find Sponsors - Startup" />;
 }

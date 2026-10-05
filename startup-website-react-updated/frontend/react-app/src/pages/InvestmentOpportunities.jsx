@@ -3,5 +3,5 @@ import "../styles/pages/investment-opportunities.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function InvestmentOpportunities() {
-  return <PageRenderer slug="investment-opportunities" html={html} title="Investment Opportunities - Startup" />;
+  return <PageRenderer siteNav slug="investment-opportunities" html={html} title="Investment Opportunities - Startup" />;
 }

@@ -3,5 +3,5 @@ import "../styles/pages/company-registration.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function CompanyRegistration() {
-  return <PageRenderer slug="company-registration" html={html} title="Company Registration - Startup" />;
+  return <PageRenderer siteNav slug="company-registration" html={html} title="Company Registration - Startup" />;
 }

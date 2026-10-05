@@ -3,5 +3,5 @@ import "../styles/pages/mentor-profile.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function MentorProfile() {
-  return <PageRenderer slug="mentor-profile" html={html} title="Mentor Profile - Startup" />;
+  return <PageRenderer siteNav slug="mentor-profile" html={html} title="Mentor Profile - Startup" />;
 }

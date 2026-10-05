@@ -3,5 +3,5 @@ import "../styles/pages/community-feed.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function CommunityFeed() {
-  return <PageRenderer slug="community-feed" html={html} title="Community Feed - Startup" />;
+  return <PageRenderer siteNav slug="community-feed" html={html} title="Community Feed - Startup" />;
 }

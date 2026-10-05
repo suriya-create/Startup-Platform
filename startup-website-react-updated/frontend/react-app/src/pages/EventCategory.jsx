@@ -3,5 +3,5 @@ import "../styles/pages/event-category.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function EventCategory() {
-  return <PageRenderer slug="event-category" html={html} title="Event Category - Startup" />;
+  return <PageRenderer siteNav slug="event-category" html={html} title="Event Category - Startup" />;
 }

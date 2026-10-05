@@ -3,5 +3,5 @@ import "../styles/pages/client-dashboard.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function ClientDashboard() {
-  return <PageRenderer slug="client-dashboard" html={html} title="Client Dashboard - Startup" />;
+  return <PageRenderer siteNav slug="client-dashboard" html={html} title="Client Dashboard - Startup" />;
 }

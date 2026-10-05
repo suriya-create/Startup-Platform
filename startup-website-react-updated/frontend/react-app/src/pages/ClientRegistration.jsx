@@ -3,5 +3,5 @@ import "../styles/pages/client-registration.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function ClientRegistration() {
-  return <PageRenderer slug="client-registration" html={html} title="Client Registration - Startup" />;
+  return <PageRenderer siteNav slug="client-registration" html={html} title="Client Registration - Startup" />;
 }

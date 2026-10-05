@@ -3,5 +3,5 @@ import "../styles/pages/find-funding.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function FindFunding() {
-  return <PageRenderer slug="find-funding" html={html} title="Find Funding - Startup" />;
+  return <PageRenderer siteNav slug="find-funding" html={html} title="Find Funding - Startup" />;
 }

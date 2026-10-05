@@ -3,5 +3,5 @@ import "../styles/pages/professional-application.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function ProfessionalApplication() {
-  return <PageRenderer slug="professional-application" html={html} title="Professional Onboarding - Startup" />;
+  return <PageRenderer siteNav slug="professional-application" html={html} title="Professional Onboarding - Startup" />;
 }

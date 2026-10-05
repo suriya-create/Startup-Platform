@@ -3,5 +3,5 @@ import "../styles/pages/event-highlights.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function EventHighlights() {
-  return <PageRenderer slug="event-highlights" html={html} title="Event Highlights - Startup" />;
+  return <PageRenderer siteNav slug="event-highlights" html={html} title="Event Highlights - Startup" />;
 }

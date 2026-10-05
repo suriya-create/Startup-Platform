@@ -2,8 +2,10 @@ import { useEffect } from "react";
 import { useInternalLinkNav } from "../hooks/useInternalLinkNav";
 import { usePageScript } from "../hooks/usePageScript";
 import "../styles/site-navbar.css";
+import "../styles/site-footer.css";
 import "../styles/footer-responsive.css";
 import "../styles/app-header-responsive.css";
+import "../styles/site-flow.css";
 
 /**
  * Shared shell every converted page renders through: mounts the page's
@@ -16,7 +18,7 @@ import "../styles/app-header-responsive.css";
  */
 export default function PageRenderer({ slug, html, title, siteNav = false }) {
   const containerRef = useInternalLinkNav();
-  usePageScript(slug);
+  usePageScript(slug, siteNav);
 
   useEffect(() => {
     if (title) document.title = title;
@@ -30,7 +32,7 @@ export default function PageRenderer({ slug, html, title, siteNav = false }) {
 
   return (
     <div
-      className={`page-${slug}${siteNav ? " site-nav" : ""}`}
+      className={`page-${slug}${siteNav ? " site-nav" : ""}${siteNav && html.includes("flow-exit") ? " site-flow" : ""}`}
       ref={containerRef}
       dangerouslySetInnerHTML={{ __html: resolvedHtml }}
     />

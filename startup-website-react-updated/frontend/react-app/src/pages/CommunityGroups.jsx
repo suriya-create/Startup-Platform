@@ -3,5 +3,5 @@ import "../styles/pages/community-groups.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function CommunityGroups() {
-  return <PageRenderer slug="community-groups" html={html} title="Community Groups - Startup" />;
+  return <PageRenderer siteNav slug="community-groups" html={html} title="Community Groups - Startup" />;
 }

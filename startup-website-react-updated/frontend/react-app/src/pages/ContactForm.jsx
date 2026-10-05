@@ -3,5 +3,5 @@ import "../styles/pages/contact-form.css";
 import PageRenderer from "../components/PageRenderer";
 
 export default function ContactForm() {
-  return <PageRenderer slug="contact-form" html={html} title="Contact Us - Startup" />;
+  return <PageRenderer siteNav slug="contact-form" html={html} title="Contact Us - Startup" />;
 }
