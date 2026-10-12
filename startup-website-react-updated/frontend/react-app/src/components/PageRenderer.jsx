@@ -1,6 +1,8 @@
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import { useInternalLinkNav } from "../hooks/useInternalLinkNav";
+import "../styles/button-hover.css";
 import { usePageScript } from "../hooks/usePageScript";
+import { applyTopBarLayout, placeHamburger, resetTopBarLayout } from "../utils/topBarLayout";
 import "../styles/site-navbar.css";
 import "../styles/site-footer.css";
 import "../styles/footer-responsive.css";
@@ -23,6 +25,31 @@ export default function PageRenderer({ slug, html, title, siteNav = false }) {
   useEffect(() => {
     if (title) document.title = title;
   }, [title]);
+
+  // Runs after the markup is in the DOM but BEFORE the browser paints, so the navbar, the top bar and
+  // the page content are already in their final position on the first frame (no drop-in, no jump).
+  useLayoutEffect(() => {
+    if (!siteNav) {
+      resetTopBarLayout();
+      return undefined;
+    }
+    const container = containerRef.current;
+    const topBar = applyTopBarLayout(container);
+    placeHamburger(container);
+
+    // keep it exact if the bar's height changes later (web font swap, text reflow, rotation)
+    let ro;
+    if (topBar && window.ResizeObserver) {
+      ro = new ResizeObserver(() => applyTopBarLayout(container));
+      ro.observe(topBar);
+    }
+    const onResize = () => { applyTopBarLayout(container); placeHamburger(container); };
+    window.addEventListener("resize", onResize);
+    return () => {
+      if (ro) ro.disconnect();
+      window.removeEventListener("resize", onResize);
+    };
+  }, [siteNav, html, containerRef]);
 
   // The page markup was authored assuming the site is served from domain root
   // (src="/images/..."). Under a subpath deployment (e.g. GitHub Pages project

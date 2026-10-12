@@ -116,8 +116,8 @@
       </button>
 </div>
 <div class="controls">
-<button aria-label="Previous" class="ctrl-btn" id="prevBtn">‹</button>
-<button aria-label="Next" class="ctrl-btn" id="nextBtn">›</button>
+<button aria-label="Previous" class="ctrl-btn" id="prevBtn" type="button">‹</button>
+<button aria-label="Next" class="ctrl-btn" id="nextBtn" type="button">›</button>
 </div>
 </div>
 <!-- ---------- MODELS SECTION ---------- -->
@@ -125,8 +125,8 @@
 <div class="models-header">
 <h2>Explore Our Featured AI Products</h2>
 <div class="models-nav">
-<button aria-label="Previous models" class="chev-btn" id="modelsPrev">‹</button>
-<button aria-label="Next models" class="chev-btn" id="modelsNext">›</button>
+<button aria-label="Previous models" class="chev-btn" id="modelsPrev" type="button">‹</button>
+<button aria-label="Next models" class="chev-btn" id="modelsNext" type="button">›</button>
 </div>
 </div>
 <div class="models-track-wrap">
@@ -233,25 +233,25 @@
 <!-- ---------- NEXT SECTION HEADING ---------- -->
 <section class="remix-section">
 <h2 class="remix-heading">AI Products Ready to Explore</h2>
-<div class="remix-tabs">
-<button class="remix-tab active"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
+<div class="remix-tabs" role="tablist">
+<button type="button" role="tab" aria-selected="true" data-filter="featured" class="remix-tab active"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
 <polygon points="12 2 15 9 22 9.5 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9.5 9 9"></polygon>
 </svg></span> Featured</button>
-<button class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
+<button type="button" role="tab" aria-selected="false" data-filter="chat" class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
 <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
 </svg></span> Chat</button>
-<button class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
+<button type="button" role="tab" aria-selected="false" data-filter="vocial" class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
 <circle cx="12" cy="12" r="10"></circle>
 <line x1="2" x2="22" y1="12" y2="12"></line>
 <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
 </svg></span> Vocial</button>
-<button class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
+<button type="button" role="tab" aria-selected="false" data-filter="startup" class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
 <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
 <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
 <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
 <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
 </svg></span> Startup</button>
-<button class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
+<button type="button" role="tab" aria-selected="false" data-filter="skills" class="remix-tab"><span class="tab-icon"><svg fill="none" height="1em" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
 <circle cx="12" cy="12" r="9"></circle>
 <circle cx="12" cy="12" r="5"></circle>
 <circle cx="12" cy="12" fill="currentColor" r="1"></circle>
@@ -259,7 +259,7 @@
 </div>
 <div class="remix-divider"></div>
 <div class="remix-grid">
-<div class="remix-card">
+<div class="remix-card" data-category="chat">
 <div class="remix-art remix-art-snake" id="snakeArt">
 <div class="snake-hud">Length: 24</div>
 <div class="snake-leaderboard">
@@ -277,7 +277,7 @@
 <h3>Chat</h3>
 <p>Ask questions on any topic and receive accurate AI-generated responses.</p>
 </div>
-<div class="remix-card">
+<div class="remix-card" data-category="vocial">
 <div class="remix-art remix-art-window">
 <div class="window-caption top-left">TOKYO, JAPAN</div>
 <div class="window-caption top-right">SHINJUKU GYOEN<br/>NATIONAL GARDEN</div>
@@ -288,7 +288,7 @@
 <h3>Vocial</h3>
 <p>Translate text and voice across multiple languages with downloadable results.</p>
 </div>
-<div class="remix-card">
+<div class="remix-card" data-category="startup">
 <div class="remix-art remix-art-city">
 <div class="art-city-bg"></div>
 <div class="city-chat-badge">Chat open <svg fill="currentColor" height="1em" stroke="none" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">
@@ -298,7 +298,7 @@
 <h3>Startup</h3>
 <p>Get startup ideas, business planning support, and step-by-step guidance for building your business.</p>
 </div>
-<div class="remix-card">
+<div class="remix-card" data-category="skills">
 <div class="remix-art remix-art-city">
 <div class="art-city-bg"></div>
 <div class="city-chat-badge">Skills open <svg fill="currentColor" height="1em" stroke="none" style="vertical-align:-0.15em" viewbox="0 0 24 24" width="1em">

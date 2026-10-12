@@ -1,0 +1,34 @@
+/* --------------------------------------------------------------------------
+   AI Hub pages (ask-ai, pricing, documentation, features, login, ai-get-started)
+   All text content is pure white (#FFFFFF) on the black page.
+   Only text that sits on a white / light surface (white pill buttons, light badges)
+   stays black so it remains readable - see the "light surfaces" block at the end.
+   -------------------------------------------------------------------------- */
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started),
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) * {
+  color: #FFFFFF !important;
+}
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) ::placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+/* Light surfaces: white pill buttons, the yellow comic card, light badges / active filter.
+   White text would vanish here, so these stay black (#000000). */
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .get-started:not(.outline):not(.secondary):not(.solid-blue),
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .get-started:not(.outline):not(.secondary):not(.solid-blue) *,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .footer-signup,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .footer-signup *,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .recipe-filter--active,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .recipe-filter--active *,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .comic-issue,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .comic-issue *,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .plan-badge,
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .plan-badge * {
+  color: #000000 !important;
+}
+
+/* Navbar menu links were 85% opacity (greyish white) - make them full white. */
+:is(.page-ask-ai, .page-pricing, .page-documentation, .page-features, .page-login, .page-ai-get-started) .nav-links a {
+  opacity: 1 !important;
+}

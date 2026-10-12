@@ -4,6 +4,7 @@ import AboutUs from "./pages/AboutUs";
 import AiGetStarted from "./pages/AiGetStarted";
 import ApplyFunding from "./pages/ApplyFunding";
 import ProtectedRoute from "./components/ProtectedRoute";
+import ScrollToTop from "./components/ScrollToTop";
 import OAuthCallback from "./pages/OAuthCallback";
 import AskAi from "./pages/AskAi";
 import BookSession from "./pages/BookSession";
@@ -85,6 +86,8 @@ import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
+    <>
+    <ScrollToTop />
     <Routes>
         <Route path="/" element={<Index />} />
         <Route path="/about-us" element={<AboutUs />} />
@@ -176,5 +179,6 @@ export default function App() {
         <Route path="/upcoming-events" element={<UpcomingEvents />} />
         <Route path="*" element={<NotFound />} />
     </Routes>
+    </>
   );
 }

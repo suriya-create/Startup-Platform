@@ -17,26 +17,22 @@
      left the brand block orphaned and made the footer very tall. */
   [class*="page-"][class*="page-"] footer.site-footer .footer-top {
     grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-    gap: 32px 24px;
-  }
+    gap: 32px 24px}
   [class*="page-"][class*="page-"] footer.site-footer .footer-top .brand-block {
     grid-column: 1 / -1;
     display: flex;
     align-items: center;
     gap: 16px 36px;
-    flex-wrap: wrap;
-  }
+    flex-wrap: wrap}
   [class*="page-"][class*="page-"] footer.site-footer .footer-top .brand-block address {
     text-align: left;
-    margin: 0;
-  }
+    margin: 0}
 
   /* Contact | Follow sit side by side instead of one long stack. */
   [class*="page-"][class*="page-"] footer.site-footer .contact-follow {
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
     gap: 28px 32px;
-    margin-top: 36px;
-  }
+    margin-top: 36px}
 
   /* Partner lists: the desktop layout uses a 250px column gap. When the
      grid collapsed to one column that gap became a 250px VERTICAL hole.
@@ -45,8 +41,7 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 24px clamp(24px, 10vw, 120px);
     max-width: 560px;
-    text-align: left;
-  }
+    text-align: left}
 }
 
 /* Tablet only (768-1024px): comfortable touch targets for footer links.
@@ -59,17 +54,14 @@
   [class*="page-"][class*="page-"] footer.site-footer .partner-cols ul li a,
   [class*="page-"][class*="page-"] footer.site-footer .contact-block a {
     padding: 6px 0;
-    margin: -6px 0;
-  }
+    margin: -6px 0}
   [class*="page-"][class*="page-"] footer.site-footer .col ul li a::after,
   [class*="page-"][class*="page-"] footer.site-footer .partner-cols ul li a::after,
   [class*="page-"][class*="page-"] footer.site-footer .contact-block a::after {
-    bottom: 4px;
-  }
+    bottom: 4px}
   [class*="page-"][class*="page-"] footer.site-footer .socials a {
     width: 40px;
-    height: 40px;
-  }
+    height: 40px}
 }
 
 /* Footer logo: at its desktop size (320px) it dominated the tablet layout
@@ -77,33 +69,27 @@
 @media (min-width: 641px) and (max-width: 1024px) {
   [class*="page-"][class*="page-"] footer.site-footer .footer-top .brand-block .logo img {
     width: auto;
-    max-width: 200px;
-  }
+    max-width: 200px}
 }
 
 /* Small tablet / large phone: two link columns per row. */
 @media (max-width: 768px) {
   [class*="page-"][class*="page-"] footer.site-footer .footer-top {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important}
 }
 
 /* Phone: brand block centred, contact/follow stacked. */
 @media (max-width: 640px) {
   [class*="page-"][class*="page-"] footer.site-footer .footer-top .brand-block {
     justify-content: center;
-    text-align: center;
-  }
+    text-align: center}
   [class*="page-"][class*="page-"] footer.site-footer .footer-top .brand-block address {
-    text-align: center;
-  }
+    text-align: center}
   [class*="page-"][class*="page-"] footer.site-footer .contact-follow {
-    grid-template-columns: minmax(0, 1fr);
-  }
+    grid-template-columns: minmax(0, 1fr)}
 }
 
 @media (max-width: 420px) {
   [class*="page-"][class*="page-"] footer.site-footer .partner-cols {
-    column-gap: 20px;
-  }
+    column-gap: 20px}
 }

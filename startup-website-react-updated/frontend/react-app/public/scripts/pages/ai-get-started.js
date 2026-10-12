@@ -52,7 +52,7 @@
     const score = passwordScore(passwordInput.value);
     const pct = (score / 4) * 100;
     pwStrengthBar.style.width = pct + '%';
-    pwStrengthBar.style.background = score <= 1 ? '#ff6767' : score === 2 ? '#ffb84d' : score === 3 ? '#63e6ff' : '#4fd67a';
+    pwStrengthBar.style.background = score <= 1 ? '#E42527' : score === 2 ? '#F9B21D' : score === 3 ? '#CADCED' : '#049949';
   }
   function validatePassword(){
     const v = passwordInput.value;

@@ -30,8 +30,7 @@
     min-height: 0;
     width: clamp(96px, 26vw, 120px);
     aspect-ratio: 298 / 115;
-    overflow: hidden;
-  }
+    overflow: hidden}
   [class*="page-"][class*="page-"] .gs-logo .logo-img-main {
     position: absolute;
     left: -33.9%;
@@ -41,8 +40,7 @@
     min-width: 0;
     max-width: none;
     margin: 0;
-    padding: 0;
-  }
+    padding: 0}
 }
 
 /* ==========================================================================
@@ -54,21 +52,17 @@
    ========================================================================== */
 @media (max-width: 768px) {
   [class*="page-"][class*="page-"] .navbar-top .logo-top {
-    font-size: 12px;
-  }
+    font-size: 12px}
   [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
-    line-height: 1.25;
-  }
+    line-height: 1.25}
 }
 @media (max-width: 480px) {
   [class*="page-"][class*="page-"] .navbar-top .logo-top {
-    font-size: 11px;
-  }
+    font-size: 11px}
   [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
     white-space: normal;
     overflow: visible;
-    text-overflow: clip;
-  }
+    text-overflow: clip}
 }
 
 /* ==========================================================================
@@ -84,6 +78,5 @@
 @media (min-width: 769px) and (max-width: 984px) {
   [class*="page-"][class*="page-"] .navbar-top .logo-top > span:first-child {
     font-size: clamp(13px, calc((100vw - 380px) / 28), 22px);
-    white-space: nowrap;
-  }
+    white-space: nowrap}
 }

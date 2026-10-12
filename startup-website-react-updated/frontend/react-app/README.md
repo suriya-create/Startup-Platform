@@ -162,8 +162,7 @@ JS interactions are preserved exactly as they were.
 ## Fixed while converting
 
 - `pages/skills.html`'s missing `bg.jpg` background reference (a pre-existing issue,
-  not introduced by this conversion) now points at the closest existing asset,
-  `images/bg.png`.
+  not introduced by this conversion) now uses a plain white section background.
 - A handful of the original JS files had a client-side "search → redirect" feature
   that still pointed at pre-rename filenames (`home.html`, `about us.html`,
   `Contact us.html`, `Investors.html`). Those now point at the correct routes

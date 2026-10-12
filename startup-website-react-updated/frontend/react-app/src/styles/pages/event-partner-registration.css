@@ -1,47 +1,38 @@
 .page-event-partner-registration {
-  --red:#e8242a;
-  --red-dark:#c81e24;
-  --navy:#3e5e9e;
-  --navy-dark:#12203a;
-  --text:#1c1c1c;
-  --muted:#000000;
+  --red:var(--primary-red);
+  --red-dark:var(--red-dark);
+  --navy:var(--primary-blue);
+  --navy-dark:var(--black);
+  --text:var(--black);
+  --muted: var(--paragraph-color);
   --border:#ececec;
-  --bg-tint:#fbf3ee;
-  --success:#1fa972;
-}
+  --bg-tint:var(--yellow-50);
+  --success:var(--primary-green)}
 .page-event-partner-registration * {
   box-sizing:border-box;
   margin:0;
-  padding:0;
-}
+  padding:0}
 .page-event-partner-registration {
   overflow-x:hidden;
-  max-width:100%;
-}
+  max-width:100%}
 .page-event-partner-registration {
   font-family:'Poppins',sans-serif;
   color:var(--text);
-  background:#fbfbfc;
-  -webkit-font-smoothing:antialiased;
-}
+  background:var(--blue-50);
+  -webkit-font-smoothing:antialiased}
 .page-event-partner-registration img, .page-event-partner-registration svg {
   display:block;
-  max-width:100%;
-}
+  max-width:100%}
 .page-event-partner-registration a {
   text-decoration:none;
-  color:inherit;
-}
+  color:inherit}
 .page-event-partner-registration button {
   font-family:inherit;
-  cursor:pointer;
-}
+  cursor:pointer}
 .page-event-partner-registration ul {
-  list-style:none;
-}
+  list-style:none}
 .page-event-partner-registration input, .page-event-partner-registration select, .page-event-partner-registration textarea {
-  font-family:inherit;
-}
+  font-family:inherit}
 .page-event-partner-registration .gs-topbar {
   display:flex;
   align-items:center;
@@ -51,13 +42,11 @@
   border-bottom:1px solid var(--border);
   background:#fff;
   position:sticky;
-  z-index:200;
-}
+  z-index:200}
 .page-event-partner-registration .gs-logo {
   display:flex;
   align-items:center;
-  text-decoration:none;
-}
+  text-decoration:none}
 .page-event-partner-registration .logo-img-main {
   margin: 0;
   height: clamp(40px, 4vw, 200px);
@@ -65,8 +54,12 @@
   min-width: 48px;
   max-width: 220px;
   object-fit: contain;
+<<<<<<< HEAD
   padding: 0;
 }
+=======
+  padding: 0}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .gs-exit {
   font-size:13.5px;
   font-weight:600;
@@ -75,29 +68,24 @@
   align-items:center;
   gap:6px;
   padding:8px 14px;
-  border-radius:8px;
-}
+  border-radius:8px}
 .page-event-partner-registration .gs-exit:hover {
   background:var(--bg-tint);
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .gs-exit svg {
   width:15px;
-  height:15px;
-}
+  height:15px}
 .page-event-partner-registration .gs-stepper-wrap {
   background:#fff;
   border-bottom:1px solid var(--border);
-  padding:32px 40px 36px;
-}
+  padding:32px 40px 36px}
 .page-event-partner-registration .gs-stepper {
   max-width:920px;
   margin:0 auto;
   display:flex;
   align-items:flex-start;
   justify-content:space-between;
-  position:relative;
-}
+  position:relative}
 .page-event-partner-registration .gs-stepper::before {
   content:"";
   position:absolute;
@@ -106,8 +94,7 @@
   right:24px;
   height:2px;
   background:var(--border);
-  z-index:0;
-}
+  z-index:0}
 .page-event-partner-registration .gs-stepper-fill {
   position:absolute;
   top:15px;
@@ -115,8 +102,7 @@
   height:2px;
   background:var(--red);
   z-index:1;
-  width:0%;
-}
+  width:0%}
 .page-event-partner-registration .gs-step {
   position:relative;
   z-index:2;
@@ -125,8 +111,7 @@
   align-items:center;
   gap:8px;
   flex:1;
-  text-align:center;
-}
+  text-align:center}
 .page-event-partner-registration .gs-step .dot {
   width:32px;
   height:32px;
@@ -138,109 +123,91 @@
   justify-content:center;
   font-size:13px;
   font-weight:700;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .gs-step .lbl {
   font-size:11.5px;
   font-weight:600;
   color:var(--muted);
-  max-width:80px;
-}
+  max-width:80px}
 .page-event-partner-registration .gs-step.active .dot {
   border-color:var(--red);
   color:var(--red);
   background:#fff;
-  box-shadow:0 0 0 4px rgba(232,36,42,.12);
-}
+  box-shadow:0 0 0 4px rgba(228,37,39,.12)}
 .page-event-partner-registration .gs-step.active .lbl {
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .gs-step.done .dot {
   background:var(--red);
   border-color:var(--red);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .gs-step.done .lbl {
-  color:var(--text);
-}
+  color:var(--text)}
 .page-event-partner-registration .gs-step.done .dot::after {
-  content:"✓";
-}
+  content:"✓"}
 .page-event-partner-registration .gs-step.done .dot span {
-  display:none;
-}
+  display:none}
 @media (min-width:769px) {
 .page-event-partner-registration {
-  padding-top: 0px !important;
-}
+  padding-top: 0px !important}
 
 }
 @media (max-width:768px) {
 .page-event-partner-registration .gs-stepper .lbl {
-  display:none;
-}
+  display:none}
 .page-event-partner-registration .gs-topbar {
-  padding:14px 18px;
-}
+  padding:14px 18px}
 .page-event-partner-registration .gs-stepper-wrap {
-  padding:18px 18px 22px;
-}
+  padding:18px 18px 22px}
 .page-event-partner-registration .logo-img-main {
   height: clamp(32px, 7vw, 200px);
   margin:0;
-  padding:0;
-}
+  padding:0}
 
 }
 .page-event-partner-registration .gs-main {
   max-width:900px;
   margin:0 auto;
-  padding:48px 24px 80px;
-}
+  padding:48px 24px 80px}
 .page-event-partner-registration .gs-panel {
-  display:none;
-}
+  display:none}
 .page-event-partner-registration .gs-panel.active {
+<<<<<<< HEAD
   display:block;
 }
+=======
+  display:block}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .gs-head {
   text-align:center;
-  margin-bottom:36px;
-}
+  margin-bottom:36px}
 .page-event-partner-registration .gs-head h1 {
   font-size:32px;
   font-weight:800;
-  color:var(--navy-dark);
-  margin-bottom:10px;
-}
+  color: var(--heading-color);
+  margin-bottom:10px}
 .page-event-partner-registration .gs-head p {
   font-size:15px;
   color:var(--muted);
   max-width:520px;
   margin:0 auto;
-  line-height:1.6;
-}
+  line-height:1.6}
 @media (max-width:576px) {
 .page-event-partner-registration .gs-head h1 {
-  font-size:24px;
-}
+  font-size:24px}
 
 }
 .page-event-partner-registration .role-grid {
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:18px;
-}
+  gap:18px}
 @media (max-width:900px) {
 .page-event-partner-registration .role-grid {
-  grid-template-columns:repeat(2,1fr);
-}
+  grid-template-columns:repeat(2,1fr)}
 
 }
 @media (max-width:520px) {
 .page-event-partner-registration .role-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .role-card {
@@ -251,17 +218,14 @@
   cursor:pointer;
   display:flex;
   flex-direction:column;
-  gap:10px;
-}
+  gap:10px}
 .page-event-partner-registration .role-card:hover {
-  box-shadow:0 16px 30px rgba(20,33,58,.10);
-  border-color:#dfe3ea;
-}
+  box-shadow:0 16px 30px rgba(0,0,0,.10);
+  border-color:var(--border-color)}
 .page-event-partner-registration .role-card.selected {
   border-color:var(--red);
-  box-shadow:0 16px 30px rgba(232,36,42,.14);
-  background:#fff9f8;
-}
+  box-shadow:0 16px 30px rgba(228,37,39,.14);
+  background:var(--red-50)}
 .page-event-partner-registration .role-card .icon {
   width:46px;
   height:46px;
@@ -270,27 +234,27 @@
   display:flex;
   align-items:center;
   justify-content:center;
+<<<<<<< HEAD
   color:var(--red);
 }
+=======
+  color:var(--red)}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .role-card.selected .icon {
   background:var(--red);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .role-card .icon svg {
   width:22px;
-  height:22px;
-}
+  height:22px}
 .page-event-partner-registration .role-card h3 {
   font-size:15.5px;
   font-weight:700;
-  color:var(--text);
-}
+  color: var(--heading-color)}
 .page-event-partner-registration .role-card p {
   font-size:12.5px;
   color:var(--muted);
   line-height:1.5;
-  flex:1;
-}
+  flex:1}
 .page-event-partner-registration .role-card .continue-btn {
   margin-top:6px;
   font-size:12.5px;
@@ -299,44 +263,40 @@
   display:flex;
   align-items:center;
   gap:5px;
-  opacity:0;
-}
+  opacity:0}
 .page-event-partner-registration .role-card:hover .continue-btn, .page-event-partner-registration .role-card.selected .continue-btn {
-  opacity:1;
-}
+  opacity:1}
 .page-event-partner-registration .role-card .continue-btn svg {
   width:13px;
+<<<<<<< HEAD
   height:13px;
 }
+=======
+  height:13px}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .gs-form-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:18px;
-}
+  gap:18px}
 @media (max-width:640px) {
 .page-event-partner-registration .gs-form-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .gs-field {
   display:flex;
   flex-direction:column;
-  gap:7px;
-}
+  gap:7px}
 .page-event-partner-registration .gs-field.full {
-  grid-column:1 / -1;
-}
+  grid-column:1 / -1}
 .page-event-partner-registration .gs-field label {
   font-size:13px;
   font-weight:600;
-  color:var(--text);
-}
+  color:var(--text)}
 .page-event-partner-registration .gs-field .optional {
   color:var(--muted);
   font-weight:400;
-  font-size:11.5px;
-}
+  font-size:11.5px}
 .page-event-partner-registration .gs-field input[type="text"], .page-event-partner-registration .gs-field input[type="email"], .page-event-partner-registration .gs-field input[type="password"], .page-event-partner-registration .gs-field input[type="tel"], .page-event-partner-registration .gs-field input[type="url"], .page-event-partner-registration .gs-field input[type="number"], .page-event-partner-registration .gs-field select, .page-event-partner-registration .gs-field textarea {
   border:1.5px solid var(--border);
   border-radius:10px;
@@ -345,56 +305,45 @@
   color:var(--text);
   outline:none;
   width:100%;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .gs-field textarea {
   resize:vertical;
-  min-height:90px;
-}
+  min-height:90px}
 .page-event-partner-registration .gs-field input:focus, .page-event-partner-registration .gs-field select:focus, .page-event-partner-registration .gs-field textarea:focus {
   border-color:var(--red);
-  box-shadow:0 0 0 4px rgba(232,36,42,.08);
-}
+  box-shadow:0 0 0 4px rgba(228,37,39,.08)}
 .page-event-partner-registration .gs-error {
   font-size:12px;
   color:var(--red);
   display:none;
-  margin-top:2px;
-}
+  margin-top:2px}
 .page-event-partner-registration .gs-field.invalid input, .page-event-partner-registration .gs-field.invalid select, .page-event-partner-registration .gs-field.invalid textarea {
-  border-color:var(--red);
-}
+  border-color:var(--red)}
 .page-event-partner-registration .gs-field.invalid .gs-error {
-  display:block;
-}
+  display:block}
 .page-event-partner-registration .gs-checkbox-row {
   display:flex;
   align-items:flex-start;
   gap:10px;
-  margin-top:6px;
-}
+  margin-top:6px}
 .page-event-partner-registration .gs-checkbox-row input {
   width:17px;
   height:17px;
   margin-top:2px;
   accent-color:var(--red);
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .gs-checkbox-row label {
   font-size:13px;
   color:var(--muted);
-  line-height:1.5;
-}
+  line-height:1.5}
 .page-event-partner-registration .gs-checkbox-row a {
   color:var(--red);
-  font-weight:600;
-}
+  font-weight:600}
 .page-event-partner-registration .gs-social {
   display:flex;
   flex-direction:column;
   gap:10px;
-  margin:22px 0;
-}
+  margin:22px 0}
 .page-event-partner-registration .gs-social button {
   display:flex;
   align-items:center;
@@ -406,45 +355,38 @@
   font-size:13.5px;
   font-weight:600;
   background:#fff;
-  color:var(--text);
-}
+  color:var(--text)}
 .page-event-partner-registration .gs-social button:hover {
   border-color:var(--navy);
-  background:var(--bg-tint);
-}
+  background:var(--bg-tint)}
 .page-event-partner-registration .gs-social svg {
   width:18px;
   height:18px;
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .gs-divider {
   display:flex;
   align-items:center;
   gap:12px;
   margin:22px 0;
   color:var(--muted);
-  font-size:12px;
-}
+  font-size:12px}
 .page-event-partner-registration .gs-divider::before, .page-event-partner-registration .gs-divider::after {
   content:"";
   flex:1;
   height:1px;
-  background:var(--border);
-}
+  background:var(--border)}
 .page-event-partner-registration .gs-card {
   background:#fff;
   border:1px solid var(--border);
   border-radius:20px;
   padding:40px;
-  box-shadow:0 20px 50px rgba(20,33,58,.06);
+  box-shadow:0 20px 50px rgba(0,0,0,.06);
   max-width:560px;
-  margin:0 auto;
-}
+  margin:0 auto}
 @media (max-width:576px) {
 .page-event-partner-registration .gs-card {
   padding:26px 20px;
-  border-radius:16px;
-}
+  border-radius:16px}
 
 }
 .page-event-partner-registration .gs-btn {
@@ -457,41 +399,32 @@
   font-size:14px;
   font-weight:700;
   border:1.5px solid transparent;
-  cursor:pointer;
-}
+  cursor:pointer}
 .page-event-partner-registration .gs-btn-primary {
   background:var(--red);
   color:#fff;
-  box-shadow:0 10px 24px rgba(232,36,42,.28);
-}
+  box-shadow:0 10px 24px rgba(228,37,39,.28)}
 .page-event-partner-registration .gs-btn-primary:hover {
   background:var(--red-dark);
-  box-shadow:0 14px 30px rgba(232,36,42,.36);
-}
+  box-shadow:0 14px 30px rgba(228,37,39,.36)}
 .page-event-partner-registration .gs-btn-outline {
   background:#fff;
   border-color:var(--border);
-  color:var(--text);
-}
+  color:var(--text)}
 .page-event-partner-registration .gs-btn-outline:hover {
   border-color:var(--navy);
-  color:var(--navy);
-}
+  color:var(--navy)}
 .page-event-partner-registration .gs-btn-block {
-  width:100%;
-}
+  width:100%}
 .page-event-partner-registration .gs-btn:disabled {
   opacity:.55;
-  cursor:not-allowed;
-}
+  cursor:not-allowed}
 .page-event-partner-registration .gs-actions {
   display:flex;
   gap:12px;
-  margin-top:28px;
-}
+  margin-top:28px}
 .page-event-partner-registration .gs-actions .gs-btn {
-  flex:1;
-}
+  flex:1}
 .page-event-partner-registration .verify-icon {
   width:64px;
   height:64px;
@@ -501,18 +434,15 @@
   display:flex;
   align-items:center;
   justify-content:center;
-  margin:0 auto 20px;
-}
+  margin:0 auto 20px}
 .page-event-partner-registration .verify-icon svg {
   width:30px;
-  height:30px;
-}
+  height:30px}
 .page-event-partner-registration .code-inputs {
   display:flex;
   gap:10px;
   justify-content:center;
-  margin:26px 0 10px;
-}
+  margin:26px 0 10px}
 .page-event-partner-registration .code-inputs input {
   width:48px;
   height:56px;
@@ -521,37 +451,30 @@
   font-weight:700;
   border:1.5px solid var(--border);
   border-radius:10px;
-  outline:none;
-}
+  outline:none}
 .page-event-partner-registration .code-inputs input:focus {
   border-color:var(--red);
-  box-shadow:0 0 0 4px rgba(232,36,42,.08);
-}
+  box-shadow:0 0 0 4px rgba(228,37,39,.08)}
 @media (max-width:400px) {
 .page-event-partner-registration .code-inputs {
-  gap:6px;
-}
+  gap:6px}
 .page-event-partner-registration .code-inputs input {
   width:40px;
   height:48px;
-  font-size:18px;
-}
+  font-size:18px}
 
 }
 .page-event-partner-registration .resend-row {
   text-align:center;
   font-size:13px;
   color:var(--muted);
-  margin-top:16px;
-}
+  margin-top:16px}
 .page-event-partner-registration .resend-row button {
   color:var(--red);
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .resend-row button:disabled {
   color:var(--muted);
-  cursor:default;
-}
+  cursor:default}
 .page-event-partner-registration .gs-toast {
   position:fixed;
   bottom:24px;
@@ -565,18 +488,15 @@
   opacity:0;
   pointer-events:none;
   z-index:500;
-  box-shadow:0 14px 30px rgba(0,0,0,.25);
-}
+  box-shadow:0 14px 30px rgba(0,0,0,.25)}
 .page-event-partner-registration .gs-toast.show {
-  opacity:1;
-}
+  opacity:1}
 .page-event-partner-registration .upload-row {
   display:flex;
   gap:24px;
   align-items:center;
   margin-bottom:28px;
-  flex-wrap:wrap;
-}
+  flex-wrap:wrap}
 .page-event-partner-registration .avatar-upload {
   width:88px;
   height:88px;
@@ -590,20 +510,16 @@
   flex-shrink:0;
   background:var(--bg-tint);
   overflow:hidden;
-  position:relative;
-}
+  position:relative}
 .page-event-partner-registration .avatar-upload:hover {
-  border-color:var(--red);
-}
+  border-color:var(--red)}
 .page-event-partner-registration .avatar-upload svg {
   width:24px;
-  height:24px;
-}
+  height:24px}
 .page-event-partner-registration .avatar-upload img {
   width:100%;
   height:100%;
-  object-fit:cover;
-}
+  object-fit:cover}
 .page-event-partner-registration .cover-upload {
   flex:1;
   min-width:200px;
@@ -621,48 +537,45 @@
   background:var(--bg-tint);
   overflow:hidden;
   background-size:cover;
-  background-position:center;
-}
+  background-position:center}
 .page-event-partner-registration .cover-upload:hover {
-  border-color:var(--red);
-}
+  border-color:var(--red)}
 .page-event-partner-registration .cover-upload svg {
   width:18px;
-  height:18px;
-}
+  height:18px}
 .page-event-partner-registration .gs-success {
   text-align:center;
-  padding:20px 0;
-}
+  padding:20px 0}
 .page-event-partner-registration .success-icon {
   width:92px;
   height:92px;
   border-radius:50%;
-  background:linear-gradient(135deg,var(--success),#17c986);
+  background:linear-gradient(135deg,var(--success),var(--primary-green));
   display:flex;
   align-items:center;
   justify-content:center;
   margin:0 auto 26px;
+<<<<<<< HEAD
   box-shadow:0 16px 34px rgba(31,169,114,.32);
 }
+=======
+  box-shadow:0 16px 34px rgba(4,153,73,.32)}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .success-icon svg {
   width:44px;
   height:44px;
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .gs-success h1 {
   font-size:30px;
   font-weight:800;
-  color:var(--navy-dark);
-  margin-bottom:10px;
-}
+  color: var(--heading-color);
+  margin-bottom:10px}
 .page-event-partner-registration .gs-success p {
   font-size:15px;
   color:var(--muted);
   max-width:440px;
   margin:0 auto 6px;
-  line-height:1.6;
-}
+  line-height:1.6}
 .page-event-partner-registration .redirect-note {
   font-size:12.5px;
   color:var(--muted);
@@ -672,56 +585,51 @@
   gap:8px;
   background:var(--bg-tint);
   padding:8px 16px;
-  border-radius:20px;
-}
+  border-radius:20px}
 .page-event-partner-registration .redirect-note .spin {
   width:13px;
   height:13px;
   border:2px solid var(--border);
   border-top-color:var(--red);
+<<<<<<< HEAD
   border-radius:50%;
 }
+=======
+  border-radius:50%}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration .gs-success .gs-actions {
   max-width:380px;
-  margin:26px auto 0;
-}
+  margin:26px auto 0}
 .page-event-partner-registration .tag-input-hint {
   font-size:11.5px;
   color:var(--muted);
-  margin-top:2px;
-}
+  margin-top:2px}
 .page-event-partner-registration .gs-card.wide {
-  max-width:760px;
-}
+  max-width:760px}
 .page-event-partner-registration .gs-section-label {
   font-size:12.5px;
   font-weight:700;
   color:var(--red);
   text-transform:uppercase;
   letter-spacing:.04em;
-  margin:26px 0 12px;
-}
+  margin:26px 0 12px}
 .page-event-partner-registration .gs-section-label:first-child {
-  margin-top:0;
-}
+  margin-top:0}
 .page-event-partner-registration .team-list {
   display:flex;
   flex-direction:column;
   gap:14px;
-  margin-bottom:18px;
-}
+  margin-bottom:18px}
 .page-event-partner-registration .team-member-card {
   border:1.5px solid var(--border);
   border-radius:14px;
   padding:16px 18px;
   display:flex;
   align-items:center;
-  gap:14px;
-}
+  gap:14px}
 .page-event-partner-registration .team-member-card:hover {
-  border-color:#dfe3ea;
-  box-shadow:0 10px 22px rgba(20,33,58,.06);
-}
+  border-color:var(--border-color);
+  box-shadow:0 10px 22px rgba(0,0,0,.06)}
 .page-event-partner-registration .team-member-avatar {
   width:44px;
   height:44px;
@@ -733,27 +641,22 @@
   align-items:center;
   justify-content:center;
   font-weight:700;
-  font-size:15px;
-}
+  font-size:15px}
 .page-event-partner-registration .team-member-info {
   flex:1;
-  min-width:0;
-}
+  min-width:0}
 .page-event-partner-registration .team-member-info h4 {
   font-size:14px;
   font-weight:700;
-  color:var(--text);
-}
+  color: var(--heading-color)}
 .page-event-partner-registration .team-member-info p {
   font-size:12px;
   color:var(--muted);
-  margin-top:2px;
-}
+  margin-top:2px}
 .page-event-partner-registration .team-member-actions {
   display:flex;
   gap:8px;
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .team-member-actions button {
   width:32px;
   height:32px;
@@ -763,16 +666,13 @@
   display:flex;
   align-items:center;
   justify-content:center;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .team-member-actions button:hover {
   border-color:var(--red);
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .team-member-actions button svg {
   width:14px;
-  height:14px;
-}
+  height:14px}
 .page-event-partner-registration .add-member-btn {
   border:1.5px dashed var(--border);
   border-radius:14px;
@@ -785,16 +685,13 @@
   font-size:13.5px;
   font-weight:600;
   width:100%;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .add-member-btn:hover {
   border-color:var(--red);
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .add-member-btn svg {
   width:16px;
-  height:16px;
-}
+  height:16px}
 .page-event-partner-registration .mini-form {
   border:1.5px solid var(--border);
   border-radius:14px;
@@ -802,33 +699,27 @@
   margin-bottom:16px;
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:12px;
-}
+  gap:12px}
 @media (max-width:560px) {
 .page-event-partner-registration .mini-form {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .mini-form .full {
-  grid-column:1/-1;
-}
+  grid-column:1/-1}
 .page-event-partner-registration .mini-form-actions {
   grid-column:1/-1;
   display:flex;
   gap:10px;
   justify-content:flex-end;
-  margin-top:4px;
-}
+  margin-top:4px}
 .page-event-partner-registration .dropzone-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:16px;
-}
+  gap:16px}
 @media (max-width:560px) {
 .page-event-partner-registration .dropzone-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .dropzone {
@@ -838,41 +729,34 @@
   text-align:center;
   cursor:pointer;
   background:var(--bg-tint);
-  position:relative;
-}
+  position:relative}
 .page-event-partner-registration .dropzone:hover, .page-event-partner-registration .dropzone.dragover {
   border-color:var(--red);
-  background:#fff5f4;
-}
+  background:var(--red-50)}
 .page-event-partner-registration .dropzone svg {
   width:26px;
   height:26px;
   color:var(--red);
-  margin:0 auto 10px;
-}
+  margin:0 auto 10px}
 .page-event-partner-registration .dropzone .dz-title {
   font-size:13px;
   font-weight:700;
-  color:var(--text);
-}
+  color: var(--heading-color)}
 .page-event-partner-registration .dropzone .dz-hint {
   font-size:11px;
   color:var(--muted);
-  margin-top:4px;
-}
+  margin-top:4px}
 .page-event-partner-registration .dropzone .dz-file {
   font-size:12px;
   font-weight:600;
   color:var(--success);
   margin-top:8px;
-  word-break:break-all;
-}
+  word-break:break-all}
 .page-event-partner-registration .dropzone input[type="file"] {
   position:absolute;
   inset:0;
   opacity:0;
-  cursor:pointer;
-}
+  cursor:pointer}
 .page-event-partner-registration .dropzone.optional::after {
   content:"Optional";
   position:absolute;
@@ -882,72 +766,59 @@
   font-weight:700;
   color:var(--muted);
   text-transform:uppercase;
-  letter-spacing:.03em;
-}
+  letter-spacing:.03em}
 .page-event-partner-registration .review-block {
   border:1.5px solid var(--border);
   border-radius:14px;
   padding:18px 20px;
-  margin-bottom:14px;
-}
+  margin-bottom:14px}
 .page-event-partner-registration .review-block-head {
   display:flex;
   align-items:center;
   justify-content:space-between;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .review-block-head h4 {
   font-size:14px;
   font-weight:700;
-  color:var(--navy-dark);
-}
+  color: var(--heading-color)}
 .page-event-partner-registration .review-block-head button {
   font-size:12px;
   font-weight:700;
   color:var(--red);
   display:flex;
   align-items:center;
-  gap:4px;
-}
+  gap:4px}
 .page-event-partner-registration .review-block-head button svg {
   width:12px;
-  height:12px;
-}
+  height:12px}
 .page-event-partner-registration .review-row {
   display:flex;
   justify-content:space-between;
   gap:16px;
   font-size:12.5px;
   padding:6px 0;
-  border-top:1px solid #f4f4f4;
-}
+  border-top:1px solid #f4f4f4}
 .page-event-partner-registration .review-row:first-child {
-  border-top:none;
-}
+  border-top:none}
 .page-event-partner-registration .review-row .k {
   color:var(--muted);
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .review-row .v {
   color:var(--text);
   font-weight:600;
   text-align:right;
-  word-break:break-word;
-}
+  word-break:break-word}
 .page-event-partner-registration .status-timeline {
   display:flex;
   flex-direction:column;
-  gap:0;
-}
+  gap:0}
 .page-event-partner-registration .status-item {
   display:flex;
   gap:16px;
   position:relative;
-  padding-bottom:28px;
-}
+  padding-bottom:28px}
 .page-event-partner-registration .status-item:last-child {
-  padding-bottom:0;
-}
+  padding-bottom:0}
 .page-event-partner-registration .status-item::before {
   content:"";
   position:absolute;
@@ -955,11 +826,9 @@
   top:34px;
   bottom:0;
   width:2px;
-  background:var(--border);
-}
+  background:var(--border)}
 .page-event-partner-registration .status-item:last-child::before {
-  display:none;
-}
+  display:none}
 .page-event-partner-registration .status-dot {
   width:32px;
   height:32px;
@@ -973,32 +842,26 @@
   border:2px solid var(--border);
   color:var(--muted);
   background:#fff;
-  z-index:1;
-}
+  z-index:1}
 .page-event-partner-registration .status-item.approved .status-dot {
   background:var(--success);
   border-color:var(--success);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .status-item.inreview .status-dot {
   border-color:var(--red);
   color:var(--red);
-  box-shadow:0 0 0 4px rgba(232,36,42,.12);
-}
+  box-shadow:0 0 0 4px rgba(228,37,39,.12)}
 .page-event-partner-registration .status-content {
   flex:1;
-  padding-top:4px;
-}
+  padding-top:4px}
 .page-event-partner-registration .status-content h4 {
   font-size:14px;
   font-weight:700;
-  color:var(--text);
-}
+  color: var(--heading-color)}
 .page-event-partner-registration .status-content p {
   font-size:12px;
   color:var(--muted);
-  margin-top:3px;
-}
+  margin-top:3px}
 .page-event-partner-registration .status-badge {
   display:inline-flex;
   align-items:center;
@@ -1009,20 +872,16 @@
   border-radius:20px;
   margin-top:8px;
   text-transform:uppercase;
-  letter-spacing:.03em;
-}
+  letter-spacing:.03em}
 .page-event-partner-registration .status-badge.approved {
-  background:#e6f7ef;
-  color:var(--success);
-}
+  background:var(--green-100);
+  color:var(--success)}
 .page-event-partner-registration .status-badge.inreview {
-  background:#fde9e9;
-  color:var(--red);
-}
+  background:var(--red-50);
+  color:var(--red)}
 .page-event-partner-registration .status-badge.pending {
   background:#f1f2f4;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .dash-nav {
   display:flex;
   flex-wrap:wrap;
@@ -1032,45 +891,37 @@
   border-bottom:1px solid var(--border);
   position:sticky;
   top:65px;
-  z-index:150;
-}
+  z-index:150}
 .page-event-partner-registration .dash-nav a {
   font-size:13px;
   font-weight:600;
   color:var(--muted);
   padding:8px 12px;
-  border-radius:8px;
-}
+  border-radius:8px}
 .page-event-partner-registration .dash-nav a:hover, .page-event-partner-registration .dash-nav a.active {
   background:var(--bg-tint);
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .dash-cards {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
+  gap:18px}
 @media (max-width:900px) {
 .page-event-partner-registration .dash-cards {
-  grid-template-columns:repeat(2,1fr);
-}
+  grid-template-columns:repeat(2,1fr)}
 
 }
 @media (max-width:560px) {
 .page-event-partner-registration .dash-cards {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .dash-card {
   border:1.5px solid var(--border);
   border-radius:16px;
   padding:20px;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .dash-card:hover {
-  box-shadow:0 14px 28px rgba(20,33,58,.08);
-}
+  box-shadow:0 14px 28px rgba(0,0,0,.08)}
 .page-event-partner-registration .dash-card .icon {
   width:38px;
   height:38px;
@@ -1080,22 +931,18 @@
   display:flex;
   align-items:center;
   justify-content:center;
-  margin-bottom:12px;
-}
+  margin-bottom:12px}
 .page-event-partner-registration .dash-card .icon svg {
   width:19px;
-  height:19px;
-}
+  height:19px}
 .page-event-partner-registration .dash-card h4 {
   font-size:14px;
   font-weight:700;
-  margin-bottom:5px;
-}
+  margin-bottom:5px}
 .page-event-partner-registration .dash-card p {
   font-size:12px;
   color:var(--muted);
-  line-height:1.5;
-}
+  line-height:1.5}
 .page-event-partner-registration .dash-hero {
   background:linear-gradient(135deg,var(--navy-dark),var(--navy));
   color:#fff;
@@ -1106,26 +953,21 @@
   justify-content:space-between;
   align-items:center;
   gap:20px;
-  flex-wrap:wrap;
-}
+  flex-wrap:wrap}
 .page-event-partner-registration .dash-hero h2 {
   font-size:20px;
   font-weight:800;
-  margin-bottom:6px;
-}
+  margin-bottom:6px}
 .page-event-partner-registration .dash-hero p {
   font-size:13px;
-  opacity:.85;
-}
+  opacity:.85}
 .page-event-partner-registration .dash-hero .status-badge {
-  margin-top:0;
-}
+  margin-top:0}
 .page-event-partner-registration .skill-chip-grid {
   display:flex;
   flex-wrap:wrap;
   gap:9px;
-  margin-bottom:20px;
-}
+  margin-bottom:20px}
 .page-event-partner-registration .skill-chip {
   padding:9px 15px;
   border-radius:20px;
@@ -1134,42 +976,35 @@
   font-weight:600;
   color:var(--text);
   cursor:pointer;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .skill-chip:hover {
-  border-color:#dfe3ea;
-}
+  border-color:var(--border-color)}
 .page-event-partner-registration .skill-chip.selected {
   background:var(--red);
   border-color:var(--red);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .selected-skills-list {
   display:flex;
   flex-direction:column;
   gap:10px;
-  margin:20px 0;
-}
+  margin:20px 0}
 .page-event-partner-registration .selected-skill-row {
   display:flex;
   align-items:center;
   gap:12px;
   border:1.5px solid var(--border);
   border-radius:12px;
-  padding:10px 14px;
-}
+  padding:10px 14px}
 .page-event-partner-registration .selected-skill-row .name {
   flex:1;
   font-size:13.5px;
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .selected-skill-row select {
   border:1.5px solid var(--border);
   border-radius:8px;
   padding:7px 10px;
   font-size:12.5px;
-  font-family:'Poppins',sans-serif;
-}
+  font-family:'Poppins',sans-serif}
 .page-event-partner-registration .selected-skill-row .remove-skill {
   width:26px;
   height:26px;
@@ -1179,86 +1014,70 @@
   align-items:center;
   justify-content:center;
   color:var(--muted);
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .selected-skill-row .remove-skill:hover {
   border-color:var(--red);
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .selected-skill-row .remove-skill svg {
   width:12px;
-  height:12px;
-}
+  height:12px}
 .page-event-partner-registration .portfolio-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:16px;
-  margin-bottom:18px;
-}
+  margin-bottom:18px}
 @media (max-width:640px) {
 .page-event-partner-registration .portfolio-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .portfolio-card {
   border:1.5px solid var(--border);
   border-radius:14px;
-  padding:16px;
-}
+  padding:16px}
 .page-event-partner-registration .portfolio-card:hover {
-  border-color:#dfe3ea;
-  box-shadow:0 10px 22px rgba(20,33,58,.06);
-}
+  border-color:var(--border-color);
+  box-shadow:0 10px 22px rgba(0,0,0,.06)}
 .page-event-partner-registration .portfolio-card h4 {
   font-size:14px;
   font-weight:700;
-  margin-bottom:4px;
-}
+  margin-bottom:4px}
 .page-event-partner-registration .portfolio-card .meta {
   font-size:11.5px;
   color:var(--muted);
-  margin-bottom:8px;
-}
+  margin-bottom:8px}
 .page-event-partner-registration .portfolio-card p {
   font-size:12px;
   color:var(--muted);
   line-height:1.5;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .portfolio-card .tags {
   display:flex;
   flex-wrap:wrap;
   gap:6px;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .portfolio-card .tags span {
   background:var(--bg-tint);
   color:var(--red);
   font-size:10.5px;
   font-weight:700;
   padding:3px 9px;
-  border-radius:10px;
-}
+  border-radius:10px}
 .page-event-partner-registration .portfolio-card .pf-actions {
   display:flex;
-  gap:8px;
-}
+  gap:8px}
 .page-event-partner-registration .portfolio-card .pf-actions button {
   font-size:11.5px;
   font-weight:700;
   color:var(--muted);
   display:flex;
   align-items:center;
-  gap:4px;
-}
+  gap:4px}
 .page-event-partner-registration .portfolio-card .pf-actions button:hover {
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .portfolio-card .pf-actions svg {
   width:12px;
-  height:12px;
-}
+  height:12px}
 .page-event-partner-registration .service-card {
   border:1.5px solid var(--border);
   border-radius:14px;
@@ -1267,55 +1086,45 @@
   display:flex;
   justify-content:space-between;
   align-items:flex-start;
-  gap:14px;
-}
+  gap:14px}
 .page-event-partner-registration .service-card .svc-info h4 {
   font-size:14px;
   font-weight:700;
-  margin-bottom:4px;
-}
+  margin-bottom:4px}
 .page-event-partner-registration .service-card .svc-info .cat {
   font-size:11px;
   font-weight:700;
   color:var(--red);
   text-transform:uppercase;
   letter-spacing:.03em;
-  margin-bottom:6px;
-}
+  margin-bottom:6px}
 .page-event-partner-registration .service-card .svc-info p {
   font-size:12px;
   color:var(--muted);
-  line-height:1.5;
-}
+  line-height:1.5}
 .page-event-partner-registration .service-card .svc-price {
   text-align:right;
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .service-card .svc-price .amt {
   font-size:16px;
   font-weight:800;
-  color:var(--navy-dark);
-}
+  color:var(--navy-dark)}
 .page-event-partner-registration .service-card .svc-price .lbl {
   font-size:10.5px;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .service-card .svc-price button {
   margin-top:8px;
   font-size:11px;
   color:var(--red);
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .option-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:10px;
-  margin-bottom:18px;
-}
+  margin-bottom:18px}
 @media (max-width:560px) {
 .page-event-partner-registration .option-grid {
-  grid-template-columns:1fr 1fr;
-}
+  grid-template-columns:1fr 1fr}
 
 }
 .page-event-partner-registration .option-chip {
@@ -1326,16 +1135,13 @@
   font-size:12.5px;
   font-weight:700;
   color:var(--text);
-  cursor:pointer;
-}
+  cursor:pointer}
 .page-event-partner-registration .option-chip:hover {
-  border-color:#dfe3ea;
-}
+  border-color:var(--border-color)}
 .page-event-partner-registration .option-chip.selected {
   border-color:var(--red);
-  background:#fff5f4;
-  color:var(--red);
-}
+  background:var(--red-50);
+  color:var(--red)}
 .page-event-partner-registration .completion-ring {
   width:78px;
   height:78px;
@@ -1344,8 +1150,7 @@
   background:conic-gradient(var(--red) var(--pct,70%), var(--border) 0);
   display:flex;
   align-items:center;
-  justify-content:center;
-}
+  justify-content:center}
 .page-event-partner-registration .completion-ring::before {
   content:attr(data-pct)"%";
   width:60px;
@@ -1357,43 +1162,36 @@
   justify-content:center;
   font-size:14px;
   font-weight:800;
-  color:var(--navy-dark);
-}
+  color:var(--navy-dark)}
 .page-event-partner-registration .widget-card {
   border:1.5px solid var(--border);
   border-radius:16px;
   padding:18px 20px;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .widget-card .num {
   font-size:24px;
   font-weight:800;
-  color:var(--navy-dark);
-}
+  color:var(--navy-dark)}
 .page-event-partner-registration .widget-card .lbl {
   font-size:12px;
   color:var(--muted);
-  margin-top:2px;
-}
+  margin-top:2px}
 .page-event-partner-registration .flow-hero {
   background:linear-gradient(135deg,var(--navy-dark),var(--navy));
   color:#fff;
   border-radius:22px;
   padding:40px 32px;
   margin-bottom:30px;
-  text-align:center;
-}
+  text-align:center}
 .page-event-partner-registration .flow-hero h1 {
   font-size:26px;
   font-weight:800;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .flow-hero p {
   font-size:14px;
   opacity:.85;
   max-width:520px;
-  margin:0 auto 22px;
-}
+  margin:0 auto 22px}
 .page-event-partner-registration .flow-search {
   display:flex;
   gap:10px;
@@ -1401,8 +1199,7 @@
   margin:0 auto 18px;
   background:#fff;
   border-radius:12px;
-  padding:6px;
-}
+  padding:6px}
 .page-event-partner-registration .flow-search input {
   flex:1;
   border:none;
@@ -1410,8 +1207,7 @@
   padding:10px 14px;
   font-size:13.5px;
   font-family:'Poppins',sans-serif;
-  color:var(--text);
-}
+  color:var(--text)}
 .page-event-partner-registration .flow-search button {
   background:var(--red);
   color:#fff;
@@ -1419,41 +1215,34 @@
   border-radius:8px;
   padding:10px 20px;
   font-weight:700;
-  font-size:13px;
-}
+  font-size:13px}
 .page-event-partner-registration .flow-chip-row {
   display:flex;
   flex-wrap:wrap;
   gap:8px;
-  justify-content:center;
-}
+  justify-content:center}
 .page-event-partner-registration .flow-chip-row .option-chip {
   background:rgba(255,255,255,.1);
   border-color:rgba(255,255,255,.25);
   color:#fff;
   padding:7px 14px;
-  font-size:12px;
-}
+  font-size:12px}
 .page-event-partner-registration .flow-chip-row .option-chip.selected {
   background:#fff;
   color:var(--navy-dark);
-  border-color:#fff;
-}
+  border-color:#fff}
 .page-event-partner-registration .cat-grid {
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:14px;
-}
+  gap:14px}
 @media (max-width:900px) {
 .page-event-partner-registration .cat-grid {
-  grid-template-columns:repeat(2,1fr);
-}
+  grid-template-columns:repeat(2,1fr)}
 
 }
 @media (max-width:520px) {
 .page-event-partner-registration .cat-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .cat-card {
@@ -1462,12 +1251,10 @@
   padding:18px;
   text-align:center;
   cursor:pointer;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .cat-card:hover {
-  box-shadow:0 12px 24px rgba(20,33,58,.08);
-  border-color:#dfe3ea;
-}
+  box-shadow:0 12px 24px rgba(0,0,0,.08);
+  border-color:var(--border-color)}
 .page-event-partner-registration .cat-card .icon {
   width:38px;
   height:38px;
@@ -1477,73 +1264,60 @@
   display:flex;
   align-items:center;
   justify-content:center;
-  margin:0 auto 10px;
-}
+  margin:0 auto 10px}
 .page-event-partner-registration .cat-card .icon svg {
   width:19px;
-  height:19px;
-}
+  height:19px}
 .page-event-partner-registration .cat-card h4 {
   font-size:13px;
   font-weight:700;
-  margin-bottom:4px;
-}
+  margin-bottom:4px}
 .page-event-partner-registration .cat-card p {
   font-size:11px;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .filter-layout {
   display:grid;
   grid-template-columns:230px 1fr;
   gap:22px;
-  align-items:start;
-}
+  align-items:start}
 @media (max-width:800px) {
 .page-event-partner-registration .filter-layout {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .filter-sidebar {
   border:1.5px solid var(--border);
   border-radius:14px;
   padding:18px;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .filter-sidebar h4 {
   font-size:12px;
   font-weight:700;
   text-transform:uppercase;
   letter-spacing:.03em;
   color:var(--muted);
-  margin:16px 0 8px;
-}
+  margin:16px 0 8px}
 .page-event-partner-registration .filter-sidebar h4:first-child {
-  margin-top:0;
-}
+  margin-top:0}
 .page-event-partner-registration .filter-sidebar .option-chip {
   width:100%;
   text-align:left;
   margin-bottom:6px;
   padding:8px 12px;
-  font-size:12px;
-}
+  font-size:12px}
 .page-event-partner-registration .listing-card {
   border:1.5px solid var(--border);
   border-radius:16px;
   padding:18px 20px;
   margin-bottom:14px;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .listing-card:hover {
-  border-color:#dfe3ea;
-  box-shadow:0 12px 24px rgba(20,33,58,.06);
-}
+  border-color:var(--border-color);
+  box-shadow:0 12px 24px rgba(0,0,0,.06)}
 .page-event-partner-registration .listing-top {
   display:flex;
   gap:14px;
-  align-items:flex-start;
-}
+  align-items:flex-start}
 .page-event-partner-registration .listing-logo {
   width:46px;
   height:46px;
@@ -1555,41 +1329,34 @@
   justify-content:center;
   font-weight:800;
   font-size:15px;
-  flex-shrink:0;
-}
+  flex-shrink:0}
 .page-event-partner-registration .listing-info {
   flex:1;
-  min-width:0;
-}
+  min-width:0}
 .page-event-partner-registration .listing-info h4 {
   font-size:15px;
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .listing-info .sub {
   font-size:12.5px;
   color:var(--muted);
-  margin-top:2px;
-}
+  margin-top:2px}
 .page-event-partner-registration .listing-meta {
   display:flex;
   flex-wrap:wrap;
   gap:8px;
-  margin:10px 0;
-}
+  margin:10px 0}
 .page-event-partner-registration .listing-meta span {
   background:var(--bg-tint);
   color:var(--navy);
   font-size:11px;
   font-weight:700;
   padding:4px 10px;
-  border-radius:8px;
-}
+  border-radius:8px}
 .page-event-partner-registration .listing-actions {
   display:flex;
   gap:8px;
   flex-wrap:wrap;
-  margin-top:12px;
-}
+  margin-top:12px}
 .page-event-partner-registration .listing-actions button, .page-event-partner-registration .listing-actions a {
   font-size:12px;
   font-weight:700;
@@ -1597,82 +1364,65 @@
   border-radius:8px;
   border:1.5px solid var(--border);
   color:var(--text);
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .listing-actions button:hover, .page-event-partner-registration .listing-actions a:hover {
   border-color:var(--navy);
-  color:var(--navy);
-}
+  color:var(--navy)}
 .page-event-partner-registration .listing-actions .primary {
   background:var(--red);
   border-color:var(--red);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .listing-actions .primary:hover {
   background:var(--red-dark);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .listing-actions button.active-state {
   background:var(--success);
   border-color:var(--success);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .detail-header {
   display:flex;
   gap:18px;
   align-items:center;
-  margin-bottom:22px;
-}
+  margin-bottom:22px}
 .page-event-partner-registration .detail-header .listing-logo {
   width:64px;
   height:64px;
   font-size:22px;
-  border-radius:16px;
-}
+  border-radius:16px}
 .page-event-partner-registration .detail-header h2 {
   font-size:20px;
-  font-weight:800;
-}
+  font-weight:800}
 .page-event-partner-registration .detail-header .sub {
   font-size:13px;
   color:var(--muted);
-  margin-top:4px;
-}
+  margin-top:4px}
 .page-event-partner-registration .detail-section {
-  margin-bottom:22px;
-}
+  margin-bottom:22px}
 .page-event-partner-registration .detail-section h4 {
   font-size:13.5px;
   font-weight:700;
-  color:var(--navy-dark);
-  margin-bottom:8px;
-}
+  color: var(--heading-color);
+  margin-bottom:8px}
 .page-event-partner-registration .detail-section p, .page-event-partner-registration .detail-section li {
   font-size:13px;
   color:var(--muted);
-  line-height:1.7;
-}
+  line-height:1.7}
 .page-event-partner-registration .detail-section ul {
-  padding-left:18px;
-}
+  padding-left:18px}
 .page-event-partner-registration .compare-table {
   width:100%;
   border-collapse:collapse;
-  font-size:12.5px;
-}
+  font-size:12.5px}
 .page-event-partner-registration .compare-table th, .page-event-partner-registration .compare-table td {
   border:1px solid var(--border);
   padding:10px 12px;
-  text-align:left;
-}
+  text-align:left}
 .page-event-partner-registration .compare-table th {
   background:var(--bg-tint);
   font-weight:700;
-  color:var(--navy-dark);
-}
+  color:var(--navy-dark)}
 .page-event-partner-registration .compare-table td.remove-col {
-  text-align:center;
-}
+  text-align:center}
 .page-event-partner-registration .request-card {
   border:1.5px solid var(--border);
   border-radius:14px;
@@ -1682,34 +1432,28 @@
   justify-content:space-between;
   gap:14px;
   align-items:center;
-  flex-wrap:wrap;
-}
+  flex-wrap:wrap}
 .page-event-partner-registration .request-card .req-info h4 {
   font-size:14px;
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .request-card .req-info p {
   font-size:12px;
   color:var(--muted);
-  margin-top:3px;
-}
+  margin-top:3px}
 .page-event-partner-registration .request-card .req-actions {
   display:flex;
-  gap:8px;
-}
+  gap:8px}
 .page-event-partner-registration .feed-post {
   border:1.5px solid var(--border);
   border-radius:14px;
   padding:16px 18px;
   margin-bottom:14px;
-  background:#fff;
-}
+  background:#fff}
 .page-event-partner-registration .feed-post-head {
   display:flex;
   align-items:center;
   gap:10px;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .feed-post-head .avatar {
   width:36px;
   height:36px;
@@ -1720,103 +1464,83 @@
   align-items:center;
   justify-content:center;
   font-weight:700;
-  font-size:13px;
-}
+  font-size:13px}
 .page-event-partner-registration .feed-post-head h5 {
   font-size:13px;
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .feed-post-head .role {
   font-size:11px;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .feed-post p.content {
   font-size:13px;
-  color:var(--text);
+  color: var(--paragraph-color);
   line-height:1.6;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .feed-post .hashtags {
   font-size:11.5px;
   color:var(--navy);
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .feed-actions {
   display:flex;
   gap:16px;
   border-top:1px solid var(--border);
-  padding-top:10px;
-}
+  padding-top:10px}
 .page-event-partner-registration .feed-actions button {
   font-size:12px;
   font-weight:600;
   color:var(--muted);
   display:flex;
   align-items:center;
-  gap:5px;
-}
+  gap:5px}
 .page-event-partner-registration .feed-actions button:hover {
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .feed-actions button.liked {
-  color:var(--red);
-}
+  color:var(--red)}
 .page-event-partner-registration .feed-actions svg {
   width:15px;
-  height:15px;
-}
+  height:15px}
 .page-event-partner-registration .group-grid {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:14px;
-}
+  gap:14px}
 @media (max-width:800px) {
 .page-event-partner-registration .group-grid {
-  grid-template-columns:repeat(2,1fr);
-}
+  grid-template-columns:repeat(2,1fr)}
 
 }
 @media (max-width:520px) {
 .page-event-partner-registration .group-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .group-card {
   border:1.5px solid var(--border);
   border-radius:14px;
   padding:16px;
-  text-align:center;
-}
+  text-align:center}
 .page-event-partner-registration .group-card h4 {
   font-size:13px;
   font-weight:700;
-  margin:8px 0 4px;
-}
+  margin:8px 0 4px}
 .page-event-partner-registration .group-card p {
   font-size:11px;
   color:var(--muted);
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .group-card button {
-  width:100%;
-}
+  width:100%}
 .page-event-partner-registration .event-grid {
   display:grid;
   grid-template-columns:repeat(2,1fr);
-  gap:14px;
-}
+  gap:14px}
 @media (max-width:640px) {
 .page-event-partner-registration .event-grid {
-  grid-template-columns:1fr;
-}
+  grid-template-columns:1fr}
 
 }
 .page-event-partner-registration .event-card {
   border:1.5px solid var(--border);
   border-radius:14px;
-  padding:16px;
-}
+  padding:16px}
 .page-event-partner-registration .event-card .date-badge {
   display:inline-block;
   background:var(--bg-tint);
@@ -1825,18 +1549,15 @@
   font-weight:700;
   padding:4px 10px;
   border-radius:8px;
-  margin-bottom:8px;
-}
+  margin-bottom:8px}
 .page-event-partner-registration .event-card h4 {
   font-size:14px;
   font-weight:700;
-  margin-bottom:4px;
-}
+  margin-bottom:4px}
 .page-event-partner-registration .event-card p {
   font-size:12px;
   color:var(--muted);
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .follow-row {
   display:flex;
   align-items:center;
@@ -1844,13 +1565,11 @@
   border:1.5px solid var(--border);
   border-radius:12px;
   padding:12px 16px;
-  margin-bottom:10px;
-}
+  margin-bottom:10px}
 .page-event-partner-registration .follow-row .fr-info {
   display:flex;
   align-items:center;
-  gap:10px;
-}
+  gap:10px}
 .page-event-partner-registration .follow-row .fr-info .avatar {
   width:36px;
   height:36px;
@@ -1861,28 +1580,23 @@
   align-items:center;
   justify-content:center;
   font-weight:700;
-  font-size:13px;
-}
+  font-size:13px}
 .page-event-partner-registration .follow-row h5 {
   font-size:13px;
-  font-weight:700;
-}
+  font-weight:700}
 .page-event-partner-registration .follow-row .role {
   font-size:11px;
-  color:var(--muted);
-}
+  color:var(--muted)}
 .page-event-partner-registration .follow-row button {
   font-size:12px;
   font-weight:700;
   padding:7px 16px;
   border-radius:8px;
-  border:1.5px solid var(--border);
-}
+  border:1.5px solid var(--border)}
 .page-event-partner-registration .follow-row button.following {
   background:var(--navy);
   border-color:var(--navy);
-  color:#fff;
-}
+  color:#fff}
 .page-event-partner-registration .navbar-top {
   position:fixed;
   isolation: isolate;
@@ -1896,11 +1610,9 @@
   padding:0 30px;
   height:45px;
   overflow:hidden;
-  font-family:'Poppins',sans-serif;
-}
+  font-family:'Poppins',sans-serif}
 .page-event-partner-registration .navbar-top * {
-  box-sizing:border-box;
-}
+  box-sizing:border-box}
 .page-event-partner-registration .navbar-top::before {
   content:"";
   position:absolute;
@@ -1911,20 +1623,17 @@
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
-  z-index:-1;
-}
+  z-index:-1}
 .page-event-partner-registration .left-logo-top, .page-event-partner-registration .right-logo-top {
   width:90px;
   display:flex;
   justify-content:center;
   align-items:center;
-  z-index:2;
-}
+  z-index:2}
 .page-event-partner-registration .left-logo-top img, .page-event-partner-registration .right-logo-top img {
   width:70px;
   height:70px;
-  object-fit:contain;
-}
+  object-fit:contain}
 .page-event-partner-registration .logo-top {
   flex:1;
   display:flex;
@@ -1935,8 +1644,7 @@
   color:#fff;
   font-size:22px;
   font-weight:600;
-  z-index:2;
-}
+  z-index:2}
 .page-event-partner-registration .neon-btn-top {
   position:relative;
   display:inline-flex;
@@ -1952,21 +1660,24 @@
   overflow:hidden;
   border:2px solid transparent;
   background:
-            linear-gradient(rgba(15,20,40,.8),rgba(15,20,40,.8)) padding-box,
-            linear-gradient(90deg,#00C6FF,#6C4BFF,#FF0080,#00C6FF) border-box;
+            linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)) padding-box,
+            linear-gradient(90deg,var(--primary-blue),var(--primary-red),var(--primary-yellow),var(--primary-blue)) border-box;
   background-size:300% 100%;
-  backdrop-filter:blur(12px);
-}
+  backdrop-filter:blur(12px)}
 .page-event-partner-registration .neon-btn-top:hover {
   box-shadow:
-        0 0 15px #00C6FF,
-        0 0 30px #6C4BFF,
-        0 0 45px #FF0080;
-}
+        0 0 15px var(--primary-blue),
+        0 0 30px var(--primary-red),
+        0 0 45px var(--primary-yellow)}
 .page-event-partner-registration .star-top {
+<<<<<<< HEAD
   color:#FFD54F;
   font-size:18px;
 }
+=======
+  color:var(--primary-yellow);
+  font-size:18px}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 @media(max-width:768px) {
 .page-event-partner-registration .navbar-top {
   position:relative !important;
@@ -1974,17 +1685,13 @@
   min-height:0;
   padding:4px 12px;
   gap:6px;
-  overflow:visible;
-}
+  overflow:visible}
 .page-event-partner-registration {
-  padding-top: 0px !important;
-}
+  padding-top: 0px !important}
 .page-event-partner-registration .gs-topbar {
-  top:0 !important;
-}
+  top:0 !important}
 .page-event-partner-registration .left-logo-top, .page-event-partner-registration .right-logo-top {
-  display:none;
-}
+  display:none}
 .page-event-partner-registration .logo-top {
   flex:1;
   justify-content:flex-start;
@@ -1994,251 +1701,207 @@
   text-align:left;
   white-space:nowrap;
   overflow:hidden;
-  text-overflow:ellipsis;
-}
+  text-overflow:ellipsis}
 .page-event-partner-registration .logo-top span:first-child {
   overflow:hidden;
   text-overflow:ellipsis;
-  white-space:nowrap;
-}
+  white-space:nowrap}
 .page-event-partner-registration .neon-btn-top {
   padding:8px 16px;
   font-size:12.5px;
   line-height:1.4;
   flex-shrink:0;
-  color:#1c1c1c;
+  color:var(--black);
   font-weight:600;
   border-radius:24px;
-  border:1px solid #9fd8ea;
+  border:1px solid var(--blue-200);
   background:#fff;
   background-image:none;
   backdrop-filter:none;
-  box-shadow:0 1px 4px rgba(0,0,0,.08);
-}
+  box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .page-event-partner-registration .neon-btn-top:hover {
-  box-shadow:0 1px 4px rgba(0,0,0,.08);
-}
+  box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .page-event-partner-registration .star-top {
+<<<<<<< HEAD
   font-size:13px;
 }
+=======
+  font-size:13px}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:640px) {
 .page-event-partner-registration .hero h1 {
   font-size:clamp(34px,9vw,40px);
-  line-height:1.2;
-}
+  line-height:1.2}
 .page-event-partner-registration .hero h2 {
   font-size:clamp(28px,7.5vw,32px);
-  line-height:1.25;
-}
+  line-height:1.25}
 .page-event-partner-registration h1 {
   font-size:clamp(34px,9vw,40px);
   line-height:1.2;
   font-weight:800;
-  margin-bottom:1rem;
-}
+  margin-bottom:1rem}
 .page-event-partner-registration h2 {
   font-size:clamp(26px,7vw,30px);
   line-height:1.25;
   font-weight:700;
-  margin-bottom:0.9rem;
-}
+  margin-bottom:0.9rem}
 .page-event-partner-registration h3 {
   font-size:clamp(22px,6vw,24px);
   line-height:1.3;
   font-weight:600;
-  margin-bottom:0.8rem;
-}
+  margin-bottom:0.8rem}
 .page-event-partner-registration h4 {
   font-size:20px;
   line-height:1.35;
   font-weight:600;
-  margin-bottom:0.75rem;
-}
+  margin-bottom:0.75rem}
 .page-event-partner-registration .card-title {
-  font-size:20px;
-}
+  font-size:20px}
 .page-event-partner-registration p {
   font-size:clamp(16px,4vw,18px);
   line-height:1.7;
   margin-bottom:1rem;
-  max-width:65ch;
-}
+  max-width:65ch}
 .page-event-partner-registration small, .page-event-partner-registration .small-text {
-  font-size:15px;
-}
+  font-size:15px}
 .page-event-partner-registration .caption {
-  font-size:14px;
-}
+  font-size:14px}
 .page-event-partner-registration a {
-  font-size:16px;
-}
+  font-size:16px}
 .page-event-partner-registration .nav-links a, .page-event-partner-registration .mobile-menu a {
   min-height:44px;
   display:flex;
-  align-items:center;
-}
+  align-items:center}
 .page-event-partner-registration a.pill-btn, .page-event-partner-registration a.get-started, .page-event-partner-registration .gs-btn, .page-event-partner-registration .cta-btn, .page-event-partner-registration .btn-primary, .page-event-partner-registration .btn-secondary {
   min-height:48px;
   padding:12px 24px;
   border-radius:10px;
   font-size:16px;
-  box-sizing:border-box;
-}
+  box-sizing:border-box}
 .page-event-partner-registration .btn-group, .page-event-partner-registration .button-group, .page-event-partner-registration .cta-group {
   display:flex;
   flex-direction:column;
-  gap:14px;
-}
+  gap:14px}
 .page-event-partner-registration .stat-card, .page-event-partner-registration .feature-card, .page-event-partner-registration .offer-card, .page-event-partner-registration .featured-card {
   border-radius:16px;
-  padding:24px;
-}
+  padding:24px}
 .page-event-partner-registration .gs-card {
-  border-radius:16px;
-}
+  border-radius:16px}
 .page-event-partner-registration [class*="-grid"], .page-event-partner-registration .steps {
-  gap:24px;
-}
+  gap:24px}
 .page-event-partner-registration input[type="text"], .page-event-partner-registration input[type="email"], .page-event-partner-registration input[type="password"], .page-event-partner-registration input[type="tel"], .page-event-partner-registration input[type="number"], .page-event-partner-registration input[type="search"], .page-event-partner-registration input[type="date"], .page-event-partner-registration select, .page-event-partner-registration textarea {
   width:100% !important;
   min-height:48px;
   font-size:16px !important;
   padding:12px 16px;
   border-radius:10px;
-  box-sizing:border-box;
-}
+  box-sizing:border-box}
 .page-event-partner-registration textarea {
-  min-height:120px;
-}
+  min-height:120px}
 .page-event-partner-registration label {
   display:block;
   margin-bottom:8px;
-  font-size:0.95rem;
-}
+  font-size:0.95rem}
 .page-event-partner-registration .gs-field, .page-event-partner-registration .form-group {
-  margin-bottom:20px;
-}
+  margin-bottom:20px}
 .page-event-partner-registration img {
   max-width:100%;
-  height:auto;
-}
+  height:auto}
 .page-event-partner-registration svg {
-  max-width:100%;
-}
+  max-width:100%}
 .page-event-partner-registration {
   overflow-x:hidden;
-  max-width:100%;
-}
+  max-width:100%}
 .page-event-partner-registration * {
-  min-width:0;
-}
+  min-width:0}
 .page-event-partner-registration section, .page-event-partner-registration .section {
   padding-top:60px;
-  padding-bottom:60px;
-}
+  padding-bottom:60px}
 .page-event-partner-registration .container, .page-event-partner-registration .wrapper, .page-event-partner-registration main {
   padding-left:20px;
-  padding-right:20px;
-}
+  padding-right:20px}
 .page-event-partner-registration iframe, .page-event-partner-registration table, .page-event-partner-registration pre, .page-event-partner-registration video {
-  max-width:100%;
-}
+  max-width:100%}
 .page-event-partner-registration [style*="background-image"] {
   background-position:center;
-  background-size:cover;
-}
+  background-size:cover}
 
 }
 @media (max-width:576px) {
 .page-event-partner-registration section, .page-event-partner-registration .section {
   padding-top:60px;
-  padding-bottom:60px;
-}
+  padding-bottom:60px}
 .page-event-partner-registration .container, .page-event-partner-registration .wrapper, .page-event-partner-registration main {
   padding-left:20px;
-  padding-right:20px;
-}
+  padding-right:20px}
 .page-event-partner-registration .stat-card, .page-event-partner-registration .feature-card, .page-event-partner-registration .offer-card, .page-event-partner-registration .featured-card {
-  padding:24px 20px;
-}
+  padding:24px 20px}
 
 }
 @media (min-width:641px) and (max-width:1024px) {
 .page-event-partner-registration .hero h1 {
   font-size:48px;
-  line-height:1.2;
-}
+  line-height:1.2}
 .page-event-partner-registration .hero h2 {
   font-size:36px;
-  line-height:1.25;
-}
+  line-height:1.25}
 .page-event-partner-registration h2 {
   font-size:32px;
-  line-height:1.3;
-}
+  line-height:1.3}
 .page-event-partner-registration h3 {
   font-size:26px;
-  line-height:1.35;
-}
+  line-height:1.35}
 .page-event-partner-registration p {
   font-size:17px;
-  line-height:1.7;
-}
+  line-height:1.7}
 .page-event-partner-registration a.pill-btn, .page-event-partner-registration a.get-started, .page-event-partner-registration .gs-btn, .page-event-partner-registration .cta-btn, .page-event-partner-registration .btn-primary, .page-event-partner-registration .btn-secondary {
   min-height:48px;
   padding:14px 28px;
   border-radius:12px;
   font-size:16px;
-  box-sizing:border-box;
-}
+  box-sizing:border-box}
 .page-event-partner-registration .stat-card, .page-event-partner-registration .feature-card, .page-event-partner-registration .offer-card, .page-event-partner-registration .featured-card {
   border-radius:20px;
-  padding:28px;
-}
+  padding:28px}
 .page-event-partner-registration .gs-card {
   border-radius:20px;
-  max-width:620px;
-}
+  max-width:620px}
 .page-event-partner-registration input[type="text"], .page-event-partner-registration input[type="email"], .page-event-partner-registration input[type="password"], .page-event-partner-registration input[type="tel"], .page-event-partner-registration input[type="number"], .page-event-partner-registration input[type="search"], .page-event-partner-registration input[type="date"], .page-event-partner-registration select, .page-event-partner-registration textarea {
   min-height:52px;
-  border-radius:12px;
-}
+  border-radius:12px}
 .page-event-partner-registration section, .page-event-partner-registration .section {
   padding-top:80px;
-  padding-bottom:80px;
-}
+  padding-bottom:80px}
 .page-event-partner-registration .container, .page-event-partner-registration .wrapper, .page-event-partner-registration main {
   padding-left:40px;
-  padding-right:40px;
-}
+  padding-right:40px}
 .page-event-partner-registration .why-grid, .page-event-partner-registration .offer-grid, .page-event-partner-registration .featured-grid, .page-event-partner-registration .steps, .page-event-partner-registration .footer-top, .page-event-partner-registration .build-grid {
-  grid-template-columns:repeat(2,1fr) !important;
-}
+  grid-template-columns:repeat(2,1fr) !important}
 .page-event-partner-registration {
   overflow-x:hidden;
-  max-width:100%;
-}
+  max-width:100%}
 
 }
 @media (max-height:500px) and (orientation:landscape) {
 .page-event-partner-registration section, .page-event-partner-registration .section, .page-event-partner-registration .hero {
   padding-top:20px !important;
-  padding-bottom:20px !important;
-}
+  padding-bottom:20px !important}
 .page-event-partner-registration .stage, .page-event-partner-registration .track-wrap {
-  margin-top:20px;
-}
+  margin-top:20px}
 
 }
 @media (max-width:767px) {
 .page-event-partner-registration a.pill-btn:active, .page-event-partner-registration a.get-started:active, .page-event-partner-registration .gs-btn:active, .page-event-partner-registration .cta-btn:active, .page-event-partner-registration .btn-primary:active, .page-event-partner-registration .btn-secondary:active, .page-event-partner-registration button:active {
+<<<<<<< HEAD
   opacity:.9;
 }
+=======
+  opacity:.9}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-event-partner-registration a, .page-event-partner-registration button {
-  min-height:44px;
-}
+  min-height:44px}
 
 }
 /* RESPONSIVE-SAFETY-WRAP */
@@ -2246,8 +1909,12 @@
 .page-event-partner-registration .num, .page-event-partner-registration .label {
   overflow-wrap: break-word;
   word-break: break-word;
+<<<<<<< HEAD
   hyphens: auto;
 }
+=======
+  hyphens: auto}
+>>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

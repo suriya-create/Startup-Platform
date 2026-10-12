@@ -1,32 +1,60 @@
+(function () {
+  // Everything lives in this function scope. The old file declared top-level const/let
+  // (canvas, ctx, gap, ...) which stay global after the <script> tag is removed, so the second
+  // visit to this page threw "Identifier 'canvas' has already been declared" and NOTHING worked.
+  var alive = true;
+  var abort = new AbortController();
+  var SIG = { signal: abort.signal };
+  // usePageScript() runs these when the page unmounts: stops animation loops and removes
+  // the window/document listeners so nothing is duplicated on the next visit.
+  (window.__pageCleanups = window.__pageCleanups || []).push(function () { alive = false; abort.abort(); });
 
-    document.addEventListener("DOMContentLoaded", () => {
+    // ---- apple-slider-controls: case-study slider (prev / next + progress dots) ----
+    // Runs immediately: React injects this script after the page has already loaded,
+    // so a DOMContentLoaded listener (the old code) never fired and the buttons were dead.
+    (function () {
+      const slider = document.getElementById('slider');
+      const prevBtn = document.getElementById('casesPrevBtn');
+      const nextBtn = document.getElementById('casesNextBtn');
+      const caseCards = slider ? Array.from(slider.querySelectorAll('.case-card')) : [];
+      const dots = Array.from(document.querySelectorAll('.slider-progress .dot'));
+      if (!slider || !prevBtn || !nextBtn || caseCards.length === 0) return;
 
-      const slider = document.querySelector(".cases-slider");
-      const card = document.querySelector(".case-card");
-
-      const prevBtn = document.getElementById("casesPrevBtn");
-      const nextBtn = document.getElementById("casesNextBtn");
-
-      if (!slider || !card || !prevBtn || !nextBtn) {
-        console.error("Slider elements not found.");
-        return;
+      function maxScroll() { return Math.max(0, slider.scrollWidth - slider.clientWidth); }
+      // distance between the left edge of two neighbouring cards (card width + CSS gap)
+      function step() {
+        return caseCards.length > 1
+          ? caseCards[1].offsetLeft - caseCards[0].offsetLeft
+          : caseCards[0].offsetWidth;
       }
-
-      const gap = 40; // Same value as your CSS gap
-
-      function move(direction) {
-        const distance = card.offsetWidth + gap;
-
-        slider.scrollBy({
-          left: direction * distance,
-          behavior: "smooth"
-        });
+      function currentIndex() {
+        const max = maxScroll();
+        if (max <= 1 || slider.scrollLeft <= 1) return 0;
+        if (slider.scrollLeft >= max - 1) return caseCards.length - 1;
+        return Math.min(caseCards.length - 1, Math.round(slider.scrollLeft / step()));
       }
-
-      nextBtn.addEventListener("click", () => move(1));
-      prevBtn.addEventListener("click", () => move(-1));
-
-    });
+      // keeps the dots and the prev/next enabled state in step with the real scroll position
+      function sync() {
+        const idx = currentIndex();
+        dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        prevBtn.disabled = slider.scrollLeft <= 1;
+        nextBtn.disabled = slider.scrollLeft >= maxScroll() - 1;
+      }
+      function moveTo(left) {
+        slider.scrollTo({ left: Math.max(0, Math.min(maxScroll(), left)), behavior: 'smooth' });
+      }
+      nextBtn.addEventListener('click', () => {
+        const st = step();
+        moveTo((Math.floor(slider.scrollLeft / st + 0.02) + 1) * st);
+      });
+      prevBtn.addEventListener('click', () => {
+        const st = step();
+        moveTo((Math.ceil(slider.scrollLeft / st - 0.02) - 1) * st);
+      });
+      slider.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync, SIG);
+      sync();
+    })();
 
     // animated perspective grid, standing in for the "background video"
     const canvas = document.getElementById('gridCanvas');
@@ -36,7 +64,7 @@
       canvas.height = canvas.offsetHeight;
     }
     resize();
-    window.addEventListener('resize', resize);
+    window.addEventListener('resize', resize, SIG);
 
     let t = 0;
     function draw() {
@@ -45,7 +73,7 @@
       const horizon = h * 0.58;
       const vpX = w * 0.5;
 
-      ctx.strokeStyle = 'rgba(99,230,255,0.55)';
+      ctx.strokeStyle = 'rgba(35,109,180,0.55)';
       ctx.lineWidth = 1;
 
       // horizontal lines moving toward viewer
@@ -66,7 +94,7 @@
       for (let i = -cols / 2; i <= cols / 2; i++) {
         const xFar = vpX + i * (w / cols) * 0.25;
         const xNear = vpX + i * (w / cols) * 1.6;
-        ctx.strokeStyle = 'rgba(99,230,255,0.3)';
+        ctx.strokeStyle = 'rgba(35,109,180,0.3)';
         ctx.beginPath();
         ctx.moveTo(xFar, horizon);
         ctx.lineTo(xNear, h);
@@ -74,7 +102,7 @@
       }
 
       t += 0.006;
-      requestAnimationFrame(draw);
+      if (alive) requestAnimationFrame(draw);
     }
     draw();
 
@@ -100,6 +128,9 @@
     let current = cards.findIndex(c => c.classList.contains('active'));
     if (current === -1) current = 2;
 
+    const prevHero = document.getElementById('prevBtn');
+    const nextHero = document.getElementById('nextBtn');
+
     function activeWidth() { return window.innerWidth <= 480 ? 230 : (window.innerWidth <= 900 ? 350 : 360); }
     function sideWidth() { return window.innerWidth <= 480 ? 180 : (window.innerWidth <= 900 ? 260 : 280); }
     const gap = 18;
@@ -117,6 +148,8 @@
 
     function render() {
       cards.forEach((c, i) => c.classList.toggle('active', i === current));
+      prevHero.disabled = current <= 0;
+      nextHero.disabled = current >= cards.length - 1;
 
       if (stageCaptionText && stageCaptions[current]) {
         stageCaptionText.textContent = stageCaptions[current];
@@ -139,37 +172,62 @@
       render();
     }
 
-    document.getElementById('prevBtn').addEventListener('click', () => goTo(current - 1));
-    document.getElementById('nextBtn').addEventListener('click', () => goTo(current + 1));
+    prevHero.addEventListener('click', () => goTo(current - 1));
+    nextHero.addEventListener('click', () => goTo(current + 1));
     cards.forEach((c, i) => c.addEventListener('click', () => goTo(i)));
-    window.addEventListener('resize', render);
+    window.addEventListener('resize', render, SIG);
 
     render();
 
-    // ---- models section: simple slide-by-one-card carousel ----
+    // ---- models-nav: "Explore Our Featured AI Products" prev / next ----
     const modelsTrack = document.getElementById('modelsTrack');
     const modelCards = Array.from(modelsTrack.children);
+    const modelsPrev = document.getElementById('modelsPrev');
+    const modelsNext = document.getElementById('modelsNext');
     let modelsIndex = 0;
 
     function modelCardStep() {
       return modelCards[0].getBoundingClientRect().width + 18;
     }
+    // how many cards fit in the visible window at the current screen size (3 desktop, fewer on small screens)
+    function modelsVisible() {
+      const wrapW = modelsTrack.parentElement.getBoundingClientRect().width;
+      return Math.max(1, Math.floor((wrapW + 18) / modelCardStep() + 0.02));
+    }
     function renderModels() {
-      const max = Math.max(0, modelCards.length - 3);
+      const max = Math.max(0, modelCards.length - modelsVisible());
       modelsIndex = Math.max(0, Math.min(max, modelsIndex));
       modelsTrack.style.transform = `translateX(${-modelsIndex * modelCardStep()}px)`;
+      modelsPrev.disabled = modelsIndex <= 0;
+      modelsNext.disabled = modelsIndex >= max;
     }
-    document.getElementById('modelsPrev').addEventListener('click', () => { modelsIndex--; renderModels(); });
-    document.getElementById('modelsNext').addEventListener('click', () => { modelsIndex++; renderModels(); });
+    modelsPrev.addEventListener('click', () => { modelsIndex--; renderModels(); });
+    modelsNext.addEventListener('click', () => { modelsIndex++; renderModels(); });
 
-    // ---- remix tabs: switch active state on click ----
-    document.querySelectorAll('.remix-tab').forEach(function(tab){
-      tab.addEventListener('click', function(){
-        document.querySelectorAll('.remix-tab').forEach(function(t){ t.classList.remove('active'); });
-        tab.classList.add('active');
+    // ---- remix-tabs: Featured / Chat / Vocial / Startup / Skills ----
+    // A tab's data-filter picks the cards whose data-category matches; "featured" shows every card.
+    // Only one tab is selected at a time and the previous category's cards are hidden.
+    const remixTabs = Array.from(document.querySelectorAll('.remix-tab'));
+    const remixCards = Array.from(document.querySelectorAll('.remix-grid .remix-card'));
+    function selectRemixTab(tab) {
+      const filter = tab.dataset.filter;
+      remixTabs.forEach(function (t) {
+        const on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
       });
+      remixCards.forEach(function (card) {
+        const show = filter === 'featured' || card.dataset.category === filter;
+        card.style.display = show ? '' : 'none';
+      });
+    }
+    remixTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () { selectRemixTab(tab); });
     });
-    window.addEventListener('resize', renderModels);
+    const initialRemix = remixTabs.find(function (t) { return t.classList.contains('active'); });
+    if (initialRemix) selectRemixTab(initialRemix);
+
+    window.addEventListener('resize', renderModels, SIG);
     renderModels();
 
     // Gemini 3 particle mark, animated dot cluster forming a "3"
@@ -183,7 +241,7 @@
       gCanvas.height = geminiArt.offsetHeight;
     }
     fitGeminiCanvas();
-    window.addEventListener('resize', fitGeminiCanvas);
+    window.addEventListener('resize', fitGeminiCanvas, SIG);
 
     // sample points along a "3" path
     function threePoints(n) {
@@ -228,13 +286,13 @@
         gCtx.fill();
       });
       gt += 1;
-      requestAnimationFrame(drawGemini);
+      if (alive) requestAnimationFrame(drawGemini);
     }
     drawGemini();
 
     // scatter colored dots + a couple "snake" segments on the neon snake preview
     const snakeArt = document.getElementById('snakeArt');
-    const dotColors = ['#4fd67a', '#4fd67a', '#ffffff', '#ffffff', '#ffb347', '#ffb347', '#ff8fd6'];
+    const dotColors = ['#049949', '#049949', '#ffffff', '#ffffff', '#F9B21D', '#F9B21D', '#CADCED'];
     for (let i = 0; i < 10; i++) {
       const d = document.createElement('div');
       d.className = 'snake-dot';
@@ -246,15 +304,15 @@
     }
     // two little snake-segment shapes for flavor
     const seg1 = document.createElement('div');
-    seg1.style.cssText = 'position:absolute; left:24%; top:56%; width:34px; height:12px; border-radius:8px; background:#ff6fa8; box-shadow:0 0 10px #ff6fa8;';
+    seg1.style.cssText = 'position:absolute; left:24%; top:56%; width:34px; height:12px; border-radius:8px; background:#E42527; box-shadow:0 0 10px #E42527;';
     snakeArt.appendChild(seg1);
     const seg2 = document.createElement('div');
-    seg2.style.cssText = 'position:absolute; left:34%; top:62%; width:44px; height:12px; border-radius:8px; background:#b98fff; box-shadow:0 0 10px #b98fff;';
+    seg2.style.cssText = 'position:absolute; left:34%; top:62%; width:44px; height:12px; border-radius:8px; background:#CADCED; box-shadow:0 0 10px #CADCED;';
     snakeArt.appendChild(seg2);
 
     // scattered starfield for the "Bring your ideas to life" section
     const starsWrap = document.getElementById('ideasStars');
-    const starColors = ['#ffffff', '#ffffff', '#ffffff', '#ffffff', '#7fd0ff', '#a6e28c'];
+    const starColors = ['#ffffff', '#ffffff', '#ffffff', '#ffffff', '#CADCED', '#049949'];
     for (let i = 0; i < 160; i++) {
       const s = document.createElement('div');
       s.className = 'star';
@@ -293,7 +351,7 @@
           b.el.style.height = h + 'px';
         });
         hbT += 1;
-        requestAnimationFrame(animateHeart);
+        if (alive) requestAnimationFrame(animateHeart);
       }
       animateHeart();
     }
@@ -331,14 +389,15 @@
     if (menu.classList.contains('open') && !menu.contains(e.target) && e.target !== btn){
       closeMenu();
     }
-  });
+  }, SIG);
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') closeMenu();
-  });
+  }, SIG);
   menu.querySelectorAll('a').forEach(function(a){
     a.addEventListener('click', closeMenu);
   });
   window.addEventListener('resize', function(){
     if (window.innerWidth > 900) closeMenu();
-  });
+  }, SIG);
+})();
 })();
