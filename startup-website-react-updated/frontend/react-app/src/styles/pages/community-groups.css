@@ -54,12 +54,6 @@
   min-width: 48px;
   max-width: 220px;
   object-fit: contain;
-<<<<<<< HEAD
-  padding: 0;
-}
-=======
-  padding: 0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-groups .gs-exit {
   font-size:13.5px;
   font-weight:600;

@@ -122,12 +122,10 @@
   display: flex;
   align-items: center;
   gap: 10px;
-<<<<<<< HEAD
   flex-shrink: 0;
 }
 =======
   flex-shrink: 0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-skills .logo-mark {
   width: 26px;
   height: 26px;
@@ -869,12 +867,10 @@
 }
 @media (max-width:576px) {
 .page-skills {
-<<<<<<< HEAD
-  padding-top: 62px;
+ padding-top: 62px;
 }
 =======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -1043,12 +1039,12 @@
 }
 @media (max-width:767px) {
 .page-skills a.pill-btn:active, .page-skills a.get-started:active, .page-skills .gs-btn:active, .page-skills .cta-btn:active, .page-skills .btn-primary:active, .page-skills .btn-secondary:active, .page-skills button:active {
-<<<<<<< HEAD
+
   opacity:.9;
 }
 =======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
+
 .page-skills a, .page-skills button {
   min-height:44px}
 
@@ -1058,12 +1054,11 @@
 .page-skills .num, .page-skills .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
+
   hyphens: auto;
 }
 =======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

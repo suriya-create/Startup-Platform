@@ -54,12 +54,10 @@
   min-width: 48px;
   max-width: 220px;
   object-fit: contain;
-<<<<<<< HEAD
   padding: 0;
 }
 =======
   padding: 0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .gs-exit {
   font-size:13.5px;
   font-weight:600;
@@ -171,12 +169,10 @@
 .page-community-collab .gs-panel {
   display:none}
 .page-community-collab .gs-panel.active {
-<<<<<<< HEAD
   display:block;
 }
 =======
   display:block}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .gs-head {
   text-align:center;
   margin-bottom:36px}
@@ -234,12 +230,10 @@
   display:flex;
   align-items:center;
   justify-content:center;
-<<<<<<< HEAD
   color:var(--red);
 }
 =======
   color:var(--red)}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .role-card.selected .icon {
   background:var(--red);
   color:#fff}
@@ -268,12 +262,10 @@
   opacity:1}
 .page-community-collab .role-card .continue-btn svg {
   width:13px;
-<<<<<<< HEAD
   height:13px;
 }
 =======
   height:13px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .gs-form-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -555,12 +547,10 @@
   align-items:center;
   justify-content:center;
   margin:0 auto 26px;
-<<<<<<< HEAD
   box-shadow:0 16px 34px rgba(31,169,114,.32);
 }
 =======
   box-shadow:0 16px 34px rgba(4,153,73,.32)}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .success-icon svg {
   width:44px;
   height:44px;
@@ -591,12 +581,10 @@
   height:13px;
   border:2px solid var(--border);
   border-top-color:var(--red);
-<<<<<<< HEAD
   border-radius:50%;
 }
 =======
   border-radius:50%}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab .gs-success .gs-actions {
   max-width:380px;
   margin:26px auto 0}
@@ -1670,14 +1658,12 @@
         0 0 30px var(--primary-red),
         0 0 45px var(--primary-yellow)}
 .page-community-collab .star-top {
-<<<<<<< HEAD
   color:#FFD54F;
   font-size:18px;
 }
 =======
   color:var(--primary-yellow);
   font-size:18px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 @media(max-width:768px) {
 .page-community-collab .navbar-top {
   position:relative !important;
@@ -1722,12 +1708,11 @@
 .page-community-collab .neon-btn-top:hover {
   box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .page-community-collab .star-top {
-<<<<<<< HEAD
+
   font-size:13px;
 }
 =======
   font-size:13px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:640px) {
@@ -1893,13 +1878,10 @@
 
 }
 @media (max-width:767px) {
-.page-community-collab a.pill-btn:active, .page-community-collab a.get-started:active, .page-community-collab .gs-btn:active, .page-community-collab .cta-btn:active, .page-community-collab .btn-primary:active, .page-community-collab .btn-secondary:active, .page-community-collab button:active {
-<<<<<<< HEAD
-  opacity:.9;
+.page-community-collab a.pill-btn:active, .page-community-collab a.get-started:active, .page-community-collab .gs-btn:active, .page-community-collab .cta-btn:active, .page-community-collab .btn-primary:active, .page-community-collab .btn-secondary:active, .page-community-collab button:active {  opacity:.9;
 }
 =======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community-collab a, .page-community-collab button {
   min-height:44px}
 
@@ -1909,12 +1891,11 @@
 .page-community-collab .num, .page-community-collab .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
   hyphens: auto;
 }
 =======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
+
 
 }
 

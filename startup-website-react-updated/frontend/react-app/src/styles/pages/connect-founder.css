@@ -54,12 +54,9 @@
   min-width: 48px;
   max-width: 220px;
   object-fit: contain;
-<<<<<<< HEAD
   padding: 0;
 }
-=======
-  padding: 0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
+padding: 0}
 .page-connect-founder .gs-exit {
   font-size:13.5px;
   font-weight:600;
@@ -171,12 +168,9 @@
 .page-connect-founder .gs-panel {
   display:none}
 .page-connect-founder .gs-panel.active {
-<<<<<<< HEAD
   display:block;
 }
-=======
   display:block}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder .gs-head {
   text-align:center;
   margin-bottom:36px}
@@ -234,12 +228,9 @@
   display:flex;
   align-items:center;
   justify-content:center;
-<<<<<<< HEAD
   color:var(--red);
 }
-=======
   color:var(--red)}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder .role-card.selected .icon {
   background:var(--red);
   color:#fff}
@@ -268,12 +259,9 @@
   opacity:1}
 .page-connect-founder .role-card .continue-btn svg {
   width:13px;
-<<<<<<< HEAD
   height:13px;
 }
-=======
   height:13px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder .gs-form-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -555,12 +543,9 @@
   align-items:center;
   justify-content:center;
   margin:0 auto 26px;
-<<<<<<< HEAD
   box-shadow:0 16px 34px rgba(31,169,114,.32);
 }
-=======
   box-shadow:0 16px 34px rgba(4,153,73,.32)}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder .success-icon svg {
   width:44px;
   height:44px;
@@ -591,12 +576,10 @@
   height:13px;
   border:2px solid var(--border);
   border-top-color:var(--red);
-<<<<<<< HEAD
   border-radius:50%;
 }
-=======
+
   border-radius:50%}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder .gs-success .gs-actions {
   max-width:380px;
   margin:26px auto 0}
@@ -1670,14 +1653,11 @@
         0 0 30px var(--primary-red),
         0 0 45px var(--primary-yellow)}
 .page-connect-founder .star-top {
-<<<<<<< HEAD
   color:#FFD54F;
   font-size:18px;
 }
-=======
   color:var(--primary-yellow);
   font-size:18px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 @media(max-width:768px) {
 .page-connect-founder .navbar-top {
   position:relative !important;
@@ -1722,12 +1702,9 @@
 .page-connect-founder .neon-btn-top:hover {
   box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .page-connect-founder .star-top {
-<<<<<<< HEAD
   font-size:13px;
 }
-=======
   font-size:13px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:640px) {
@@ -1894,12 +1871,9 @@
 }
 @media (max-width:767px) {
 .page-connect-founder a.pill-btn:active, .page-connect-founder a.get-started:active, .page-connect-founder .gs-btn:active, .page-connect-founder .cta-btn:active, .page-connect-founder .btn-primary:active, .page-connect-founder .btn-secondary:active, .page-connect-founder button:active {
-<<<<<<< HEAD
   opacity:.9;
 }
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-connect-founder a, .page-connect-founder button {
   min-height:44px}
 
@@ -1909,12 +1883,9 @@
 .page-connect-founder .num, .page-connect-founder .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
   hyphens: auto;
 }
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 
