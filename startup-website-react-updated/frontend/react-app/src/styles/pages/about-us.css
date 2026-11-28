@@ -1,0 +1,704 @@
+.page-about-us {
+  --navy-deep: var(--primary-blue);
+  --muted: var(--paragraph-color);
+  --bg-top: var(--red-50);
+  --bg-bottom: var(--blue-50);
+  --line-light: var(--blue-200);
+  --red: var(--primary-red);
+  --navy: var(--primary-blue);
+  --navy-dark: var(--black);
+  --text: var(--black);
+  --border: #ececec;
+  --cream: var(--yellow-50);
+  --bg-tint: var(--yellow-50)}
+.page-about-us * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box}
+.page-about-us {
+  font-family: 'Poppins', sans-serif}
+.page-about-us a {
+  text-decoration: none;
+  color: inherit}
+.page-about-us .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0}
+.page-about-us .logo-mark {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0}
+.page-about-us nav {
+  flex: 1;
+  display: flex;
+  justify-content: center}
+.page-about-us .paw {
+  width: 14px;
+  height: 14px}
+.page-about-us .chev {
+  width: 10px;
+  height: 10px;
+  opacity: .6}
+.page-about-us .pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  margin: 0;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  border: 1.5px solid var(--red);
+  color: var(--text);
+  flex-shrink: 0}
+.page-about-us .pill-btn:hover {
+  background: var(--bg-tint)}
+.page-about-us .pill-btn.solid {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red)}
+.page-about-us .pill-btn.solid:hover {
+  background: var(--red-dark)}
+.page-about-us .pill-btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0}
+@media (max-width:900px) {
+.page-about-us nav {
+  display: none}
+
+}
+.page-about-us .hero {
+  background: linear-gradient(135deg, var(--red-50) 0%, var(--blue-50) 55%, var(--blue-50) 100%);
+  min-height: 720px;
+  display: flex;
+  align-items: center;
+  padding: 60px 70px;
+  overflow: hidden}
+.page-about-us .hero-inner {
+  width: 100%;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px}
+.page-about-us .hero-copy {
+  padding-bottom:50px;
+  flex: 0 0 48%;
+  max-width: 620px}
+.page-about-us .hero-copy h1 {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  color: var(--heading-color)}
+.page-about-us .hero-copy .accent {
+  color: var(--primary-red)}
+.page-about-us .hero-copy p {
+  margin-top: 28px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--paragraph-color);
+  max-width: 520px}
+.page-about-us .hero-lion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%}
+.page-about-us .hero-lion img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  object-fit: contain}
+.page-about-us .about-section {
+  padding: 70px 40px 90px;
+  background: #fff;
+  display: flex;
+  justify-content: center}
+.page-about-us .about-card {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+  color: #fff;
+  max-width: 900px;
+  width: 100%;
+  border-radius: 14px;
+  padding: 56px 64px;
+  box-shadow: 0 20px 45px rgba(35,109,180,0.25)}
+.page-about-us .about-card h2 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 34px}
+.page-about-us .about-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px}
+.page-about-us .about-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 17px;
+  line-height: 1.6}
+.page-about-us .check {
+  flex: 0 0 22px;
+  height: 22px;
+  margin-top: 2px}
+.page-about-us .about-divider {
+  border: none;
+  border-top: 2px dashed rgba(255, 255, 255, 0.35);
+  margin: 38px 0}
+.page-about-us .mission-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 22px}
+.page-about-us .mission-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 19px;
+  font-weight: 700;
+  text-align: center}
+.page-about-us .economy-section {
+  width:100%;
+  position: relative;
+  background:var(--navy);
+  padding: 0 0 90px;
+  overflow: hidden}
+.page-about-us .wave-top {
+  position:absolute;
+  top:0;
+  left:0;
+  line-height:0;
+  display: block;
+  width: 100%;
+  height: 60px;
+  background: #fff}
+.page-about-us .wave-top svg {
+  width: 100%;
+  height: 100%;
+  display: block}
+.page-about-us .economy-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 50px 60px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+  text-align: center}
+.page-about-us .economy-bull {
+  flex:1;
+  min-width:320px;
+  display:flex;
+  justify-content:center;
+  align-items:center}
+.page-about-us .economy-bull img {
+  width:100%;
+  max-width:650px;
+  height:auto;
+  display:block;
+  object-fit:contain}
+.page-about-us .economy-copy {
+  flex:1;
+  min-width:320px;
+  display:flex;
+  justify-content:center;
+  align-items:center}
+.page-about-us .economy-copy h2 {
+  color: white;
+  max-width:600px;
+  font-size:clamp(2rem,4vw,3.8rem);
+  line-height:1.2;
+  font-weight:700;
+  margin:0}
+@media (max-width:768px) {
+.page-about-us .economy-inner {
+  flex-direction:column;
+  gap:40px}
+.page-about-us .economy-bull img {
+  max-width:420px}
+.page-about-us .economy-copy h2 {
+  font-size:2rem}
+
+}
+.page-about-us .founders-section {
+  padding: 90px 40px 100px;
+  text-align: center;
+  background: var(--bg-tint)}
+.page-about-us .founders-section .eyebrow-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--heading-color)}
+.page-about-us .founders-section .lead {
+  max-width: 640px;
+  margin: 18px auto 0;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--muted)}
+.page-about-us .section-divider {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 900px;
+  margin: 56px auto 50px}
+.page-about-us .section-divider .line {
+  flex: 1;
+  height: 1px;
+  background: var(--black)}
+.page-about-us .section-divider .label {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--navy);
+  white-space: nowrap}
+.page-about-us .founders-grid {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto}
+.page-about-us .founder-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  width: 240px;
+  overflow: hidden;
+  text-align: left;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04)}
+.page-about-us .founder-photo {
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(160deg, var(--blue-50), var(--blue-100));
+  display: flex;
+  align-items: center;
+  justify-content: center}
+.page-about-us .founder-photo svg {
+  width: 64%;
+  height: 64%;
+  color: var(--blue-200)}
+.page-about-us .founder-info {
+  padding: 16px 18px 20px}
+.page-about-us .founder-info .name {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--black)}
+.page-about-us .founder-info .role {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--red);
+  margin-top: 4px}
+.page-about-us .advisors-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  --adv-gap: 28px;
+  gap: var(--adv-gap);
+  max-width: 1100px;
+  margin: 0 auto}
+/* the generic "[class*=-grid] { gap: 24px }" rule further down would otherwise change the gap but not the card widths */
+.page-about-us .advisors-grid.advisors-grid {
+  gap: var(--adv-gap)}
+.page-about-us .advisor-card {
+  flex: 0 0 calc((100% - 3 * var(--adv-gap)) / 4 - 0.1px);
+  min-width: 0;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04)}
+.page-about-us .advisor-photo {
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(160deg, var(--blue-50), var(--blue-100));
+  display: flex;
+  align-items: center;
+  justify-content: center}
+.page-about-us .advisor-photo svg {
+  width: 56%;
+  height: 56%;
+  color: var(--blue-200)}
+.page-about-us .advisor-info {
+  padding: 14px 16px 18px}
+.page-about-us .advisor-info .name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--black)}
+.page-about-us .advisor-info .role {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--red);
+  margin-top: 4px;
+  line-height: 1.4}
+.page-about-us .mentor-grid {
+  display: flex;
+  justify-content: center}
+@media (max-width:900px) {
+.page-about-us .advisor-card {
+  flex-basis: calc((100% - var(--adv-gap)) / 2 - 0.1px)}
+
+}
+@media (max-width:768px) {
+.page-about-us .founders-section {
+  padding: 60px 20px 70px}
+.page-about-us .founders-section .eyebrow-title {
+  font-size: 26px}
+.page-about-us .section-divider {
+  margin: 40px auto 34px}
+.page-about-us .section-divider .label {
+  font-size: 20px}
+.page-about-us .advisors-grid {
+  --adv-gap: 18px}
+.page-about-us .advisor-card {
+  flex-basis: calc((100% - var(--adv-gap)) / 2 - 0.1px)}
+
+}
+@media (max-width:640px) {
+.page-about-us .advisors-grid {
+  --adv-gap: 24px}
+}
+@media (max-width:520px) {
+.page-about-us .advisor-card {
+  flex-basis: 100%}
+
+}
+.page-about-us .footer-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr 1.2fr;
+  gap: 32px}
+.page-about-us .footer-grid h4 {
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px}
+.page-about-us .footer-grid p {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--muted)}
+.page-about-us .footer-grid ul li {
+  margin-bottom: 10px}
+.page-about-us .footer-grid ul li a {
+  font-size: 13.5px;
+  color: var(--muted)}
+.page-about-us .footer-grid ul li a:hover {
+  color: var(--red)}
+.page-about-us .footer-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px}
+.page-about-us .footer-social {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted)}
+.page-about-us .footer-social:hover {
+  border-color: var(--red);
+  color: var(--red)}
+.page-about-us .footer-social svg {
+  width: 15px;
+  height: 15px}
+.page-about-us .footer-bottom {
+  max-width: 1120px;
+  margin: 40px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--muted)}
+@media (max-width:768px) {
+.page-about-us .footer-grid {
+  grid-template-columns: 1fr 1fr}
+
+}
+@media (max-width:1100px) {
+.page-about-us .hero {
+  padding: 50px 40px}
+.page-about-us .hero-inner {
+  gap: 40px}
+.page-about-us .hero-copy h1 {
+  font-size: 50px}
+.page-about-us .hero-lion svg {
+  max-width: 560px}
+.page-about-us .about-card {
+  padding: 44px 36px}
+
+}
+@media (max-width:768px) {
+.page-about-us .hero {
+  padding: 50px 25px;
+  min-height: auto}
+.page-about-us .hero-inner {
+  flex-direction: column;
+  text-align: center}
+.page-about-us .hero-copy {
+  max-width: 100%}
+.page-about-us .hero-copy h1 {
+  font-size: 38px}
+.page-about-us .hero-copy p {
+  margin: 20px auto 0}
+.page-about-us .hero-lion {
+  justify-content: center;
+  margin-top: 40px}
+.page-about-us .hero-lion svg {
+  width: 100%;
+  max-width: 420px}
+.page-about-us .about-section {
+  padding: 50px 18px 60px}
+.page-about-us .about-card {
+  padding: 34px 22px}
+.page-about-us .about-card h2 {
+  font-size: 26px}
+.page-about-us .economy-inner {
+  flex-direction: column;
+  padding: 90px 20px 0;
+  gap: 28px;
+  text-align: center}
+.page-about-us .economy-copy {
+  min-width: 0;
+  width: 100%}
+.page-about-us .economy-bull {
+  min-width: 0;
+  width: 100%}
+.page-about-us .economy-copy h2 {
+  font-size: 28px;
+  max-width: 100%;
+  overflow-wrap: break-word}
+.page-about-us .economy-bull {
+  order: 2}
+.page-about-us .economy-copy {
+  order: 1}
+.page-about-us .floating-bar {
+  position: static;
+  margin: 20px auto 0;
+  padding: 0 20px 20px;
+  justify-content: center}
+
+}
+@media (max-width:1400px) {
+.page-about-us nav {
+  display: none}
+
+}
+.page-about-us {
+  overflow-x: hidden;
+  max-width: 100%}
+@media (min-width:1401px) and (max-width:1500px) {
+.page-about-us .pill-btn.solid {
+  padding: 10px 18px;
+  font-size: 14px}
+
+}
+.page-about-us {
+  overflow-x: hidden;
+  max-width: 100%}
+.page-about-us {
+  padding-top: 76px}
+@media (max-width:768px) {
+.page-about-us {
+  padding-top: 68px}
+
+}
+@media (max-width:576px) {
+.page-about-us {
+  padding-top: 62px}
+
+}
+@media (max-width:768px) {
+.page-about-us {
+  padding-top: 68px !important;
+  padding-bottom:78px !important}
+
+}
+@media (max-width:640px) {
+.page-about-us .hero h1 {
+  font-size:clamp(34px,9vw,40px);
+  line-height:1.2}
+.page-about-us .hero h2 {
+  font-size:clamp(28px,7.5vw,32px);
+  line-height:1.25}
+.page-about-us h1 {
+  font-size:clamp(34px,9vw,40px);
+  line-height:1.2;
+  font-weight:800;
+  margin-bottom:1rem}
+.page-about-us h2 {
+  font-size:clamp(26px,7vw,30px);
+  line-height:1.25;
+  font-weight:700;
+  margin-bottom:0.9rem}
+.page-about-us h3 {
+  font-size:clamp(22px,6vw,24px);
+  line-height:1.3;
+  font-weight:600;
+  margin-bottom:0.8rem}
+.page-about-us h4 {
+  font-size:20px;
+  line-height:1.35;
+  font-weight:600;
+  margin-bottom:0.75rem}
+.page-about-us .card-title {
+  font-size:20px}
+.page-about-us p {
+  font-size:clamp(16px,4vw,18px);
+  line-height:1.7;
+  margin-bottom:1rem;
+  max-width:65ch}
+.page-about-us small, .page-about-us .small-text {
+  font-size:15px}
+.page-about-us .caption {
+  font-size:14px}
+.page-about-us a {
+  font-size:16px}
+.page-about-us a.pill-btn, .page-about-us a.get-started, .page-about-us .gs-btn, .page-about-us .cta-btn, .page-about-us .btn-primary, .page-about-us .btn-secondary {
+  min-height:48px;
+  padding:12px 24px;
+  border-radius:10px;
+  font-size:16px;
+  box-sizing:border-box}
+.page-about-us .btn-group, .page-about-us .button-group, .page-about-us .cta-group {
+  display:flex;
+  flex-direction:column;
+  gap:14px}
+.page-about-us .stat-card, .page-about-us .feature-card, .page-about-us .offer-card, .page-about-us .featured-card {
+  border-radius:16px;
+  padding:24px}
+.page-about-us .gs-card {
+  border-radius:16px}
+.page-about-us [class*="-grid"], .page-about-us .steps {
+  gap:24px}
+.page-about-us input[type="text"], .page-about-us input[type="email"], .page-about-us input[type="password"], .page-about-us input[type="tel"], .page-about-us input[type="number"], .page-about-us input[type="search"], .page-about-us input[type="date"], .page-about-us select, .page-about-us textarea {
+  width:100% !important;
+  min-height:48px;
+  font-size:16px !important;
+  padding:12px 16px;
+  border-radius:10px;
+  box-sizing:border-box}
+.page-about-us textarea {
+  min-height:120px}
+.page-about-us label {
+  display:block;
+  margin-bottom:8px;
+  font-size:0.95rem}
+.page-about-us .gs-field, .page-about-us .form-group {
+  margin-bottom:20px}
+.page-about-us img {
+  max-width:100%;
+  height:auto}
+.page-about-us svg {
+  max-width:100%}
+.page-about-us {
+  overflow-x:hidden;
+  max-width:100%}
+.page-about-us * {
+  min-width:0}
+.page-about-us section, .page-about-us .section {
+  padding-top:60px;
+  padding-bottom:60px}
+.page-about-us .container, .page-about-us .wrapper, .page-about-us main {
+  padding-left:20px;
+  padding-right:20px}
+.page-about-us iframe, .page-about-us table, .page-about-us pre, .page-about-us video {
+  max-width:100%}
+.page-about-us [style*="background-image"] {
+  background-position:center;
+  background-size:cover}
+
+}
+@media (max-width:576px) {
+.page-about-us section, .page-about-us .section {
+  padding-top:60px;
+  padding-bottom:60px}
+.page-about-us .container, .page-about-us .wrapper, .page-about-us main {
+  padding-left:20px;
+  padding-right:20px}
+.page-about-us .stat-card, .page-about-us .feature-card, .page-about-us .offer-card, .page-about-us .featured-card {
+  padding:24px 20px}
+
+}
+@media (min-width:641px) and (max-width:1024px) {
+.page-about-us .hero h1 {
+  font-size:48px;
+  line-height:1.2}
+.page-about-us .hero h2 {
+  font-size:36px;
+  line-height:1.25}
+.page-about-us h2 {
+  font-size:32px;
+  line-height:1.3}
+.page-about-us h3 {
+  font-size:26px;
+  line-height:1.35}
+.page-about-us p {
+  font-size:17px;
+  line-height:1.7}
+.page-about-us a.pill-btn, .page-about-us a.get-started, .page-about-us .gs-btn, .page-about-us .cta-btn, .page-about-us .btn-primary, .page-about-us .btn-secondary {
+  min-height:48px;
+  padding:14px 28px;
+  border-radius:12px;
+  font-size:16px;
+  box-sizing:border-box}
+.page-about-us .stat-card, .page-about-us .feature-card, .page-about-us .offer-card, .page-about-us .featured-card {
+  border-radius:20px;
+  padding:28px}
+.page-about-us .gs-card {
+  border-radius:20px;
+  max-width:620px}
+.page-about-us input[type="text"], .page-about-us input[type="email"], .page-about-us input[type="password"], .page-about-us input[type="tel"], .page-about-us input[type="number"], .page-about-us input[type="search"], .page-about-us input[type="date"], .page-about-us select, .page-about-us textarea {
+  min-height:52px;
+  border-radius:12px}
+.page-about-us section, .page-about-us .section {
+  padding-top:80px;
+  padding-bottom:80px}
+.page-about-us .container, .page-about-us .wrapper, .page-about-us main {
+  padding-left:40px;
+  padding-right:40px}
+.page-about-us .why-grid, .page-about-us .offer-grid, .page-about-us .featured-grid, .page-about-us .steps, .page-about-us .footer-top, .page-about-us .build-grid {
+  grid-template-columns:repeat(2,1fr) !important}
+.page-about-us {
+  overflow-x:hidden;
+  max-width:100%}
+
+}
+@media (max-height:500px) and (orientation:landscape) {
+.page-about-us section, .page-about-us .section, .page-about-us .hero {
+  padding-top:20px !important;
+  padding-bottom:20px !important}
+.page-about-us .stage, .page-about-us .track-wrap {
+  margin-top:20px}
+
+}
+@media (max-width:767px) {
+.page-about-us a.pill-btn:active, .page-about-us a.get-started:active, .page-about-us .gs-btn:active, .page-about-us .cta-btn:active, .page-about-us .btn-primary:active, .page-about-us .btn-secondary:active, .page-about-us button:active {
+  opacity:.9}
+.page-about-us a, .page-about-us button {
+  min-height:44px}
+
+}
+/* RESPONSIVE-SAFETY-WRAP */
+@media (max-width:480px) {
+.page-about-us .label {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto}
+
+}
+

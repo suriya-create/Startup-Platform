@@ -1,0 +1,869 @@
+/*
+ * SHARED NAVBAR STYLES - single source of truth for the site navbar.
+ * Extracted verbatim from the home page (styles/pages/index.css, the master).
+ * Applies to any page whose container has the `site-nav` class (see PageRenderer).
+ * Do NOT add navbar rules to individual page stylesheets; edit this file instead.
+ *
+ * Every selector is prefixed with `.site-nav.site-nav` (the doubled class gives these
+ * rules priority over any page-scoped rule). Generic rules (a, button, *, .pill-btn ...)
+ * are limited to the navbar subtree with :where() so page content is unaffected.
+ */
+/* Navbar design tokens + inherited text baseline. Page containers differ (font-size, line-height,
+   colours ...), so the navbar roots reset every inherited text property to the home-page values. */
+.site-nav.site-nav :where(.navbar-top, header.navbar, .ask-ai-fab, .mobile-bottom-bar, .mobile-menu-overlay, .mobile-menu) {
+  --red: var(--primary-red);
+  --navy: var(--primary-blue);
+  --navy-dark: var(--black);
+  --text: var(--black);
+  --muted: var(--paragraph-color);
+  --border: #ececec;
+  --cream: var(--yellow-50);
+  --bg-tint: var(--yellow-50);
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  text-transform: none;
+  text-align: start;
+  text-indent: 0;
+  text-shadow: none;
+  white-space: normal;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased}
+@keyframes neonTopBorder {
+  0%   { background-position: 0 0, 0% 0}
+  100% { background-position: 0 0, 300% 0}
+}
+@keyframes neonTopPulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(35,109,180,.35), 0 0 18px rgba(35,109,180,.25)}
+  50%      { box-shadow: 0 0 14px rgba(35,109,180,.6), 0 0 30px rgba(35,109,180,.45)}
+}
+@keyframes neonTopStar {
+  0%, 100% { transform: rotate(0) scale(1)}
+  50%      { transform: rotate(180deg) scale(1.25)}
+}
+
+.site-nav.site-nav *:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0}
+.site-nav.site-nav img:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav svg:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  display: block;
+  max-width: 100%}
+.site-nav.site-nav a:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  text-decoration: none;
+  color: inherit}
+.site-nav.site-nav button:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none}
+.site-nav.site-nav ul:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  list-style: none}
+.site-nav.site-nav .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: whitesmoke;
+  z-index: 100;
+  gap: 20px}
+.site-nav.site-nav .logo:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0}
+.site-nav.site-nav .logo-img-main {
+  margin: 0;
+  /* Cropped logo (307x125, ratio ~2.46:1). Height scales with viewport but
+     stays inside the 76px navbar, so the navbar height never changes. */
+  height: clamp(48px, 4.6vw, 62px);
+  width: auto;
+  min-width: 48px;
+  max-width: 220px;
+  object-fit: contain;
+  padding: 0}
+.site-nav.site-nav nav:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  flex: 1;
+  display: flex;
+  justify-content: center}
+.site-nav.site-nav .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text)}
+.site-nav.site-nav .nav-links li a {
+  display: flex;
+  align-items: center;
+  gap: 5px}
+.site-nav.site-nav .nav-links li a:hover {
+  color: var(--red)}
+.site-nav.site-nav .nav-links li.active a {
+  font-weight: 700}
+.site-nav.site-nav .pill-btn:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 28px;
+  margin: 0;
+  border-radius: 2px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  border: 1.5px solid var(--red);
+  color: var(--text);
+  flex-shrink: 0}
+.site-nav.site-nav .pill-btn:hover:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  background: var(--bg-tint)}
+.site-nav.site-nav .pill-btn.solid:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red)}
+.site-nav.site-nav .pill-btn.solid:hover:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  background: var(--red-dark)}
+.site-nav.site-nav .pill-btn svg:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0}
+@media (max-width:900px) {
+.site-nav.site-nav .nav-links {
+  display: none}
+.site-nav.site-nav nav:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  display: none}
+.site-nav.site-nav .navbar {
+  padding: 12px 18px;
+  justify-content: space-between}
+
+}
+.site-nav.site-nav .nav-utility {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0}
+.site-nav.site-nav .icon-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  flex-shrink: 0}
+.site-nav.site-nav .icon-btn:hover {
+  border-color: var(--red);
+  color: var(--red)}
+.site-nav.site-nav .icon-btn svg {
+  width: 17px;
+  height: 17px}
+.site-nav.site-nav .navbar {
+  flex-wrap: nowrap}
+.site-nav.site-nav .hamburger {
+  display: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  background: #fff}
+.site-nav.site-nav .hamburger span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: var(--text);
+  position: relative}
+.site-nav.site-nav .hamburger span::before, .site-nav.site-nav .hamburger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 18px;
+  height: 2px;
+  background: var(--text)}
+.site-nav.site-nav .hamburger span::before {
+  top: -6px}
+.site-nav.site-nav .hamburger span::after {
+  top: 6px}
+.site-nav.site-nav .mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 80%;
+  max-width: 320px;
+  height: 100vh;
+  background: #fff;
+  z-index: 300;
+  box-shadow: -8px 0 30px rgba(0, 0, 0, .15);
+  padding: 22px 22px 30px;
+  overflow-y: auto}
+.site-nav.site-nav .mobile-menu.open {
+  display: block}
+.site-nav.site-nav .mobile-menu-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .35);
+  z-index: 290}
+.site-nav.site-nav .mobile-menu-overlay.open {
+  display: block}
+.site-nav.site-nav .mobile-menu-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  cursor: pointer;
+  background: #fff}
+.site-nav.site-nav .mobile-menu ul {
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 0}
+.site-nav.site-nav .mobile-menu ul li {
+  border-bottom: 1px solid var(--border)}
+.site-nav.site-nav .mobile-menu ul li a {
+  display: block;
+  padding: 14px 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text)}
+.site-nav.site-nav .mobile-menu ul li.active a {
+  color: var(--red)}
+.site-nav.site-nav .mobile-menu-utility {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 22px}
+.site-nav.site-nav .mobile-menu-utility a {
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1.5px solid var(--border);
+  color: var(--text)}
+.site-nav.site-nav .mobile-menu-utility a.solid {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff}
+@media (max-width:1400px) {
+.site-nav.site-nav nav:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  display: none}
+.site-nav.site-nav .nav-utility .pill-btn {
+  display: none}
+
+}
+@media (min-width:901px) and (max-width:1400px) {
+.site-nav.site-nav .hamburger {
+  display: flex}
+
+}
+@media (max-width:900px) {
+.site-nav.site-nav .nav-utility {
+  display: none}
+.site-nav.site-nav .navbar>a.pill-btn.solid {
+  display: none}
+.site-nav.site-nav .hamburger {
+  display: flex}
+
+}
+.site-nav.site-nav .navbar {
+  overflow: hidden}
+@media (min-width:1401px) and (max-width:1500px) {
+.site-nav.site-nav .navbar {
+  padding: 14px 20px;
+  gap: 10px}
+.site-nav.site-nav .nav-links {
+  gap: 14px}
+.site-nav.site-nav .nav-links li a {
+  font-size: 14px}
+.site-nav.site-nav .nav-utility {
+  gap: 8px}
+.site-nav.site-nav .nav-utility .pill-btn {
+  padding: 8px 14px;
+  font-size: 13px}
+.site-nav.site-nav .pill-btn.solid:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  padding: 10px 18px;
+  font-size: 14px}
+
+}
+.site-nav.site-nav header.navbar {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 40px !important;
+  min-height: 76px;
+  box-sizing: border-box;
+  border-bottom: 1px solid var(--border);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: #fff;
+  z-index: 1000;
+  flex-wrap: nowrap !important;
+  overflow: visible}
+.site-nav.site-nav header.navbar .logo {
+  flex-shrink: 0;
+  white-space: nowrap}
+.site-nav.site-nav header.navbar nav {
+  flex: 1 1 auto;
+  display: flex !important;
+  justify-content: center;
+  min-width: 0}
+.site-nav.site-nav header.navbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap}
+.site-nav.site-nav header.navbar .nav-links li {
+  white-space: nowrap}
+.site-nav.site-nav header.navbar .nav-links li a {
+  white-space: nowrap;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text)}
+.site-nav.site-nav header.navbar .nav-links li a:hover {
+  color: var(--red)}
+.site-nav.site-nav header.navbar .nav-links li.active a {
+  color: var(--red)}
+.site-nav.site-nav header.navbar .nav-utility {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  white-space: nowrap}
+.site-nav.site-nav header.navbar .nav-utility .icon-btn {
+  flex-shrink: 0}
+.site-nav.site-nav header.navbar .nav-utility .pill-btn {
+  white-space: nowrap;
+  padding: 9px 16px;
+  font-size: 13.5px}
+.site-nav.site-nav header.navbar>a.pill-btn.solid {
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 11px 20px;
+  font-size: 14px}
+.site-nav.site-nav header.navbar .hamburger {
+  display: none;
+  width: 40px;
+  min-height: 40px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  background: #fff}
+.site-nav.site-nav header.navbar .hamburger:hover {
+  border-color: var(--red)}
+
+.site-nav.site-nav .nav-utility .icon-btn.active {
+  border-color: var(--red);
+  color: var(--red)}
+.site-nav.site-nav header.navbar .hamburger span {
+  display: block;
+  width: 18px;
+  min-height: 2px;
+  background: var(--text);
+  position: relative}
+.site-nav.site-nav header.navbar .hamburger span::before, .site-nav.site-nav header.navbar .hamburger span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 18px;
+  min-height: 2px;
+  background: var(--text)}
+.site-nav.site-nav header.navbar .hamburger span::before {
+  top: -6px}
+.site-nav.site-nav header.navbar .hamburger span::after {
+  top: 6px}
+.site-nav.site-nav header.navbar .hamburger.open span {
+  background: transparent}
+
+
+@media (max-width:1200px) {
+.site-nav.site-nav header.navbar {
+  padding: 0 24px !important;
+  gap: 14px}
+.site-nav.site-nav header.navbar .nav-links {
+  gap: 16px}
+.site-nav.site-nav header.navbar .nav-links li a {
+  font-size: 13.5px}
+.site-nav.site-nav header.navbar .nav-utility {
+  gap: 8px}
+.site-nav.site-nav header.navbar .nav-utility .pill-btn {
+  padding: 8px 13px;
+  font-size: 13px}
+.site-nav.site-nav header.navbar>a.pill-btn.solid {
+  padding: 10px 17px;
+  font-size: 13.5px}
+
+}
+@media (max-width:992px) {
+.site-nav.site-nav header.navbar {
+  padding: 0 18px !important}
+.site-nav.site-nav header.navbar .nav-links {
+  gap: 10px}
+.site-nav.site-nav header.navbar .nav-links li a {
+  font-size: 12.5px}
+.site-nav.site-nav header.navbar .nav-utility .pill-btn {
+  display: none}
+.site-nav.site-nav header.navbar>a.pill-btn.solid {
+  padding: 9px 15px;
+  font-size: 13px}
+
+}
+@media (max-width:768px) {
+.site-nav.site-nav header.navbar {
+  min-height: 68px;
+  padding: 0 18px !important}
+.site-nav.site-nav header.navbar .logo-img-main {
+  height: clamp(42px, 11vw, 52px);
+  padding: 0}
+.site-nav.site-nav header.navbar nav {
+  display: none !important}
+.site-nav.site-nav header.navbar .nav-utility {
+  display: none !important}
+.site-nav.site-nav header.navbar>a.pill-btn.solid {
+  display: none !important}
+.site-nav.site-nav header.navbar .hamburger {
+  display: flex !important}
+
+}
+@media (max-width:576px) {
+.site-nav.site-nav header.navbar {
+  padding: 0 14px !important;
+  min-height: 62px}
+
+}
+.site-nav.site-nav .mobile-menu-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  top: 68px;
+  background: rgba(0, 0, 0, .35);
+  z-index: 900;
+  opacity: 0}
+.site-nav.site-nav .mobile-menu-overlay.open {
+  display: block;
+  opacity: 1}
+.site-nav.site-nav .mobile-menu {
+  position: fixed;
+  top: 68px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 0;
+  overflow: hidden;
+  background: #fff;
+  z-index: 950;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .12)}
+.site-nav.site-nav .mobile-menu.open {
+  display: block;
+  max-height: 80vh;
+  overflow-y: auto}
+.site-nav.site-nav .mobile-menu-close {
+  display: none}
+.site-nav.site-nav .mobile-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px 20px}
+.site-nav.site-nav .mobile-menu ul li {
+  border-bottom: 1px solid var(--border)}
+.site-nav.site-nav .mobile-menu ul li a {
+  display: block;
+  padding: 15px 4px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: normal}
+.site-nav.site-nav .mobile-menu ul li.active a {
+  color: var(--red)}
+.site-nav.site-nav .mobile-menu-utility {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px 24px;
+  border-top: 1px solid var(--border)}
+.site-nav.site-nav .mobile-menu-utility a {
+  text-align: center;
+  padding: 13px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14.5px;
+  border: 1.5px solid var(--border);
+  color: var(--text)}
+.site-nav.site-nav .mobile-menu-utility a.solid {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff}
+@media (max-width:576px) {
+.site-nav.site-nav .mobile-menu-overlay, .site-nav.site-nav .mobile-menu {
+  top: 62px}
+
+}
+.site-nav.site-nav header.navbar .nav-utility {
+  position: relative}
+.site-nav.site-nav .search-panel {
+  position: fixed;
+  top: 76px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  max-width: none;
+  background: #fff;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, .10);
+  padding: 26px 40px;
+  z-index: 1100;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: top center;
+  pointer-events: none}
+.site-nav.site-nav .search-panel.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto}
+.site-nav.site-nav .search-panel form {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 18px}
+
+.site-nav.site-nav .search-panel form:focus-within {
+  border-color: var(--red)}
+.site-nav.site-nav .search-panel input[type="text"] {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: transparent}
+.site-nav.site-nav .search-panel button[type="submit"] {
+  border: none;
+  background: var(--red);
+  color: #fff;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0}
+.site-nav.site-nav .search-panel button[type="submit"] svg {
+  width: 17px;
+  height: 17px}
+.site-nav.site-nav .search-panel .search-hint {
+  max-width: 780px;
+  margin: 10px auto 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5}
+@media (max-width:768px) {
+.site-nav.site-nav .search-panel {
+  top: 68px;
+  padding: 20px 20px}
+
+}
+@media (max-width:576px) {
+.site-nav.site-nav .search-panel {
+  top: 62px;
+  left: 0;
+  right: 0;
+  padding: 16px 14px;
+  width: 100%;
+  max-width: none}
+
+}
+.site-nav.site-nav .mobile-bottom-bar {
+  display: none}
+@media (max-width:768px) {
+.site-nav.site-nav header.navbar {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  justify-content: center !important;
+  z-index: 99997 !important}
+.site-nav.site-nav header.navbar .logo {
+  margin: 0 auto}
+.site-nav.site-nav header.navbar .hamburger {
+  display: none !important}
+.site-nav.site-nav .mobile-menu, .site-nav.site-nav .mobile-menu-overlay {
+  top: 0 !important}
+.site-nav.site-nav .mobile-bottom-bar {
+  height: 60px;
+  box-sizing: border-box}
+.site-nav.site-nav .mobile-bottom-bar .hamburger.open span {
+  background: transparent}
+
+
+.site-nav.site-nav .mobile-menu {
+  display: none !important;
+  position: fixed !important;
+  top: auto !important;
+  bottom: 60px !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: 20px 20px 0 0 !important;
+  max-height: 70vh !important;
+  overflow-y: auto !important;
+  background: #fff !important;
+  box-shadow: 0 -10px 30px rgba(0, 0, 0, .15) !important;
+  z-index: 99998 !important;
+  padding: 20px 20px 30px !important}
+.site-nav.site-nav .mobile-menu.open {
+  display: block !important}
+
+.site-nav.site-nav .mobile-bottom-bar {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 99999;
+  background: #fff;
+  border-top: 1px solid rgba(0, 0, 0, .1);
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, .06)}
+.site-nav.site-nav .mobile-bottom-bar .hamburger {
+  display: flex !important;
+  flex-shrink: 0}
+.site-nav.site-nav .mobile-bottom-bar .pill-btn.solid {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  white-space: nowrap}
+
+}
+@media (min-width:769px) {
+.site-nav.site-nav .mobile-bottom-bar {
+  display: none !important}
+
+}
+@media (max-width:640px) {
+.site-nav.site-nav a:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  font-size: 16px}
+.site-nav.site-nav .nav-links a, .site-nav.site-nav .mobile-menu a {
+  min-height: 44px;
+  display: flex;
+  align-items: center}
+.site-nav.site-nav a.pill-btn:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box}
+.site-nav.site-nav input[type="text"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="email"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="password"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="tel"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="number"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="search"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="date"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav select:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav textarea:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  width: 100% !important;
+  min-height: 48px;
+  font-size: 16px !important;
+  padding: 12px 16px;
+  border-radius: 10px;
+  box-sizing: border-box}
+.site-nav.site-nav textarea:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-height: 120px}
+.site-nav.site-nav img:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  max-width: 100%;
+  height: auto}
+.site-nav.site-nav svg:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  max-width: 100%}
+.site-nav.site-nav *:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-width: 0}
+
+}
+@media (min-width:641px) and (max-width:1024px) {
+.site-nav.site-nav a.pill-btn:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-height: 48px;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  box-sizing: border-box}
+.site-nav.site-nav input[type="text"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="email"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="password"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="tel"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="number"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="search"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav input[type="date"]:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav select:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav textarea:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-height: 52px;
+  border-radius: 12px}
+
+}
+@media (max-width:767px) {
+
+
+
+
+
+
+
+.site-nav.site-nav a.pill-btn:active:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav button:active:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  opacity: .9}
+
+
+.site-nav.site-nav a:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *), .site-nav.site-nav button:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
+  min-height: 44px}
+
+}
+/* Some pages style a generic .logo for their own footer/content; keep it off the navbar logo. */
+.site-nav.site-nav header.navbar .logo {
+  max-width: none}
+
+/* --------------------------------------------------------------------------
+   Top strapline - responsive refinement (tablet and phone only).
+   Previously fixed at 10px below 768px (even with room to spare) and cut off
+   with an ellipsis on phones <= 375px. Scale it up where there is space and
+   wrap onto two lines on narrow phones instead of truncating the message.
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .site-nav.site-nav .logo-top {
+    font-size: 12px}
+  .site-nav.site-nav .logo-top span:first-child {
+    line-height: 1.25}
+}
+
+/* Tablet (769-1024px): the header keeps the desktop-style horizontal nav, but
+   its links were only 18-20px tall - hard to hit by touch. Symmetric vertical
+   padding grows the hit area to ~42px; the header is a fixed 76px with the nav
+   vertically centred, so nothing visually moves. Desktop is untouched. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .site-nav.site-nav header.navbar .nav-links li a {
+    padding-top: 12px;
+    padding-bottom: 12px}
+}
+
+/* ==========================================================================
+   Header nav fit - small laptop and tablet (769px - 1279px).
+   --------------------------------------------------------------------------
+   The 10 nav links are `flex-shrink: 0`, so when they needed more room than
+   the nav box had they spilled out of BOTH sides of the centred box and
+   landed on top of the logo ("Home") and the search button ("Contact Us").
+   Seen at 769, 820, 940, 1024 and 1201px. The fixed per-breakpoint sizes
+   (14.5/26, 13.5/16, 12.5/10) did not track the space that is really left,
+   which changes as the "Get Started" and utility buttons appear/disappear.
+
+   The links need about 43.3px of width per 1px of font size plus 9 gaps, so
+   below each regime's available width the font and gap are sized by formula
+   (inline widths measured: nav box = viewport - 446 / 361 / 342 / 220):
+
+     1201-1279  gap 18, font (vw-620)/43.3, max 14.5   (desktop 1280+ unchanged)
+     993-1200   font 12.2 -> 13.5, gap 10 -> 16 (matches the existing 1200px
+                values exactly at its top end, so there is no step)
+     901-992    font (vw-426)/43.3, 11-12.2, gap 8      ("Get Started" visible)
+     769-900    font (vw-295)/43.3, 11-12.5, gap 7      ("Get Started" hidden)
+   ========================================================================== */
+@media (min-width: 1201px) and (max-width: 1279px) {
+  .site-nav.site-nav header.navbar .nav-links { gap: 18px}
+  .site-nav.site-nav header.navbar .nav-links li a {
+    font-size: clamp(13px, calc((100vw - 620px) / 43.3), 14.5px)}
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+  .site-nav.site-nav header.navbar .nav-links {
+    gap: clamp(10px, calc(10px + (100vw - 993px) * 0.029), 16px)}
+  .site-nav.site-nav header.navbar .nav-links li a {
+    font-size: clamp(12.2px, calc(12.2px + (100vw - 993px) * 0.00628), 13.5px)}
+}
+@media (min-width: 901px) and (max-width: 992px) {
+  .site-nav.site-nav header.navbar .nav-links { gap: 8px}
+  .site-nav.site-nav header.navbar .nav-links li a {
+    font-size: clamp(11px, calc((100vw - 426px) / 43.3), 12.2px)}
+}
+@media (min-width: 769px) and (max-width: 900px) {
+  .site-nav.site-nav header.navbar .nav-links { gap: 7px}
+  .site-nav.site-nav header.navbar .nav-links li a {
+    font-size: clamp(11px, calc((100vw - 295px) / 43.3), 12.5px)}
+}
+
+/* ==========================================================================
+   NAVBAR BREAKPOINTS - authoritative layer (fluid tiers; overrides the older
+   layers above, which are kept only for the phone layout <= 768px).
+     >= 1500px   full desktop bar (unchanged)
+     1280-1499   compact links; Ask AI pill dropped (top bar + FAB cover it)
+     769-1279    logo + search/Ask AI/Sign In/Get Started + hamburger -> menu
+     <= 768px    phone layout: bottom bar (hamburger + Get Started)
+   ========================================================================== */
+@media (min-width: 769px) and (max-width: 1499px) {
+  .site-nav.site-nav.site-nav header.navbar .nav-utility .pill-btn,
+  .site-nav.site-nav.site-nav header.navbar > a.pill-btn.solid {
+    display: inline-flex !important}
+}
+@media (min-width: 769px) and (max-width: 1279px) {
+  .site-nav.site-nav.site-nav header.navbar {
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 0 clamp(16px, 3vw, 32px) !important}
+  .site-nav.site-nav.site-nav header.navbar nav { display: none !important}
+  .site-nav.site-nav.site-nav header.navbar .nav-utility {
+    display: flex !important;
+    margin-left: auto;
+    gap: 8px}
+  .site-nav.site-nav.site-nav header.navbar > .hamburger {
+    display: flex !important;
+    order: 5}
+}
+@media (min-width: 1280px) and (max-width: 1499px) {
+  .site-nav.site-nav.site-nav header.navbar {
+    padding: 0 clamp(20px, 2vw, 32px) !important;
+    gap: 12px}
+  .site-nav.site-nav.site-nav header.navbar nav { display: flex !important}
+  .site-nav.site-nav.site-nav header.navbar .nav-links { gap: clamp(12px, calc(12px + (100vw - 1280px) * .04), 20px)}
+  .site-nav.site-nav.site-nav header.navbar .nav-links li a { font-size: 16px; font-weight: 600}
+  .site-nav.site-nav.site-nav header.navbar .nav-utility { gap: 8px}
+  .site-nav.site-nav.site-nav header.navbar .nav-utility a.pill-btn[href="/ask-ai"] { display: none !important}
+  .site-nav.site-nav.site-nav header.navbar .hamburger { display: none !important}
+}
+
+/* Full desktop (>= 1500px): the menu text is 16px / 600. The 26px link gap would make the ten links
+   touch the logo and the Sign In button right at 1500px (Ask AI pill is back, so less room), so the gap
+   eases from 20px at 1500px up to the original 26px by 1600px. Nothing else in the bar changes. */
+@media (min-width: 1500px) {
+  .site-nav.site-nav.site-nav header.navbar .nav-links { gap: clamp(20px, calc(20px + (100vw - 1500px) * .06), 26px)}
+  .site-nav.site-nav.site-nav header.navbar .nav-links li a { font-size: 16px; font-weight: 600}
+}
+
+/* Menu highlight: current page (and the item being pressed) use the brand colour */
+.site-nav.site-nav header.navbar .nav-links li a:active,
+.site-nav.site-nav header.navbar .nav-links li.active a,
+.site-nav.site-nav .mobile-menu ul li a:active,
+.site-nav.site-nav .mobile-menu ul li.active a {
+  color: var(--red)}
+.site-nav.site-nav header.navbar .nav-links li.active a {
+  font-weight: 700}

@@ -1,0 +1,22 @@
+/* Icon-only social sign-in row (below the form) + safe hover/press colours for registration buttons */
+.gs-card .gs-social.gs-social-icons {
+  display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 16px 0 0; }
+.gs-card .gs-social.gs-social-icons button {
+  width: 52px; height: 52px; min-height: 52px; padding: 0; gap: 0; border-radius: 50%;
+  border: 1.5px solid rgba(0, 0, 0, .14); background: #fff; color: #000; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  -webkit-user-select: none; user-select: none; transition: background .15s, border-color .15s, box-shadow .15s, transform .1s; }
+.gs-card .gs-social.gs-social-icons button svg { width: 24px; height: 24px; }
+.gs-card .gs-social.gs-social-icons button:hover { background: #F2F6FA; border-color: #236DB4; box-shadow: 0 4px 12px rgba(35, 109, 180, .18); }
+.gs-card .gs-social.gs-social-icons button:active { background: #E5EDF6; border-color: #1B5490; transform: scale(.96); }
+.gs-card .gs-social.gs-social-icons button:focus-visible { outline: 2px solid #236DB4; outline-offset: 2px; }
+.gs-card .gs-social.gs-social-icons button:disabled { opacity: .55; cursor: not-allowed; }
+
+/* Primary / outline buttons: text and background always contrast, in every state */
+.gs-main .gs-btn { -webkit-user-select: none; user-select: none; }
+.gs-main .gs-btn.gs-btn-primary { background: #E42527; color: #fff; }
+.gs-main .gs-btn.gs-btn-primary:hover, .gs-main .gs-btn.gs-btn-primary:focus-visible { background: #C21F21; color: #fff; }
+.gs-main .gs-btn.gs-btn-primary:active { background: #A51A1C; color: #fff; }
+.gs-main .gs-btn.gs-btn-outline { background: #fff; color: #000; }
+.gs-main .gs-btn.gs-btn-outline:hover, .gs-main .gs-btn.gs-btn-outline:focus-visible { background: #F2F6FA; color: #236DB4; border-color: #236DB4; }
+.gs-main .gs-btn.gs-btn-outline:active { background: #E5EDF6; color: #1B5490; border-color: #1B5490; }

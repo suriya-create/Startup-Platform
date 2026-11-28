@@ -1,0 +1,423 @@
+
+<header class="navbar">
+<div class="logo">
+<img alt="Startup" class="logo-img-main" height="125" src="/images/logo-nav.png" width="307"/>
+</div>
+<nav>
+<ul class="nav-links">
+<li><a href="/">Home</a></li>
+<li><a href="/about-us">About Us</a></li>
+<li><a href="/skills">Skills</a></li>
+<li><a href="/startup">Startups</a></li>
+<li><a href="/funding">Funding</a></li>
+<li><a href="/mentors">Mentors</a></li>
+<li class="active"><a href="/investors">Investors</a></li>
+<li><a href="/community">Community</a></li>
+<li><a href="/events">Events</a></li>
+<li><a href="/contact-us">Contact Us</a></li>
+</ul>
+</nav>
+<div aria-label="Menu" class="hamburger"><span></span></div>
+<div class="nav-utility">
+<a aria-label="Search" class="icon-btn" href="#"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="10.5" cy="10.5" r="6.5"></circle>
+<path d="M15.5 15.5L21 21"></path>
+</svg></a>
+<div class="search-panel">
+<form>
+<input aria-label="Search" placeholder="Search skills, startups, funding, events..." type="text"/>
+<button aria-label="Submit search" type="submit"><svg fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24">
+<circle cx="10.5" cy="10.5" r="6.5"></circle>
+<path d="M15.5 15.5L21 21"></path>
+</svg></button>
+</form>
+<div class="search-hint">Try: "skills", "funding", "mentors", "events"...</div>
+</div>
+</div>
+<a class="pill-btn solid" href="/get-started">Get Started</a>
+</header>
+<div class="mobile-bottom-bar">
+<div class="mobile-bottom-hamburger-slot"></div>
+<a class="pill-btn solid" href="/get-started">Get Started</a>
+</div>
+<div class="mobile-menu-overlay"></div>
+<div class="mobile-menu">
+<div class="mobile-menu-close">×</div>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/about-us">About Us</a></li>
+<li><a href="/skills">Skills</a></li>
+<li><a href="/startup">Startups</a></li>
+<li><a href="/funding">Funding</a></li>
+<li><a href="/mentors">Mentors</a></li>
+<li class="active"><a href="/investors">Investors</a></li>
+<li><a href="/community">Community</a></li>
+<li><a href="/events">Events</a></li>
+<li><a href="/contact-us">Contact Us</a></li>
+</ul>
+<div class="mobile-menu-utility">
+<a class="solid" href="/get-started">Get Started</a>
+</div>
+</div>
+<div class="flow-exit"><a class="gs-exit" href="/get-started"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg> Exit</a></div>
+
+<div class="gs-layout">
+<div class="gs-stepper-wrap">
+<div class="gs-stepper">
+<div class="gs-stepper-fill" id="stepperFill"></div>
+<div class="gs-step active" data-step="1"><div class="dot"><span>1</span></div><div class="lbl">Register</div></div>
+<div class="gs-step" data-step="2"><div class="dot"><span>2</span></div><div class="lbl">Verify Email</div></div>
+<div class="gs-step" data-step="3"><div class="dot"><span>3</span></div><div class="lbl">Profile</div></div>
+<div class="gs-step" data-step="4"><div class="dot"><span>4</span></div><div class="lbl">KYC</div></div>
+<div class="gs-step" data-step="5"><div class="dot"><span>5</span></div><div class="lbl">Preferences</div></div>
+<div class="gs-step" data-step="6"><div class="dot"><span>6</span></div><div class="lbl">Discover</div></div>
+<div class="gs-step" data-step="7"><div class="dot"><span>7</span></div><div class="lbl">Startup</div></div>
+<div class="gs-step" data-step="8"><div class="dot"><span>8</span></div><div class="lbl">Interest</div></div>
+<div class="gs-step" data-step="9"><div class="dot"><span>9</span></div><div class="lbl">Meeting</div></div>
+<div class="gs-step" data-step="10"><div class="dot"><span>10</span></div><div class="lbl">Dashboard</div></div>
+</div>
+</div>
+<div class="gs-main">
+<!-- STEP 1: REGISTRATION -->
+<section class="gs-panel active" data-panel="1">
+<div class="gs-head"><h1>Investor Registration</h1><p>Create your account to start discovering promising startups.</p></div>
+<div class="gs-card">
+<form id="regForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full" data-field="fullName"><label>Full Name</label><input required="" type="text"/><span class="gs-error">Please enter your full name.</span></div>
+<div class="gs-field full" data-field="email"><label>Email Address</label><input required="" type="email"/><span class="gs-error">Please enter a valid email.</span></div>
+<div class="gs-field" data-field="mobile"><label>Mobile Number</label><input required="" type="tel"/><span class="gs-error">Please enter your mobile number.</span></div>
+<div class="gs-field" data-field="country"><label>Country</label>
+<select required=""><option value="">Select country</option><option>India</option><option>United States</option><option>United Kingdom</option><option>Singapore</option><option>UAE</option><option>Other</option></select>
+<span class="gs-error">Please select your country.</span>
+</div>
+<div class="gs-field" data-field="password"><label>Password</label><input minlength="8" required="" type="password"/><span class="gs-error">Password must be at least 8 characters.</span></div>
+<div class="gs-field" data-field="confirmPassword"><label>Confirm Password</label><input required="" type="password"/><span class="gs-error">Passwords do not match.</span></div>
+</div>
+<div class="gs-actions"><button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Create Investor Account</button></div>
+</form>
+<div class="gs-divider">or continue with</div>
+<div class="gs-social gs-social-icons">
+<button type="button" aria-label="Continue with Google" title="Continue with Google"><svg viewbox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path></svg></button>
+<button type="button" aria-label="Continue with LinkedIn" title="Continue with LinkedIn"><svg fill="#0A66C2" viewbox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></button>
+<button type="button" aria-label="Continue with Microsoft" title="Continue with Microsoft"><svg fill="#236DB4" viewbox="0 0 24 24"><rect height="9" width="9" x="2" y="2"></rect><rect fill="#049949" height="9" width="9" x="13" y="2"></rect><rect fill="#F9B21D" height="9" width="9" x="2" y="13"></rect><rect fill="#E42527" height="9" width="9" x="13" y="13"></rect></svg></button>
+</div>
+</div>
+</section>
+<!-- STEP 2: VERIFY -->
+<section class="gs-panel" data-panel="2">
+<div class="gs-head"><h1>Verify Your Email</h1></div>
+<div class="gs-card" style="text-align:center;">
+<div class="verify-icon"><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 7l9 6 9-6"></path></svg></div>
+<p style="font-size:14px;color:var(--muted);">Check your email and enter the OTP we just sent you.</p>
+<div class="code-inputs">
+<input inputmode="numeric" maxlength="1" type="text"/><input inputmode="numeric" maxlength="1" type="text"/>
+<input inputmode="numeric" maxlength="1" type="text"/><input inputmode="numeric" maxlength="1" type="text"/>
+<input inputmode="numeric" maxlength="1" type="text"/><input inputmode="numeric" maxlength="1" type="text"/>
+</div>
+<div class="gs-error" id="codeError" style="display:none;">Please enter the 6-digit OTP.</div>
+<div class="gs-actions" style="margin-top:22px;">
+<button class="gs-btn gs-btn-outline" data-back="1" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="verifyBtn" type="button">Verify</button>
+</div>
+<div class="resend-row">Didn't get an OTP? <button id="resendBtn" type="button">Resend OTP</button></div>
+</div>
+</section>
+<!-- STEP 3: INVESTOR PROFILE -->
+<section class="gs-panel" data-panel="3">
+<div class="gs-head"><h1>Investor Profile</h1></div>
+<div class="gs-card wide">
+<div class="upload-row">
+<label class="avatar-upload" id="avatarUpload">
+<svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="4" width="18" x="3" y="3"></rect><circle cx="9" cy="10" r="2.2"></circle><path d="M21 16l-5-5-9 9"></path></svg>
+<input accept="image/*" style="display:none;" type="file"/>
+</label>
+</div>
+<form id="profileForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field full" data-field="investorType"><label>Investor Type</label>
+<select required=""><option value="">Select type</option><option>Angel Investor</option><option>Venture Capital</option><option>Corporate Investor</option><option>Family Office</option><option>Investment Firm</option><option>Accelerator</option><option>Incubator</option></select>
+<span class="gs-error">Please select an investor type.</span>
+</div>
+<div class="gs-field"><label>Company Name</label><input placeholder="e.g. Northstar Capital" type="text"/></div>
+<div class="gs-field"><label>Designation</label><input placeholder="e.g. Managing Partner" type="text"/></div>
+<div class="gs-field full"><label>Biography</label><textarea placeholder="Tell founders about your investment background"></textarea></div>
+<div class="gs-field"><label>Website</label><input placeholder="https://..." type="url"/></div>
+<div class="gs-field"><label>LinkedIn</label><input placeholder="https://linkedin.com/in/..." type="url"/></div>
+<div class="gs-field"><label>Country</label><input type="text"/></div>
+<div class="gs-field"><label>City</label><input type="text"/></div>
+<div class="gs-field full"><label>Years of Investment Experience</label><input placeholder="e.g. 10 years" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="2" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Save &amp; Continue</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 4: KYC VERIFICATION -->
+<section class="gs-panel" data-panel="4">
+<div class="gs-head"><h1>Investor Verification (KYC)</h1><p>Verified investors get priority access and founder trust.</p></div>
+<div class="gs-card wide">
+<div class="dropzone-grid">
+<div class="dropzone" data-doc="govId"><input accept="image/*,.pdf" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Government ID</div><div class="dz-hint">Required</div><div class="dz-file"></div></div>
+<div class="dropzone optional" data-doc="companyReg"><input accept=".pdf" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Company Registration</div><div class="dz-hint">Optional</div><div class="dz-file"></div></div>
+<div class="dropzone" data-doc="businessCard"><input accept="image/*" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Business Card</div><div class="dz-hint">Required</div><div class="dz-file"></div></div>
+<div class="dropzone optional" data-doc="invLicense"><input accept=".pdf" type="file"/><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3m0 0L8 7m4-4l4 4"></path><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg><div class="dz-title">Investment License</div><div class="dz-hint">Optional</div><div class="dz-file"></div></div>
+</div>
+<div style="border:1.5px solid var(--border);border-radius:14px;padding:16px;text-align:center;margin-bottom:18px;">
+<div style="font-size:12px;color:var(--muted);margin-bottom:8px;">Verification Status</div>
+<span class="status-badge pending" id="kycStatus">Pending</span>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="3" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="kycContinueBtn" type="button">Continue</button>
+</div>
+</div>
+</section>
+<!-- STEP 5: INVESTMENT PREFERENCES -->
+<section class="gs-panel" data-panel="5">
+<div class="gs-head"><h1>Investment Preferences</h1><p>Help us recommend the right startups for you.</p></div>
+<div class="gs-card wide">
+<div class="gs-section-label">Industries</div>
+<div class="skill-chip-grid" id="industryChips"></div>
+<div class="gs-section-label">Startup Stage</div>
+<div class="skill-chip-grid" id="stageChips"></div>
+<div class="gs-section-label">Investment Range</div>
+<div class="skill-chip-grid" id="rangeChips"></div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="4" type="button">Back</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="prefContinueBtn" type="button">Save Preferences</button>
+</div>
+</div>
+</section>
+<!-- STEP 6: DISCOVER STARTUPS -->
+<section class="gs-panel" data-panel="6">
+<div class="gs-head"><h1>Discover Startups</h1><p>Browse startups matched to your preferences.</p></div>
+<div class="filter-layout">
+<div class="filter-sidebar">
+<h4>Industry</h4>
+<div class="option-chip" data-filter="industry" data-value="AI">AI</div>
+<div class="option-chip" data-filter="industry" data-value="FinTech">FinTech</div>
+<div class="option-chip" data-filter="industry" data-value="HealthTech">HealthTech</div>
+<h4>Stage</h4>
+<div class="option-chip" data-filter="stage" data-value="Seed">Seed</div>
+<div class="option-chip" data-filter="stage" data-value="Series A">Series A</div>
+<h4>Sort</h4>
+<div class="option-chip" data-filter="sort" data-value="Trending">Trending</div>
+<div class="option-chip" data-filter="sort" data-value="Recently Added">Recently Added</div>
+</div>
+<div>
+<div id="startupListings"></div>
+</div>
+</div>
+</section>
+<!-- STEP 7: STARTUP DETAILS -->
+<section class="gs-panel" data-panel="7">
+<div class="gs-card wide" id="startupDetailContainer"></div>
+<div class="gs-actions" style="max-width:640px;margin:20px auto 0;flex-wrap:wrap;">
+<button class="gs-btn gs-btn-outline" data-back="6" type="button">Back to Startups</button>
+<button class="gs-btn gs-btn-outline" id="scheduleMeetingBtn" type="button">Schedule Meeting</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" id="investBtn" type="button">Invest</button>
+</div>
+</section>
+<!-- STEP 8: INVESTMENT INTEREST -->
+<section class="gs-panel" data-panel="8">
+<div class="gs-head"><h1>Investment Interest</h1><p id="investingInText"></p></div>
+<div class="gs-card wide">
+<form id="interestForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field" data-field="amount"><label>Investment Amount</label><input placeholder="e.g. $100,000" required="" type="text"/><span class="gs-error">Please enter an investment amount.</span></div>
+<div class="gs-field"><label>Investment Type</label>
+<select><option value="">Select</option><option>Equity</option><option>Convertible Note</option><option>SAFE</option><option>Debt</option></select>
+</div>
+<div class="gs-field full"><label>Message to Founder</label><textarea placeholder="Introduce yourself and share your interest"></textarea></div>
+<div class="gs-field"><label>Meeting Preference</label>
+<select><option value="">Select</option><option>Online Meeting</option><option>Office Meeting</option><option>Phone Call</option></select>
+</div>
+<div class="gs-field"><label>Expected Timeline</label><input placeholder="e.g. 2-4 weeks" type="text"/></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="7" type="button">Back</button>
+<button class="gs-btn gs-btn-outline" id="saveInterestDraft" type="button">Save Draft</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Send Interest</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 9: SCHEDULE MEETING -->
+<section class="gs-panel" data-panel="9">
+<div class="gs-head"><h1>Schedule Meeting</h1></div>
+<div class="gs-card">
+<div class="gs-section-label">Meeting Options</div>
+<div class="option-grid" id="meetingTypeGrid">
+<div class="option-chip" data-value="Online Meeting">Online Meeting</div>
+<div class="option-chip" data-value="Office Meeting">Office Meeting</div>
+<div class="option-chip" data-value="Phone Call">Phone Call</div>
+</div>
+<form id="meetingForm" novalidate="">
+<div class="gs-form-grid">
+<div class="gs-field"><label>Date</label><input placeholder="e.g. 12 Aug 2026" type="text"/></div>
+<div class="gs-field"><label>Time</label><input placeholder="e.g. 3:00 PM" type="text"/></div>
+<div class="gs-field"><label>Time Zone</label><input placeholder="e.g. IST" type="text"/></div>
+<div class="gs-field full"><label>Notes</label><textarea placeholder="Anything you'd like the founder to know"></textarea></div>
+</div>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="7" type="button">Cancel</button>
+<button class="gs-btn gs-btn-primary gs-btn-block" type="submit">Confirm Meeting</button>
+</div>
+</form>
+</div>
+</section>
+<!-- STEP 10: DASHBOARD LINK (post-meeting confirmation) -->
+<section class="gs-panel" data-panel="10">
+<div class="gs-success">
+<div class="success-icon"><svg fill="none" stroke="currentColor" stroke-width="3" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7"></path></svg></div>
+<h1>You're All Set!</h1>
+<p>Your investment activity has been recorded. Manage everything from your Investment Dashboard.</p>
+<div class="gs-actions">
+<button class="gs-btn gs-btn-outline" data-back="6" type="button">Discover More Startups</button>
+<a class="gs-btn gs-btn-primary" href="/investor-dashboard">Go to Investment Dashboard</a>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="gs-toast" id="gsToast"></div>
+<footer class="site-footer">
+<div class="footer-top">
+<div class="brand-block">
+<div class="logo"><img alt="Startup" src="/images/images-2.png"/></div>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+</div>
+<div class="col">
+<h4>Platform</h4>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/about-us">About Us</a></li>
+<li><a href="/skills">Skills Marketplace</a></li>
+<li><a href="/startup">Startups</a></li>
+<li><a href="/funding">Funding</a></li>
+<li><a href="/mentors">Mentors</a></li>
+<li><a href="/investors">Investors</a></li>
+<li><a href="/community">Community</a></li>
+<li><a href="/events">Events</a></li>
+<li><a href="/contact-us">Contact Us</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Opportunities</h4>
+<ul>
+<li><a href="/find-work-role">Find Work</a></li>
+<li><a href="/hire-talent-role">Hire Talent</a></li>
+<li><a href="/startup-ideas">Startup Ideas</a></li>
+<li><a href="/growth-plan">Business Growth Plans</a></li>
+<li><a href="/investment-opportunities">Investment Opportunities</a></li>
+<li><a href="#">Success Stories</a></li>
+<li><a href="/resources">Career Resources</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Resources</h4>
+<ul>
+<li><a href="/resources">Help Center</a></li>
+<li><a href="#">FAQs</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Documentation</a></li>
+<li><a href="#">Press &amp; Media</a></li>
+<li><a href="#">Community Guidelines</a></li>
+<li><a href="#">Sitemap</a></li>
+</ul>
+</div>
+<div class="col">
+<h4>Legal</h4>
+<ul>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms of Service</a></li>
+<li><a href="#">Cookie Policy</a></li>
+<li><a href="#">Security</a></li>
+<li><a href="#">Trust &amp; Safety</a></li>
+<li><a href="#">Accessibility</a></li>
+<li><a href="#">Compliance</a></li>
+</ul>
+</div>
+</div>
+<div class="contact-follow">
+<div class="contact-block">
+<h4>Contact</h4>
+<address>
+        Startup Technologies Private Limited<br/>
+        Innovation Hub, 5th Floor<br/>
+        Technology Business Center<br/>
+        Tidel Park, Taramani<br/>
+        Chennai, Tamil Nadu 600113<br/>
+        India
+      </address>
+<div class="contact-line"><i class="fa-solid fa-envelope"></i><a href="mailto:support@startup.com">support@startup.com</a></div>
+<div class="contact-line"><i class="fa-solid fa-phone"></i><a href="tel:+919876543210">+91 98765 43210</a></div>
+<div class="contact-line"><i class="fa-solid fa-globe"></i><a href="https://www.startup.com" rel="noopener" target="_blank">www.startup.com</a></div>
+</div>
+<div class="follow-block">
+<h4>Follow Us</h4>
+<div class="socials">
+<a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+<a aria-label="LinkedIn" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+<a aria-label="X (Twitter)" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+<a aria-label="YouTube" href="#"><i class="fa-brands fa-youtube"></i></a>
+<a aria-label="GitHub" href="#"><i class="fa-brands fa-github"></i></a>
+</div>
+</div>
+</div>
+<hr class="divider"/>
+<div class="powered-by">
+<div class="label">Powered By</div>
+<div class="company">Startup Technologies Private Limited</div>
+<div class="tagline">Building the Future of Innovation, Talent, and Entrepreneurship.</div>
+<div class="partner-cols">
+<div>
+<h5>Technology Partners</h5>
+<ul>
+<li><a href="#">Google Cloud</a></li>
+<li><a href="#">Microsoft Azure</a></li>
+<li><a href="#">AWS</a></li>
+<li><a href="#">GitHub</a></li>
+</ul>
+</div>
+<div>
+<h5>Community Partners</h5>
+<ul>
+<li><a href="#">Startup Incubators</a></li>
+<li><a href="#">Universities</a></li>
+<li><a href="#">Innovation Labs</a></li>
+<li><a href="#">MSME Network</a></li>
+<li><a href="/community">Entrepreneur Communities</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mission">
+<h3>Everyone Has Talent. Everyone Deserves an Opportunity.</h3>
+<p>Connecting founders, professionals, investors, mentors, businesses, and communities through one intelligent platform.</p>
+</div>
+<div class="newsletter">
+<h4>Stay Updated</h4>
+<p>Get the latest startup opportunities, funding programs, freelance projects, community events, AI insights, and product updates delivered to your inbox.</p>
+<form onsubmit="return false;">
+<input placeholder="Email Address" required="" type="email"/>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+<hr class="divider"/>
+<div class="copyright">
+<div><i class="fa-regular fa-copyright"></i> 2026 Startup Technologies Private Limited. All Rights Reserved.</div>
+<div>Made with <i class="fa-solid fa-heart heart"></i> in India for founders, professionals, innovators, investors, and communities worldwide.</div>
+</div>
+</footer>

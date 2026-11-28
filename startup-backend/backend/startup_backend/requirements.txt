@@ -1,0 +1,13 @@
+Django==6.0.7
+djangorestframework==3.16.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+django-filter==25.2
+drf-spectacular==0.28.0
+Pillow==12.3.0
+mysqlclient==2.2.7; sys_platform != "win32"
+PyMySQL==1.1.1; sys_platform == "win32"
+cryptography>=43.0.0; sys_platform == "win32"   # PyMySQL needs it for MySQL 8 caching_sha2_password login
+gunicorn==23.0.0
+python-dotenv==1.0.1
+requests==2.32.3

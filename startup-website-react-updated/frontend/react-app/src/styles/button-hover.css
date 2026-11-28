@@ -1,0 +1,25 @@
+/* --------------------------------------------------------------------------
+   Button hover text colour: white -> black on the light pages.
+   On hover, buttons such as "Get Started" / "Start Your Journey" lost their red background and kept white
+   text, so the label vanished on the white page; the red buttons keep their background and now show black text.
+   Scope: pages that use the shared site shell (.site-nav). The dark AI Hub pages, the black top bar
+   (.navbar-top) and buttons whose hover background is dark blue are left alone, because black text would
+   not be readable on them.
+   -------------------------------------------------------------------------- */
+.site-nav :is(
+  a.pill-btn.solid, .btn-red, a.apply-btn, a.cta, a.cta-link,
+  .listing-actions .primary,
+  header.navbar button[aria-label="Submit search"], header.navbar a.solid,
+  footer.site-footer button[type="submit"], footer.site-footer .subscribe-btn,
+  .hero button#heroSearchBtn, .hero button[type="submit"]
+):not(.navbar-top *):hover {
+  color: #000000 !important}
+.site-nav :is(a.pill-btn.solid, .btn-red, a.apply-btn, a.cta, a.cta-link, header.navbar button[aria-label="Submit search"]):not(.navbar-top *):hover svg {
+  color: #000000 !important;
+  stroke: currentColor}
+
+/* navbar search-submit button: the navbar stylesheet's own hover rule is more specific, so match it */
+.site-nav.site-nav.site-nav header.navbar button[aria-label="Submit search"]:hover,
+.site-nav.site-nav.site-nav header.navbar button[aria-label="Submit search"]:hover svg {
+  color: #000000 !important;
+  stroke: currentColor}

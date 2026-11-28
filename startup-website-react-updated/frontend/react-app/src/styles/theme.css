@@ -1,0 +1,45 @@
+:root {
+  /* ===== Brand colour system — the single source of truth ===== */
+  --primary-red: #E42527;
+  --primary-green: #049949;
+  --primary-blue: #236DB4;
+  --primary-yellow: #F9B21D;
+  --black: #000000;
+  --white: #FFFFFF;
+
+  /* darker shades (hover / pressed) and tints derived from the brand colours */
+  --red-dark: #C21F21;
+  --red-50: #FDF2F2;
+  --red-100: #FCE5E5;
+  --red-200: #F9CBCB;
+  --green-dark: #037A3A;
+  --green-50: #F0F9F4;
+  --green-100: #E1F3E9;
+  --green-200: #C3E7D3;
+  --blue-dark: #1B5490;
+  --blue-50: #F2F6FA;
+  --blue-100: #E5EDF6;
+  --blue-200: #CADCED;
+  --yellow-dark: #C88A0F;
+  --yellow-50: #FFFAF1;
+  --yellow-100: #FEF6E4;
+  --yellow-200: #FEEDC9;
+
+  /* ===== Semantic tokens ===== */
+  --heading-color: #000000;
+  --paragraph-color: #000; /* all paragraph / body text (also feeds every page's --muted alias) */
+  --muted-color: rgba(0, 0, 0, 0.50);
+  --border-color: rgba(0, 0, 0, 0.12);
+  --button-text: #FFFFFF;
+  --focus-ring: var(--primary-blue);
+}
+
+/* Keyboard focus: one visible, brand-coloured ring everywhere */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--red-100);
+  color: var(--black);
+}

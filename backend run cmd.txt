@@ -1,0 +1,45 @@
+backend run cmd
+
+cd "C:\Users\ELCOT\Videos\startup project\startup-backend\backend\startup_backend"
+venv\Scripts\activate
+python manage.py runserver 8000
+
+
+frontend run cmd
+
+cd "C:\Users\ELCOT\Videos\startup project\startup-website-react-updated\frontend\react-app"
+npm run dev
+
+
+First-time setup (only if something is missing)
+
+Backend
+
+cd "C:\Users\ELCOT\Videos\startup project\startup-backend\backend\startup_backend"
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver 8000
+
+
+Frontend
+
+cd "C:\Users\ELCOT\Videos\startup project\startup-website-react-updated\frontend\react-app"
+npm install
+npm run dev
+
+
+Create an admin user (optional)
+
+python manage.py createsuperuser
+python manage.py runserver 8000
+
+
+Update GitHub
+
+cd "C:\Users\ELCOT\Videos\startup project"
+git status
+git add .
+git commit -m "Describe what you changed"
+git push origin main
