@@ -7,7 +7,7 @@ export default function ProtectedRoute({ children }) {
 
   if (loading) return null; // brief flash-free wait while /auth/me/ resolves
   if (!isAuthenticated) {
-    return <Navigate to="/login" state={{ from: location.pathname + location.search }} replace />;
+    return <Navigate to="/get-started" state={{ from: location.pathname + location.search }} replace />;
   }
   return children;
 }

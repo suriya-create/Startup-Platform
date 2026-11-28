@@ -14,6 +14,14 @@ class RegisterSerializer(serializers.ModelSerializer):
         fields = ["id", "email", "full_name", "phone_number", "role", "country", "password", "confirm_password"]
         read_only_fields = ["id"]
 
+    SELF_SERVICE_ROLES = {"founder", "professional", "client", "freelancer", "investor", "mentor", "sponsor", "community", "student", "business"}
+
+    def validate_role(self, value):
+        # Privileged roles can never be self-assigned through the public sign-up endpoint.
+        if value not in self.SELF_SERVICE_ROLES:
+            raise serializers.ValidationError("This role cannot be selected during sign-up.")
+        return value
+
     def validate(self, attrs):
         if attrs["password"] != attrs.pop("confirm_password"):
             raise serializers.ValidationError({"confirm_password": "Passwords do not match."})
@@ -35,7 +43,7 @@ class UserSerializer(serializers.ModelSerializer):
             "id", "email", "full_name", "phone_number", "role", "country",
             "is_email_verified", "is_phone_verified", "two_factor_enabled", "date_joined",
         ]
-        read_only_fields = ["id", "email", "is_email_verified", "is_phone_verified", "date_joined"]
+        read_only_fields = ["id", "email", "role", "is_email_verified", "is_phone_verified", "date_joined"]
 
 
 class CustomTokenObtainPairSerializer(TokenObtainPairSerializer):

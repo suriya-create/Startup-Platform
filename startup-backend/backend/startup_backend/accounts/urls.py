@@ -1,8 +1,5 @@
 from django.urls import path
 from rest_framework_simplejwt.views import TokenRefreshView
-from django.contrib import admin
-from django.urls import path
-from core.views import home
 
 from .oauth import OAuthCallbackView, OAuthStartView
 from .views import (
@@ -23,7 +20,4 @@ urlpatterns = [
     path("account/delete/", DeleteAccountView.as_view(), name="auth-account-delete"),
     path("oauth/<str:provider>/login/", OAuthStartView.as_view(), name="auth-oauth-start"),
     path("oauth/<str:provider>/callback/", OAuthCallbackView.as_view(), name="auth-oauth-callback"),
-    path("admin/", admin.site.urls),
-    path("", home, name="home"),
 ]
-

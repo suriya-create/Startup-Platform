@@ -18,7 +18,6 @@
   --gutter:24px}
 .page-mentors {
   --red:var(--primary-red);
-  --red-dark:var(--red-dark);
   --navy:var(--primary-blue);
   --navy-dark:var(--black);
   --text:var(--black);
@@ -122,12 +121,7 @@
   display:flex;
   align-items:center;
   gap:10px;
-<<<<<<< HEAD
-  flex-shrink:0;
-}
-=======
   flex-shrink:0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-mentors .logo-mark {
   width:26px;
   height:26px;
@@ -915,12 +909,7 @@
   font-size:14.5px;
   font-weight:700;
   color:var(--navy);
-<<<<<<< HEAD
-  letter-spacing:0.2px;
-}
-=======
   letter-spacing:0.2px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-mentors .footer-grid {
   max-width:1120px;
   margin:0 auto;
@@ -1004,12 +993,7 @@
 }
 @media (max-width:576px) {
 .page-mentors {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -1178,12 +1162,7 @@
 }
 @media (max-width:767px) {
 .page-mentors a.pill-btn:active, .page-mentors a.get-started:active, .page-mentors .gs-btn:active, .page-mentors .cta-btn:active, .page-mentors .btn-primary:active, .page-mentors .btn-secondary:active, .page-mentors button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-mentors a, .page-mentors button {
   min-height:44px}
 
@@ -1193,12 +1172,7 @@
 .page-mentors .num, .page-mentors .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

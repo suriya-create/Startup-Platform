@@ -9,7 +9,6 @@
   --footer-navy-2: var(--black)}
 .page-startup {
   --red:var(--primary-red);
-  --red-dark:var(--red-dark);
   --navy:var(--primary-blue);
   --navy-dark:var(--black);
   --text:var(--black);
@@ -30,12 +29,7 @@
   display:flex;
   align-items:center;
   gap:10px;
-<<<<<<< HEAD
-  flex-shrink:0;
-}
-=======
   flex-shrink:0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-startup .logo-mark {
   width:26px;
   height:26px;
@@ -623,12 +617,7 @@
 }
 @media (max-width:576px) {
 .page-startup {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -797,12 +786,7 @@
 }
 @media (max-width:767px) {
 .page-startup a.pill-btn:active, .page-startup a.get-started:active, .page-startup .gs-btn:active, .page-startup .cta-btn:active, .page-startup .btn-primary:active, .page-startup .btn-secondary:active, .page-startup button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-startup a, .page-startup button {
   min-height:44px}
 
@@ -812,12 +796,7 @@
 .page-startup .stat-num, .page-startup .stat-label, .page-startup .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

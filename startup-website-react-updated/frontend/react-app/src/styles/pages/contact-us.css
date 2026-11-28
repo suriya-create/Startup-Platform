@@ -9,7 +9,6 @@
   --radius-pill: 999px}
 .page-contact-us {
   --red: var(--primary-red);
-  --red-dark: var(--red-dark);
   --navy: var(--primary-blue);
   --navy-dark: var(--black);
   --text: var(--black);
@@ -182,12 +181,7 @@
   font-size: 15px;
   display: inline-block}
 .page-contact-us .contact-cta:hover {
-<<<<<<< HEAD
-  background: var(--navy-2);
-}
-=======
   background: var(--navy-2)}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-contact-us .footer-grid {
   max-width:1120px;
   margin:0 auto;
@@ -271,12 +265,7 @@
 }
 @media (max-width:576px) {
 .page-contact-us {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -445,12 +434,7 @@
 }
 @media (max-width:767px) {
 .page-contact-us a.pill-btn:active, .page-contact-us a.get-started:active, .page-contact-us .gs-btn:active, .page-contact-us .cta-btn:active, .page-contact-us .btn-primary:active, .page-contact-us .btn-secondary:active, .page-contact-us button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-contact-us a, .page-contact-us button {
   min-height:44px}
 
@@ -460,12 +444,7 @@
 .page-contact-us .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

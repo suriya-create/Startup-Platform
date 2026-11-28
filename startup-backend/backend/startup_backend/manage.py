@@ -3,8 +3,16 @@
 import os
 import sys
 
-import pymysql
-pymysql.install_as_MySQLdb()
+# Database driver: use the real mysqlclient when it is installed (Linux / production). Otherwise fall back to
+# PyMySQL (pure Python - works on Windows without build tools). Django 6 refuses any MySQL driver that reports a
+# version older than mysqlclient 2.2.1, and PyMySQL reports its own version number (1.x), so it is presented
+# as a compatible version before Django loads.
+try:
+    import MySQLdb  # noqa: F401  (real mysqlclient)
+except ImportError:
+    import pymysql
+    pymysql.version_info = (2, 2, 1, "final", 0)
+    pymysql.install_as_MySQLdb()
 
 
 def main():

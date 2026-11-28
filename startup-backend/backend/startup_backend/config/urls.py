@@ -20,6 +20,7 @@ urlpatterns = [
     path("api/investors/", include("investors.urls")),
     path("api/community/", include("community.urls")),
     path("api/events/", include("events.urls")),
+    path("api/registrations/", include("registrations.urls")),
 
     # API docs
     path("api/schema/", SpectacularAPIView.as_view(), name="schema"),

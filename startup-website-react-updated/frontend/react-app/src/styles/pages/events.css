@@ -1,12 +1,10 @@
 .page-events {
   --yellow: var(--primary-yellow);
   --yellow-soft: var(--primary-yellow);
-  --black: var(--black);
   --gray-line: var(--yellow-100);
   --footer-bg: var(--black)}
 .page-events {
   --red: var(--primary-red);
-  --red-dark: var(--red-dark);
   --navy: var(--primary-blue);
   --navy-dark: var(--black);
   --text: var(--black);
@@ -853,12 +851,7 @@
 }
 @media (max-width:576px) {
 .page-events {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -1027,12 +1020,7 @@
 }
 @media (max-width:767px) {
 .page-events a.pill-btn:active, .page-events a.get-started:active, .page-events .gs-btn:active, .page-events .cta-btn:active, .page-events .btn-primary:active, .page-events .btn-secondary:active, .page-events button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-events a, .page-events button {
   min-height:44px}
 
@@ -1042,12 +1030,7 @@
 .page-events .num, .page-events .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

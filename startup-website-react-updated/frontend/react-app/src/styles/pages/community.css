@@ -15,7 +15,6 @@
   --gutter: 24px}
 .page-community {
   --red: var(--primary-red);
-  --red-dark: var(--red-dark);
   --navy: var(--primary-blue);
   --navy-dark: var(--black);
   --text: var(--black);
@@ -541,12 +540,7 @@
   font-size: 14.5px;
   font-weight: 700;
   color: var(--navy);
-<<<<<<< HEAD
-  letter-spacing: 0.2px;
-}
-=======
   letter-spacing: 0.2px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community .footer-grid {
   max-width:1120px;
   margin:0 auto;
@@ -630,12 +624,7 @@
 }
 @media (max-width:576px) {
 .page-community {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -804,12 +793,7 @@
 }
 @media (max-width:767px) {
 .page-community a.pill-btn:active, .page-community a.get-started:active, .page-community .gs-btn:active, .page-community .cta-btn:active, .page-community .btn-primary:active, .page-community .btn-secondary:active, .page-community button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-community a, .page-community button {
   min-height:44px}
 
@@ -819,12 +803,7 @@
 .page-community .num, .page-community .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

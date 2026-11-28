@@ -12,7 +12,6 @@
    colours ...), so the navbar roots reset every inherited text property to the home-page values. */
 .site-nav.site-nav :where(.navbar-top, header.navbar, .ask-ai-fab, .mobile-bottom-bar, .mobile-menu-overlay, .mobile-menu) {
   --red: var(--primary-red);
-  --red-dark: var(--red-dark);
   --navy: var(--primary-blue);
   --navy-dark: var(--black);
   --text: var(--black);
@@ -607,158 +606,9 @@
   max-width: none}
 
 }
-.site-nav.site-nav .navbar-top {
-  position: fixed;
-  isolation: isolate;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100000;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 30px;
-  height: 45px;
-  overflow: hidden;
-  font-family: 'Poppins', sans-serif}
-.site-nav.site-nav .navbar-top * {
-  box-sizing: border-box}
-.site-nav.site-nav .navbar-top::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .45)),
-    url("/images/galaxy-ring-sleep-bg-top-pc.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  z-index: -1}
-.site-nav.site-nav .left-logo-top, .site-nav.site-nav .right-logo-top {
-  width: 90px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 2}
-.site-nav.site-nav .left-logo-top img, .site-nav.site-nav .right-logo-top img {
-  width: 70px;
-  height: 70px;
-  object-fit: contain}
-.site-nav.site-nav .logo-top {
-  flex: 1;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  text-align: center;
-  color: #fff;
-  font-size: 22px;
-  font-weight: 600;
-  z-index: 2}
-.site-nav.site-nav .neon-btn-top {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 3px 18px;
-  color: var(--green-50);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: .4px;
-  border-radius: 50px;
-  overflow: hidden;
-  isolation: isolate;
-  border: 1.5px solid transparent;
-  /* dark glass fill + animated aurora border */
-  background:
-    linear-gradient(135deg, rgba(0,0,0,.85), rgba(0,0,0,.85)) padding-box,
-    linear-gradient(90deg, var(--primary-blue), var(--primary-blue), var(--primary-blue), var(--primary-blue), var(--primary-blue)) border-box;
-  background-size: 100% 100%, 300% 100%;
-  backdrop-filter: blur(12px);
-  box-shadow: 0 0 10px rgba(35,109,180,.35), 0 0 22px rgba(35,109,180,.25);
-  animation: neonTopBorder 4s linear infinite, neonTopPulse 2.8s ease-in-out infinite;
-  transition: transform .25s ease, color .25s ease, box-shadow .25s ease}
-.site-nav.site-nav .neon-btn-top::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -75%;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .45), transparent);
-  transform: skewX(-20deg);
-  z-index: -1;
-  transition: left .6s ease}
-.site-nav.site-nav .neon-btn-top:hover {
-  color: #fff;
-  transform: translateY(-1px) scale(1.06);
-  background:
-    linear-gradient(135deg, rgba(35,109,180,.35), rgba(35,109,180,.45)) padding-box,
-    linear-gradient(90deg, var(--primary-blue), var(--primary-blue), var(--primary-blue), var(--primary-blue), var(--primary-blue)) border-box;
-  background-size: 100% 100%, 300% 100%;
-  box-shadow:
-    0 0 12px var(--primary-blue),
-    0 0 26px var(--primary-blue),
-    0 0 42px var(--primary-blue),
-    0 0 60px rgba(35,109,180,.6)}
-.site-nav.site-nav .neon-btn-top:hover::before {
-  left: 125%}
-.site-nav.site-nav .neon-btn-top:active {
-  transform: scale(.97)}
-.site-nav.site-nav .star-top {
-  color: var(--yellow-200);
-  font-size: 17px;
-  text-shadow: 0 0 6px var(--primary-yellow), 0 0 14px var(--primary-blue);
-  display: inline-block;
-  animation: neonTopStar 3s ease-in-out infinite}
-
-@media(max-width:768px) {
-.site-nav.site-nav .navbar-top {
-  height: auto;
-  min-height: 0;
-  padding: 4px 12px;
-  gap: 6px;
-  overflow: visible}
-.site-nav.site-nav .left-logo-top, .site-nav.site-nav .right-logo-top {
-  display: none}
-.site-nav.site-nav .logo-top {
-  flex: 1;
-  justify-content: flex-start;
-  font-size: 10px;
-  line-height: 1.2;
-  gap: 6px;
-  text-align: left;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis}
-.site-nav.site-nav .logo-top span:first-child {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap}
-.site-nav.site-nav .neon-btn-top {
-  padding: 6px 14px;
-  font-size: 12.5px;
-  line-height: 1.4;
-  flex-shrink: 0;
-  color: var(--green-50);
-  font-weight: 600;
-  border-radius: 24px;
-  border: 1.5px solid transparent;
-  backdrop-filter: blur(8px)}
-.site-nav.site-nav .neon-btn-top:hover {
-  transform: none}
-.site-nav.site-nav .star-top {
-  font-size: 13px}
-
-}
 .site-nav.site-nav .mobile-bottom-bar {
   display: none}
 @media (max-width:768px) {
-.site-nav.site-nav .navbar-top {
-  position: relative !important;
-  z-index: auto !important}
 .site-nav.site-nav header.navbar {
   position: fixed !important;
   top: 0 !important;
@@ -834,30 +684,6 @@
   display: none !important}
 
 }
-.site-nav.site-nav .ask-ai-fab {
-  display: none}
-@media (max-width:768px) {
-.site-nav.site-nav .ask-ai-fab {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: fixed;
-  right: 16px;
-  bottom: 80px;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, .25);
-  border: 1px solid rgba(0, 0, 0, .06);
-  z-index: 100000;
-  text-decoration: none;
-  font-size: 22px}
-.site-nav.site-nav .ask-ai-fab svg {
-  width: 24px;
-  height: 24px}
-
-}
 @media (max-width:640px) {
 .site-nav.site-nav a:where(.navbar-top, .navbar-top *, header.navbar, header.navbar *, .ask-ai-fab, .ask-ai-fab *, .mobile-bottom-bar, .mobile-bottom-bar *, .mobile-menu-overlay, .mobile-menu, .mobile-menu *) {
   font-size: 16px}
@@ -917,10 +743,6 @@
   min-height: 44px}
 
 }
-/* Page independence: the Ask AI button is itself an <a> whose parent is the page container,
-   so without this it would inherit the page's text colour instead of the navbar colour. */
-.site-nav.site-nav a.ask-ai-fab {
-  color: var(--text)}
 /* Some pages style a generic .logo for their own footer/content; keep it off the navbar logo. */
 .site-nav.site-nav header.navbar .logo {
   max-width: none}
@@ -936,14 +758,6 @@
     font-size: 12px}
   .site-nav.site-nav .logo-top span:first-child {
     line-height: 1.25}
-}
-@media (max-width: 480px) {
-  .site-nav.site-nav .logo-top {
-    font-size: 11px}
-  .site-nav.site-nav .logo-top span:first-child {
-    white-space: normal;
-    overflow: visible;
-    text-overflow: clip}
 }
 
 /* Tablet (769-1024px): the header keeps the desktop-style horizontal nav, but
@@ -1045,46 +859,11 @@
   .site-nav.site-nav.site-nav header.navbar .nav-links li a { font-size: 16px; font-weight: 600}
 }
 
-/* ==========================================================================
-   NAVBAR BREAKPOINTS - authoritative layer (fluid tiers; overrides the older
-   layers above, which are kept only for the phone layout <= 768px).
-     >= 1500px   full desktop bar (unchanged)
-     1280-1499   compact links; Ask AI pill dropped (top bar + FAB cover it)
-     769-1279    logo + search/Ask AI/Sign In/Get Started + hamburger -> menu
-     <= 768px    phone layout: bottom bar (hamburger + Get Started)
-   ========================================================================== */
-@media (min-width: 769px) and (max-width: 1499px) {
-  .site-nav.site-nav.site-nav header.navbar .nav-utility .pill-btn,
-  .site-nav.site-nav.site-nav header.navbar > a.pill-btn.solid {
-    display: inline-flex !important;
-  }
-}
-@media (min-width: 769px) and (max-width: 1279px) {
-  .site-nav.site-nav.site-nav header.navbar {
-    justify-content: flex-start;
-    gap: 12px;
-    padding: 0 clamp(16px, 3vw, 32px) !important;
-  }
-  .site-nav.site-nav.site-nav header.navbar nav { display: none !important; }
-  .site-nav.site-nav.site-nav header.navbar .nav-utility {
-    display: flex !important;
-    margin-left: auto;
-    gap: 8px;
-  }
-  .site-nav.site-nav.site-nav header.navbar > .hamburger {
-    display: flex !important;
-    order: 5;
-  }
-}
-@media (min-width: 1280px) and (max-width: 1499px) {
-  .site-nav.site-nav.site-nav header.navbar {
-    padding: 0 clamp(20px, 2vw, 32px) !important;
-    gap: 12px;
-  }
-  .site-nav.site-nav.site-nav header.navbar nav { display: flex !important; }
-  .site-nav.site-nav.site-nav header.navbar .nav-links { gap: clamp(12px, 1.1vw, 18px); }
-  .site-nav.site-nav.site-nav header.navbar .nav-links li a { font-size: clamp(13px, .95vw, 14px); }
-  .site-nav.site-nav.site-nav header.navbar .nav-utility { gap: 8px; }
-  .site-nav.site-nav.site-nav header.navbar .nav-utility a.pill-btn[href="/ask-ai"] { display: none !important; }
-  .site-nav.site-nav.site-nav header.navbar .hamburger { display: none !important; }
-}
+/* Menu highlight: current page (and the item being pressed) use the brand colour */
+.site-nav.site-nav header.navbar .nav-links li a:active,
+.site-nav.site-nav header.navbar .nav-links li.active a,
+.site-nav.site-nav .mobile-menu ul li a:active,
+.site-nav.site-nav .mobile-menu ul li.active a {
+  color: var(--red)}
+.site-nav.site-nav header.navbar .nav-links li.active a {
+  font-weight: 700}

@@ -18,7 +18,7 @@ INSTALLED_APPS = [
     "rest_framework", "rest_framework_simplejwt", "rest_framework_simplejwt.token_blacklist",
     "corsheaders", "django_filters", "drf_spectacular",
     "core", "accounts", "profiles", "skills", "startup", "funding",
-    "mentors", "investors", "community", "events",
+    "mentors", "investors", "community", "events", "registrations",
 ]
 
 MIDDLEWARE = [
@@ -72,6 +72,9 @@ STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 MEDIA_URL = "media/"
 MEDIA_ROOT = BASE_DIR / "media"
+# Registration uploads: NOT web-served; downloaded only through the authenticated API.
+PRIVATE_MEDIA_ROOT = BASE_DIR / "private_media"
+DATA_UPLOAD_MAX_MEMORY_SIZE = 12 * 1024 * 1024
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 CORS_ALLOWED_ORIGINS = os.environ.get("CORS_ALLOWED_ORIGINS", "http://localhost:3000,http://localhost:5173").split(",")

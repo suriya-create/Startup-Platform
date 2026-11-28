@@ -56,14 +56,6 @@
   [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
     line-height: 1.25}
 }
-@media (max-width: 480px) {
-  [class*="page-"][class*="page-"] .navbar-top .logo-top {
-    font-size: 11px}
-  [class*="page-"][class*="page-"] .navbar-top .logo-top span:first-child {
-    white-space: normal;
-    overflow: visible;
-    text-overflow: clip}
-}
 
 /* ==========================================================================
    Strapline on tablets (769-984px) - all pages, main site and app pages.

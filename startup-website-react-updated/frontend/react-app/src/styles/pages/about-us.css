@@ -5,7 +5,6 @@
   --bg-bottom: var(--blue-50);
   --line-light: var(--blue-200);
   --red: var(--primary-red);
-  --red-dark: var(--red-dark);
   --navy: var(--primary-blue);
   --navy-dark: var(--black);
   --text: var(--black);
@@ -25,12 +24,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-<<<<<<< HEAD
-  flex-shrink: 0;
-}
-=======
   flex-shrink: 0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-about-us .logo-mark {
   width: 26px;
   height: 26px;
@@ -477,23 +471,6 @@
   flex-direction: column;
   padding: 90px 20px 0;
   gap: 28px;
-<<<<<<< HEAD
-  text-align: center;
-}
-.page-about-us .economy-copy {
-  min-width: 0;
-  width: 100%;
-}
-.page-about-us .economy-bull {
-  min-width: 0;
-  width: 100%;
-}
-.page-about-us .economy-copy h2 {
-  font-size: 28px;
-  max-width: 100%;
-  overflow-wrap: break-word;
-}
-=======
   text-align: center}
 .page-about-us .economy-copy {
   min-width: 0;
@@ -505,7 +482,6 @@
   font-size: 28px;
   max-width: 100%;
   overflow-wrap: break-word}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-about-us .economy-bull {
   order: 2}
 .page-about-us .economy-copy {
@@ -543,12 +519,7 @@
 }
 @media (max-width:576px) {
 .page-about-us {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -717,12 +688,7 @@
 }
 @media (max-width:767px) {
 .page-about-us a.pill-btn:active, .page-about-us a.get-started:active, .page-about-us .gs-btn:active, .page-about-us .cta-btn:active, .page-about-us .btn-primary:active, .page-about-us .btn-secondary:active, .page-about-us button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-about-us a, .page-about-us button {
   min-height:44px}
 
@@ -732,12 +698,7 @@
 .page-about-us .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 

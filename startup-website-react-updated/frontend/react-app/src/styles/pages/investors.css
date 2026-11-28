@@ -10,7 +10,6 @@
   --shadow:0 6px 18px rgba(0,0,0,0.08)}
 .page-investors {
   --red:var(--primary-red);
-  --red-dark:var(--red-dark);
   --navy:var(--primary-blue);
   --navy-dark:var(--black);
   --text:var(--black);
@@ -31,12 +30,7 @@
   display:flex;
   align-items:center;
   gap:10px;
-<<<<<<< HEAD
-  flex-shrink:0;
-}
-=======
   flex-shrink:0}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-investors .logo-mark {
   width:26px;
   height:26px;
@@ -194,13 +188,8 @@
   max-width:100%;
   max-height:56px}
 @media (max-width:480px) {
-<<<<<<< HEAD
-.page-investors .card { padding:10px; }
-.page-investors .mark { font-size:15px; }
-=======
 .page-investors .card { padding:10px}
 .page-investors .mark { font-size:15px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 .page-investors .card.dark {
@@ -766,12 +755,7 @@
   color:var(--navy);
   font-size:14.5px;
   border-top:1px solid var(--border);
-<<<<<<< HEAD
-  margin-top:40px;
-}
-=======
   margin-top:40px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-investors .footer-grid {
   max-width:1120px;
   margin:0 auto;
@@ -855,12 +839,7 @@
 }
 @media (max-width:576px) {
 .page-investors {
-<<<<<<< HEAD
-  padding-top: 62px;
-}
-=======
   padding-top: 62px}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 @media (max-width:768px) {
@@ -1034,12 +1013,7 @@
   display: block}
 @media (max-width:767px) {
 .page-investors a.pill-btn:active, .page-investors a.get-started:active, .page-investors .gs-btn:active, .page-investors .cta-btn:active, .page-investors .btn-primary:active, .page-investors .btn-secondary:active, .page-investors button:active {
-<<<<<<< HEAD
-  opacity:.9;
-}
-=======
   opacity:.9}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 .page-investors a, .page-investors button {
   min-height:44px}
 
@@ -1049,12 +1023,7 @@
 .page-investors .num, .page-investors .mark, .page-investors .label {
   overflow-wrap: break-word;
   word-break: break-word;
-<<<<<<< HEAD
-  hyphens: auto;
-}
-=======
   hyphens: auto}
->>>>>>> b0e90b0 (Update startup platform UI and responsive pages)
 
 }
 
